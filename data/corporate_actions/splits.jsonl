@@ -15,8 +15,6 @@
 {"cik": 947484, "confidence": "high", "effective_date": "2018-05-31", "filed": "2018-08-08", "flags": [], "ratio": 3.0, "ticker": "ACGLN"}
 {"cik": 947484, "confidence": "high", "effective_date": "2018-05-31", "filed": "2018-08-08", "flags": [], "ratio": 3.0, "ticker": "ACGLO"}
 {"cik": 75252, "confidence": "low", "effective_date": "2012-12-31", "filed": "2014-02-25", "flags": [], "ratio": 1.5, "ticker": "ACH"}
-{"cik": 949858, "confidence": "high", "effective_date": "2018-05-23", "filed": "2018-08-08", "flags": [], "ratio": 0.1, "ticker": "ACHV"}
-{"cik": 949858, "confidence": "high", "effective_date": "2020-07-31", "filed": "2020-11-12", "flags": [], "ratio": 0.05, "ticker": "ACHV"}
 {"cik": 1646972, "confidence": "high", "effective_date": "2020-06-18", "filed": "2020-08-04", "flags": [], "ratio": 2.072, "ticker": "ACI"}
 {"cik": 935036, "confidence": "high", "effective_date": "2014-04-10", "filed": "2014-07-31", "flags": [], "ratio": 3.0, "ticker": "ACIW"}
 {"cik": 1680062, "confidence": "high", "effective_date": "2021-03-31", "filed": "2022-05-09", "flags": [], "ratio": 3.0, "ticker": "ACMR"}
@@ -294,6 +292,7 @@
 {"cik": 1579298, "confidence": "high", "effective_date": "2013-10-02", "filed": "2014-03-31", "flags": [], "ratio": 11.0, "ticker": "BURL"}
 {"cik": 1814215, "confidence": "high", "effective_date": "2024-07-23", "filed": "2024-11-14", "flags": [], "ratio": 0.025, "ticker": "BURU"}
 {"cik": 1814215, "confidence": "high", "effective_date": "2026-02-27", "filed": "2026-03-31", "flags": [], "ratio": 0.2, "ticker": "BURU"}
+{"cik": 1814215, "confidence": "high", "effective_date": "2026-09-01", "filed": "2026-11-23", "flags": ["direction_inverted_by_share_check"], "ratio": 40.0, "ticker": "BURU"}
 {"cik": 314489, "confidence": "high", "effective_date": "2015-05-20", "filed": "2015-11-06", "flags": [], "ratio": 0.33, "ticker": "BUSE"}
 {"cik": 314489, "confidence": "high", "effective_date": "2015-05-20", "filed": "2015-11-06", "flags": [], "ratio": 0.33, "ticker": "BUSEP"}
 {"cik": 1734713, "confidence": "high", "effective_date": "2018-06-08", "filed": "2018-08-09", "flags": [], "ratio": 2.33839, "ticker": "BV"}
@@ -613,10 +612,6 @@
 {"cik": 1326160, "confidence": "low", "effective_date": "2012-12-31", "filed": "2014-02-28", "flags": [], "ratio": 0.3333, "ticker": "DUKU"}
 {"cik": 1819928, "confidence": "high", "effective_date": "2021-03-29", "filed": "2021-05-26", "flags": [], "ratio": 0.333, "ticker": "DV"}
 {"cik": 927066, "confidence": "low", "effective_date": "2013-09-30", "filed": "2014-02-21", "flags": [], "ratio": 2.0, "ticker": "DVA"}
-{"cik": 1682149, "confidence": "high", "effective_date": "2020-03-31", "filed": "2020-05-27", "flags": [], "ratio": 0.5, "ticker": "DVLT"}
-{"cik": 1682149, "confidence": "high", "effective_date": "2020-04-09", "filed": "2020-08-13", "flags": [], "ratio": 0.05, "ticker": "DVLT"}
-{"cik": 1682149, "confidence": "high", "effective_date": "2022-12-31", "filed": "2023-03-17", "flags": [], "ratio": 0.01, "ticker": "DVLT"}
-{"cik": 1682149, "confidence": "high", "effective_date": "2024-04-04", "filed": "2024-05-20", "flags": [], "ratio": 0.0067, "ticker": "DVLT"}
 {"cik": 1818844, "confidence": "high", "effective_date": "2024-10-09", "filed": "2025-03-31", "flags": [], "ratio": 0.04, "ticker": "DWTX"}
 {"cik": 1818844, "confidence": "high", "effective_date": "2024-10-09", "filed": "2025-05-09", "flags": ["direction_inverted_by_share_check"], "ratio": 0.04, "ticker": "DWTX"}
 {"cik": 826675, "confidence": "low", "effective_date": "2019-06-30", "filed": "2019-08-06", "flags": ["direction_inverted_by_share_check"], "ratio": 0.3333333333333333, "ticker": "DX"}
@@ -1042,7 +1037,6 @@
 {"cik": 1372514, "confidence": "high", "effective_date": "2022-09-27", "filed": "2023-03-23", "flags": [], "ratio": 0.025, "ticker": "KPRX"}
 {"cik": 1372514, "confidence": "high", "effective_date": "2024-06-06", "filed": "2026-03-25", "flags": [], "ratio": 0.111, "ticker": "KPRX"}
 {"cik": 1372514, "confidence": "high", "effective_date": "2024-06-11", "filed": "2024-08-09", "flags": [], "ratio": 0.111111, "ticker": "KPRX"}
-{"cik": 1503802, "confidence": "high", "effective_date": "2013-10-31", "filed": "2013-12-23", "flags": [], "ratio": 0.303, "ticker": "KPTI"}
 {"cik": 56873, "confidence": "high", "effective_date": "2015-06-25", "filed": "2015-09-22", "flags": [], "ratio": 2.0, "ticker": "KR"}
 {"cik": 1286043, "confidence": "low", "effective_date": "2014-09-30", "filed": "2015-05-11", "flags": [], "ratio": 0.25, "ticker": "KRG"}
 {"cik": 1617242, "confidence": "high", "effective_date": "2015-05-18", "filed": "2015-09-14", "flags": [], "ratio": 1.3804, "ticker": "KRNY"}
@@ -1078,6 +1072,8 @@
 {"cik": 1818644, "confidence": "high", "effective_date": "2023-12-27", "filed": "2024-03-27", "flags": [], "ratio": 0.0333, "ticker": "LIDR"}
 {"cik": 1699963, "confidence": "low", "effective_date": "2026-05-12", "filed": "2026-08-11", "flags": [], "ratio": 0.002976, "ticker": "LIME"}
 {"cik": 1699963, "confidence": "high", "effective_date": "2026-06-18", "filed": "2026-08-11", "flags": [], "ratio": 0.5, "ticker": "LIME"}
+{"cik": 1971387, "confidence": "high", "effective_date": "2026-08-03", "filed": "2026-11-23", "flags": ["direction_inverted_by_share_check"], "ratio": 50.0, "ticker": "LIMN"}
+{"cik": 1971387, "confidence": "high", "effective_date": "2026-08-03", "filed": "2026-11-23", "flags": ["direction_inverted_by_share_check"], "ratio": 50.0, "ticker": "LIMNW"}
 {"cik": 828146, "confidence": "high", "effective_date": "2015-02-24", "filed": "2016-05-16", "flags": [], "ratio": 2.0, "ticker": "LINK"}
 {"cik": 828146, "confidence": "high", "effective_date": "2016-04-01", "filed": "2017-05-11", "flags": [], "ratio": 0.25, "ticker": "LINK"}
 {"cik": 1307579, "confidence": "low", "effective_date": "2018-12-31", "filed": "2019-08-14", "flags": [], "ratio": 4.0, "ticker": "LIQT"}
