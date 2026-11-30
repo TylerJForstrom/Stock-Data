@@ -751,11 +751,17 @@
       "name": "2026-11-29.jsonl",
       "rows": 103,
       "sha256": "a934bb9236af36109ebce4baae0a8cb58da5eebaa68af7daac20b5d87948dfb6"
+    },
+    {
+      "bytes": 41852,
+      "name": "2026-11-30.jsonl",
+      "rows": 116,
+      "sha256": "6ccac1544d2d1e8a6fb905685941e5cb27c313daa4f8572d30a67b39da27e681"
     }
   ],
   "first_day": "2026-07-28",
-  "generated_at_utc": "2026-11-29T16:13:50Z",
-  "last_day": "2026-11-29",
+  "generated_at_utc": "2026-11-30T20:12:20Z",
+  "last_day": "2026-11-30",
   "license_note": "Derived aggregate metrics computed by TickerPulse over public social posts (Reddit, StockTwits, Bluesky, Hacker News, finance RSS). Counts and scores only: no post text, author identity, or post identifier is included or redistributable. Not US-government public-domain data.",
   "producer": "TickerPulse",
   "published_fields": [
