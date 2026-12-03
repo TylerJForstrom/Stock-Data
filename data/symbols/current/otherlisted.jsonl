@@ -106,6 +106,7 @@
 {"etf": "N", "exchange": "N", "name": "ADT Inc. Common Stock", "test_issue": "N", "ticker": "ADT"}
 {"etf": "Y", "exchange": "P", "name": "Matthews Asia Dividend Active ETF", "test_issue": "N", "ticker": "ADVE"}
 {"etf": "N", "exchange": "N", "name": "Adams Diversified Equity Fund Inc.", "test_issue": "N", "ticker": "ADX"}
+{"etf": "Y", "exchange": "F", "name": "Wedbush Analog Economy ETF", "test_issue": "N", "ticker": "AECO"}
 {"etf": "N", "exchange": "N", "name": "Ameren Corporation Common Stock", "test_issue": "N", "ticker": "AEE"}
 {"etf": "N", "exchange": "A", "name": "abrdn Emerging Markets ex-China Fund, Inc. Common Stock", "test_issue": "N", "ticker": "AEF"}
 {"etf": "N", "exchange": "N", "name": "Aegon Funding Company LLC 5.10% Subordinated Notes due 2049", "test_issue": "N", "ticker": "AEFC"}
@@ -870,7 +871,7 @@
 {"etf": "Y", "exchange": "Z", "name": "BNY Mellon Muti-Sector Income ETF", "test_issue": "N", "ticker": "BMSI"}
 {"etf": "Y", "exchange": "P", "name": "Invesco Bloomberg MVP Multi-factor ETF", "test_issue": "N", "ticker": "BMVP"}
 {"etf": "N", "exchange": "N", "name": "Bristol-Myers Squibb Company Common Stock", "test_issue": "N", "ticker": "BMY"}
-{"etf": "N", "exchange": "N", "name": "Brookfield Corporation Class A Limited Voting Shares", "test_issue": "N", "ticker": "BN"}
+{"etf": "N", "exchange": "N", "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares", "test_issue": "N", "ticker": "BN"}
 {"etf": "Y", "exchange": "Z", "name": "Amplify Fairlead Tactical Bitcoin ETF", "test_issue": "N", "ticker": "BNAV"}
 {"etf": "Y", "exchange": "P", "name": "Northern Trust Core Bond ETF", "test_issue": "N", "ticker": "BNDC"}
 {"etf": "Y", "exchange": "P", "name": "Quadratic Deflation ETF", "test_issue": "N", "ticker": "BNDD"}
@@ -888,7 +889,6 @@
 {"etf": "Y", "exchange": "P", "name": "United States Brent Oil Fund, LP ETV", "test_issue": "N", "ticker": "BNO"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Buffer ETF - November", "test_issue": "N", "ticker": "BNOV"}
 {"etf": "N", "exchange": "N", "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares", "test_issue": "N", "ticker": "BNS"}
-{"etf": "N", "exchange": "N", "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares", "test_issue": "N", "ticker": "BNT"}
 {"etf": "N", "exchange": "N", "name": "The Bank of New York Mellon Corporation Common Stock", "test_issue": "N", "ticker": "BNY"}
 {"etf": "N", "exchange": "N", "name": "The Bank Of New York Mellon Corporation  Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock", "test_issue": "N", "ticker": "BNY$K"}
 {"etf": "Y", "exchange": "P", "name": "SonicShares Global Shipping ETF", "test_issue": "N", "ticker": "BOAT"}
@@ -1408,6 +1408,7 @@
 {"etf": "Y", "exchange": "P", "name": "Calamos Nasdaq-100 Structured Alt Protection ETF - March", "test_issue": "N", "ticker": "CPNM"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Nasdaq-100 Structured Alt Protection ETF December", "test_issue": "N", "ticker": "CPNQ"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Nasdaq-100 Structured Alt Protection ETF  September", "test_issue": "N", "ticker": "CPNS"}
+{"etf": "Y", "exchange": "P", "name": "Counterpoint Quantitative International Equity ETF", "test_issue": "N", "ticker": "CPQI"}
 {"etf": "Y", "exchange": "P", "name": "Counterpoint Quantitative Large Equity ETF", "test_issue": "N", "ticker": "CPQL"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Russell 2000 Structured Alt Protection ETF - April", "test_issue": "N", "ticker": "CPRA"}
 {"etf": "N", "exchange": "N", "name": "Capri Holdings Limited Ordinary Shares", "test_issue": "N", "ticker": "CPRI"}
@@ -1629,6 +1630,7 @@
 {"etf": "Y", "exchange": "Z", "name": "WisdomTree Dynamic International SmallCap Equity Fund", "test_issue": "N", "ticker": "DDLS"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Dow30", "test_issue": "N", "ticker": "DDM"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly", "test_issue": "N", "ticker": "DDNQ"}
+{"etf": "Y", "exchange": "Z", "name": "Themes Memory ETF", "test_issue": "N", "ticker": "DDRX"}
 {"etf": "N", "exchange": "F", "name": "Dillard's, Inc. Common Stock", "test_issue": "N", "ticker": "DDS"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator Equity Dual Directional 5 Buffer ETF - Quarterly", "test_issue": "N", "ticker": "DDSQ"}
 {"etf": "N", "exchange": "F", "name": "Dillard's Capital Trust I", "test_issue": "N", "ticker": "DDT"}
@@ -2336,6 +2338,7 @@
 {"etf": "N", "exchange": "N", "name": "Franklin Covey Company Common Stock", "test_issue": "N", "ticker": "FC"}
 {"etf": "Y", "exchange": "P", "name": "Frontier Asset Core Bond ETF", "test_issue": "N", "ticker": "FCBD"}
 {"etf": "N", "exchange": "N", "name": "First Carolina Financial Services, Inc. Common Stock", "test_issue": "N", "ticker": "FCBM"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long FCEL Daily ETF", "test_issue": "N", "ticker": "FCEX"}
 {"etf": "N", "exchange": "N", "name": "First Commonwealth Financial Corporation Common Stock", "test_issue": "N", "ticker": "FCF"}
 {"etf": "Y", "exchange": "P", "name": "First Trust S&P 500 Diversified Free Cash Flow ETF", "test_issue": "N", "ticker": "FCFY"}
 {"etf": "Y", "exchange": "P", "name": "First Trust Natural Gas ETF", "test_issue": "N", "ticker": "FCG"}
@@ -3726,6 +3729,7 @@
 {"etf": "Y", "exchange": "P", "name": "John Hancock Multifactor Small Cap ETF", "test_issue": "N", "ticker": "JHSC"}
 {"etf": "N", "exchange": "N", "name": "James Hardie Industries plc. Ordinary Shares", "test_issue": "N", "ticker": "JHX"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan International Dynamic ETF", "test_issue": "N", "ticker": "JIDE"}
+{"etf": "Y", "exchange": "P", "name": "John Hancock International Dynamic Growth Select ETF", "test_issue": "N", "ticker": "JIDG"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan International Growth ETF", "test_issue": "N", "ticker": "JIG"}
 {"etf": "Y", "exchange": "P", "name": "Janus Henderson Income ETF", "test_issue": "N", "ticker": "JIII"}
 {"etf": "N", "exchange": "N", "name": "J. Jill, Inc. Common Stock", "test_issue": "N", "ticker": "JILL"}
@@ -4268,6 +4272,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Direxion META Defined Income Boost ETF", "test_issue": "N", "ticker": "MEIB"}
 {"etf": "Y", "exchange": "P", "name": "Matthews Emerging Markets Equity Active ETF", "test_issue": "N", "ticker": "MEM"}
 {"etf": "Y", "exchange": "P", "name": "Roundhill Meme Stock ETF", "test_issue": "N", "ticker": "MEME"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr Triple Threat 2X Long Memory Daily ETF", "test_issue": "N", "ticker": "MEMT"}
 {"etf": "Y", "exchange": "P", "name": "Matthews Emerging Markets ex China Active ETF", "test_issue": "N", "ticker": "MEMX"}
 {"etf": "N", "exchange": "N", "name": "Bank of America Corporation Income Capital Obligation Notes initially due December 15, 2066", "test_issue": "N", "ticker": "MER$K"}
 {"etf": "N", "exchange": "N", "name": "MetLife, Inc. Common Stock", "test_issue": "N", "ticker": "MET"}
@@ -4379,6 +4384,7 @@
 {"etf": "Y", "exchange": "P", "name": "Global X MLP & Energy Infrastructure ETF", "test_issue": "N", "ticker": "MLPX"}
 {"etf": "N", "exchange": "N", "name": "Miller Industries, Inc. Common Stock", "test_issue": "N", "ticker": "MLR"}
 {"etf": "Y", "exchange": "P", "name": "iShares MSCI USA ETF", "test_issue": "N", "ticker": "MLRG"}
+{"etf": "Y", "exchange": "P", "name": "iShares MSCI USA Select Screened ETF", "test_issue": "N", "ticker": "MLRX"}
 {"etf": "N", "exchange": "A", "name": "Milestone Scientific, Inc. Common Stock", "test_issue": "N", "ticker": "MLSS"}
 {"etf": "N", "exchange": "A", "name": "Mixed Martial Arts Group Limited Ordinary Shares", "test_issue": "N", "ticker": "MMA"}
 {"etf": "Y", "exchange": "Z", "name": "Pacer Swan SOS Moderate March ETF", "test_issue": "N", "ticker": "MMAR"}
@@ -4453,6 +4459,7 @@
 {"etf": "N", "exchange": "N", "name": "Marsh Common Stock", "test_issue": "N", "ticker": "MRSH"}
 {"etf": "Y", "exchange": "P", "name": "Toews Agility Shares Managed Risk ETF", "test_issue": "N", "ticker": "MRSK"}
 {"etf": "N", "exchange": "A", "name": "Marti Technologies, Inc. Class A Ordinary Shares", "test_issue": "N", "ticker": "MRT"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Short MRVL Daily ETF", "test_issue": "N", "ticker": "MRVQ"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi MRVL 2x Daily ETF", "test_issue": "N", "ticker": "MRVX"}
 {"etf": "N", "exchange": "N", "name": "Morgan Stanley Common Stock", "test_issue": "N", "ticker": "MS"}
 {"etf": "N", "exchange": "N", "name": "Morgan Stanley Dep Shs repstg 1/1000 Pfd Ser A", "test_issue": "N", "ticker": "MS$A"}
@@ -4671,6 +4678,7 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax NFLX Option Income Strategy ETF", "test_issue": "N", "ticker": "NFLY"}
 {"etf": "Y", "exchange": "P", "name": "Northern Trust STOXX Global Broad Infrastructure ETF", "test_issue": "N", "ticker": "NFRA"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi NFLX 2x Daily ETF", "test_issue": "N", "ticker": "NFX"}
+{"etf": "N", "exchange": "N", "name": "NovaGold Corp Voting Common Stock", "test_issue": "N", "ticker": "NG"}
 {"etf": "N", "exchange": "N", "name": "National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares", "test_issue": "N", "ticker": "NGG"}
 {"etf": "Y", "exchange": "P", "name": "Nuveen Global Infrastructure Fund: ETF Class Shares", "test_issue": "N", "ticker": "NGIF"}
 {"etf": "N", "exchange": "N", "name": "NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests", "test_issue": "N", "ticker": "NGL"}
@@ -4832,7 +4840,7 @@
 {"etf": "Y", "exchange": "Z", "name": "T-Rex 2X Long NVIDIA Daily Target ETF", "test_issue": "N", "ticker": "NVDX"}
 {"etf": "Y", "exchange": "P", "name": "YieldMax NVDA Option Income Strategy ETF", "test_issue": "N", "ticker": "NVDY"}
 {"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Municipal Credit Income Fund ", "test_issue": "N", "ticker": "NVG"}
-{"etf": "N", "exchange": "N", "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)", "test_issue": "N", "ticker": "NVGS"}
+{"etf": "N", "exchange": "N", "name": "Navigator Gas plc Ordinary Shares", "test_issue": "N", "ticker": "NVGS"}
 {"etf": "Y", "exchange": "Z", "name": "Direxion NVDA Defined Income Boost ETF", "test_issue": "N", "ticker": "NVIB"}
 {"etf": "Y", "exchange": "Z", "name": "REX NVDA Growth & Income ETF", "test_issue": "N", "ticker": "NVII"}
 {"etf": "Y", "exchange": "P", "name": "Horizon Kinetics Energy and Remediation ETF", "test_issue": "N", "ticker": "NVIR"}
@@ -4879,6 +4887,7 @@
 {"etf": "Y", "exchange": "P", "name": "OpenAI Lab Ecosystem ETF", "test_issue": "N", "ticker": "OAIW"}
 {"etf": "N", "exchange": "N", "name": "Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units", "test_issue": "N", "ticker": "OAK$A"}
 {"etf": "N", "exchange": "N", "name": "Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units", "test_issue": "N", "ticker": "OAK$B"}
+{"etf": "Y", "exchange": "P", "name": "Oakmark Bond Fund: ETF Class Shares", "test_issue": "N", "ticker": "OAKB"}
 {"etf": "Y", "exchange": "P", "name": "Oakmark Global Large Cap ETF", "test_issue": "N", "ticker": "OAKG"}
 {"etf": "Y", "exchange": "P", "name": "Oakmark International Large Cap ETF", "test_issue": "N", "ticker": "OAKI"}
 {"etf": "Y", "exchange": "P", "name": "Oakmark U.S. Concentrated ETF", "test_issue": "N", "ticker": "OAKL"}
@@ -4979,6 +4988,7 @@
 {"etf": "N", "exchange": "A", "name": "RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 6.00% Series C Term Preferred Stock (Liquidation Preference $10.00 per share)", "test_issue": "N", "ticker": "OPP$C"}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree European Opportunities Fund", "test_issue": "N", "ticker": "OPPE"}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree GeoAlpha Opportunities Fund", "test_issue": "N", "ticker": "OPPG"}
+{"etf": "Y", "exchange": "Z", "name": "Themes Optical ETF", "test_issue": "N", "ticker": "OPTC"}
 {"etf": "Y", "exchange": "Z", "name": "Tuttle Capital Photonics Income Blast ETF", "test_issue": "N", "ticker": "OPTO"}
 {"etf": "N", "exchange": "A", "name": "Ocean Power Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "OPTT"}
 {"etf": "N", "exchange": "N", "name": "Optimum Communications, Inc. Class A common stock", "test_issue": "N", "ticker": "OPTU"}
@@ -5090,6 +5100,7 @@
 {"etf": "N", "exchange": "N", "name": "Petroleo Brasileiro S.A. Petrobras ADS", "test_issue": "N", "ticker": "PBR"}
 {"etf": "N", "exchange": "N", "name": "Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares", "test_issue": "N", "ticker": "PBR.A"}
 {"etf": "Y", "exchange": "Z", "name": "PGIM S&P 500 Buffer 20 ETF - September", "test_issue": "N", "ticker": "PBSE"}
+{"etf": "N", "exchange": "N", "name": "PBT Land and Minerals, Inc. Class A Common Stock", "test_issue": "N", "ticker": "PBT"}
 {"etf": "Y", "exchange": "Z", "name": "Invesco 0-5 Yr US TIPS ETF", "test_issue": "N", "ticker": "PBTP"}
 {"etf": "Y", "exchange": "Z", "name": "Invesco MSCI USA ETF", "test_issue": "N", "ticker": "PBUS"}
 {"etf": "Y", "exchange": "P", "name": "Invesco WilderHill Clean Energy ETF", "test_issue": "N", "ticker": "PBW"}
@@ -5549,6 +5560,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi QBTS 2x Daily ETF", "test_issue": "N", "ticker": "QUA"}
 {"etf": "N", "exchange": "N", "name": "Quad Graphics, Inc Class A Common Stock", "test_issue": "N", "ticker": "QUAD"}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI USA Quality Factor ETF", "test_issue": "N", "ticker": "QUAL"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr Triple Threat 2X Long Quantum Daily ETF", "test_issue": "N", "ticker": "QUAT"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long QUBT Daily ETF", "test_issue": "N", "ticker": "QUBX"}
 {"etf": "Y", "exchange": "P", "name": "Zacks Quality International ETF", "test_issue": "N", "ticker": "QUIZ"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR MSCI USA StrategicFactors ETF", "test_issue": "N", "ticker": "QUS"}
@@ -6242,6 +6254,7 @@
 {"etf": "Y", "exchange": "P", "name": "Teucrium Soybean Fund ETV", "test_issue": "N", "ticker": "SOYB"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio Aggregate Bond Index ETF", "test_issue": "N", "ticker": "SPAB"}
 {"etf": "Y", "exchange": "Z", "name": "GraniteShares 2x Long SpaceX Daily ETF", "test_issue": "N", "ticker": "SPAL"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr Triple Threat 2X Long Space Daily ETF", "test_issue": "N", "ticker": "SPAT"}
 {"etf": "Y", "exchange": "P", "name": "T-REX 2X Long SPCX Daily Target ETF", "test_issue": "N", "ticker": "SPAX"}
 {"etf": "N", "exchange": "N", "name": "Spectrum Brands Holdings, Inc. Common Stock", "test_issue": "N", "ticker": "SPB"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio Corporate Bond Index ETF", "test_issue": "N", "ticker": "SPBO"}
@@ -7120,6 +7133,7 @@
 {"etf": "N", "exchange": "N", "name": "Invesco Municipal Trust Common Stock", "test_issue": "N", "ticker": "VKQ"}
 {"etf": "N", "exchange": "N", "name": "Valens Semiconductor Ltd. Ordinary Shares", "test_issue": "N", "ticker": "VLN"}
 {"etf": "N", "exchange": "N", "name": "Valero Energy Corporation Common Stock", "test_issue": "N", "ticker": "VLO"}
+{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long VLO Daily ETF", "test_issue": "N", "ticker": "VLOX"}
 {"etf": "N", "exchange": "N", "name": "Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates", "test_issue": "N", "ticker": "VLRS"}
 {"etf": "N", "exchange": "N", "name": "Invesco High Income Trust II", "test_issue": "N", "ticker": "VLT"}
 {"etf": "N", "exchange": "N", "name": "Veralto Corp Common Stock ", "test_issue": "N", "ticker": "VLTO"}
@@ -7545,6 +7559,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Innovator Uncapped Accelerated U.S. Equity ETF", "test_issue": "N", "ticker": "XUSP"}
 {"etf": "Y", "exchange": "P", "name": "Simplify Target 15 Distribution ETF", "test_issue": "N", "ticker": "XV"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest AMD & Target Income ETF", "test_issue": "N", "ticker": "XVAD"}
+{"etf": "Y", "exchange": "Z", "name": "FT Vest ANT & Target Income ETF", "test_issue": "N", "ticker": "XVAI"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest AAPL & Target Income ETF", "test_issue": "N", "ticker": "XVAP"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest AMZN & Target Income ETF", "test_issue": "N", "ticker": "XVAZ"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest GOOG & Target Income ETF", "test_issue": "N", "ticker": "XVGL"}
