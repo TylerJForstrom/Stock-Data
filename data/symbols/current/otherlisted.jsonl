@@ -605,7 +605,6 @@
 {"etf": "N", "exchange": "N", "name": "BlackBerry Limited Common Stock", "test_issue": "N", "ticker": "BB"}
 {"etf": "Y", "exchange": "Z", "name": "JPMorgan BetaBuilders U.S. Aggregate Bond ETF", "test_issue": "N", "ticker": "BBAG"}
 {"etf": "N", "exchange": "N", "name": "BigBear.ai, Inc. Common Stock", "test_issue": "N", "ticker": "BBAI"}
-{"etf": "N", "exchange": "N", "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share", "test_issue": "N", "ticker": "BBAI.W"}
 {"etf": "N", "exchange": "N", "name": "Banco BBVA Argentina S.A. ADS", "test_issue": "N", "ticker": "BBAR"}
 {"etf": "Y", "exchange": "Z", "name": "JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF", "test_issue": "N", "ticker": "BBAX"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi FTSE BBB Rated Corporate Bond ETF", "test_issue": "N", "ticker": "BBBB"}
@@ -1403,6 +1402,7 @@
 {"etf": "Y", "exchange": "P", "name": "American Beacon Ionic Inflation Protection ETF", "test_issue": "N", "ticker": "CPII"}
 {"etf": "N", "exchange": "N", "name": "Chesapeake Utilities Corporation Common Stock", "test_issue": "N", "ticker": "CPK"}
 {"etf": "Y", "exchange": "P", "name": "NYLIM MacKay Core Plus Bond ETF", "test_issue": "N", "ticker": "CPLB"}
+{"etf": "Y", "exchange": "Z", "name": "WisdomTree Efficient Copper Plus Copper Miners Fund", "test_issue": "N", "ticker": "CPMN"}
 {"etf": "N", "exchange": "N", "name": "Coupang, Inc. Class A Common Stock", "test_issue": "N", "ticker": "CPNG"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Nasdaq - 100 Structured Alt Protection ETF -June", "test_issue": "N", "ticker": "CPNJ"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Nasdaq-100 Structured Alt Protection ETF - March", "test_issue": "N", "ticker": "CPNM"}
@@ -2948,8 +2948,6 @@
 {"etf": "N", "exchange": "N", "name": "Group 1 Automotive, Inc. Common Stock", "test_issue": "N", "ticker": "GPI"}
 {"etf": "N", "exchange": "N", "name": "Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077", "test_issue": "N", "ticker": "GPJA"}
 {"etf": "N", "exchange": "N", "name": "Graphic Packaging Holding Company", "test_issue": "N", "ticker": "GPK"}
-{"etf": "N", "exchange": "N", "name": "Granite Point Mortgage Trust Inc. Common Stock", "test_issue": "N", "ticker": "GPMT"}
-{"etf": "N", "exchange": "N", "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "GPMT$A"}
 {"etf": "N", "exchange": "N", "name": "Global Payments Inc. Common Stock", "test_issue": "N", "ticker": "GPN"}
 {"etf": "N", "exchange": "N", "name": "Gulfport Energy Corporation Common Shares", "test_issue": "N", "ticker": "GPOR"}
 {"etf": "N", "exchange": "N", "name": "Geopark Ltd Common Shares", "test_issue": "N", "ticker": "GPRK"}
@@ -3273,6 +3271,7 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock Corporate High Yield Fund, Inc. Common Stock", "test_issue": "N", "ticker": "HYT"}
 {"etf": "Y", "exchange": "P", "name": "FT Vest High Yield & Target Income ETF", "test_issue": "N", "ticker": "HYTI"}
 {"etf": "Y", "exchange": "N", "name": "Counterpoint High Yield Trend ETF", "test_issue": "N", "ticker": "HYTR"}
+{"etf": "Y", "exchange": "Z", "name": "Leverage Shares Hyundai Group ETF", "test_issue": "N", "ticker": "HYUG"}
 {"etf": "Y", "exchange": "P", "name": "Xtrackers High Beta High Yield Bond ETF", "test_issue": "N", "ticker": "HYUP"}
 {"etf": "N", "exchange": "N", "name": "Bright Horizon Energy Corporation Common Stock", "test_issue": "N", "ticker": "HZN"}
 {"etf": "Y", "exchange": "Z", "name": "GraniteShares US 100 Autocallable Income ETF", "test_issue": "N", "ticker": "IACL"}
@@ -3845,9 +3844,6 @@
 {"etf": "N", "exchange": "N", "name": "KBR, Inc. Common Stock", "test_issue": "N", "ticker": "KBR"}
 {"etf": "Y", "exchange": "P", "name": "Guinness Atkinson K-Beauty ETF", "test_issue": "N", "ticker": "KBTY"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares 90% KWEB Defined Outcome January 2027 ETF", "test_issue": "N", "ticker": "KBUF"}
-{"etf": "N", "exchange": "N", "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant", "test_issue": "N", "ticker": "KCA.U"}
-{"etf": "N", "exchange": "N", "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant", "test_issue": "N", "ticker": "KCAC.U"}
-{"etf": "N", "exchange": "N", "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50", "test_issue": "N", "ticker": "KCAC.W"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares California Carbon Allowance Strategy ETF", "test_issue": "N", "ticker": "KCCA"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P Capital Markets ETF", "test_issue": "N", "ticker": "KCE"}
 {"etf": "Y", "exchange": "P", "name": "KICK Korea Semiconductor Index ETF", "test_issue": "N", "ticker": "KCHP"}
@@ -4794,6 +4790,8 @@
 {"etf": "N", "exchange": "A", "name": "NorthStar Earth & Space Enterprises, Inc. Common Shares", "test_issue": "N", "ticker": "NSTR"}
 {"etf": "N", "exchange": "A", "name": "NorthStar Earth & Space Enterprises, Inc. Warrants", "test_issue": "N", "ticker": "NSTR.W"}
 {"etf": "N", "exchange": "N", "name": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares", "test_issue": "N", "ticker": "NTB"}
+{"etf": "N", "exchange": "N", "name": "Nth Cycle Holdings, Inc. Common Stock", "test_issue": "N", "ticker": "NTH"}
+{"etf": "N", "exchange": "N", "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50", "test_issue": "N", "ticker": "NTH.W"}
 {"etf": "N", "exchange": "A", "name": "Network-1 Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "NTIP"}
 {"etf": "N", "exchange": "N", "name": "Nutrien Ltd. Common Shares", "test_issue": "N", "ticker": "NTR"}
 {"etf": "Y", "exchange": "P", "name": "First Trust Equity Market Neutral ETF", "test_issue": "N", "ticker": "NTRL"}
@@ -5879,6 +5877,7 @@
 {"etf": "N", "exchange": "N", "name": "Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant", "test_issue": "N", "ticker": "SAMO.U"}
 {"etf": "N", "exchange": "N", "name": "Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share", "test_issue": "N", "ticker": "SAMO.W"}
 {"etf": "Y", "exchange": "P", "name": "Strategas Macro Thematic Opportunities ETF", "test_issue": "N", "ticker": "SAMT"}
+{"etf": "Y", "exchange": "Z", "name": "Leverage Shares Samsung Group ETF", "test_issue": "N", "ticker": "SAMU"}
 {"etf": "N", "exchange": "N", "name": "Banco Santander, S.A. Sponsored ADR (Spain)", "test_issue": "N", "ticker": "SAN"}
 {"etf": "N", "exchange": "N", "name": "SAP  SE ADS", "test_issue": "N", "ticker": "SAP"}
 {"etf": "Y", "exchange": "P", "name": "SAP SE ADRhedged", "test_issue": "N", "ticker": "SAPH"}
@@ -6093,7 +6092,6 @@
 {"etf": "N", "exchange": "N", "name": "Sinda Ltd. Common Stock", "test_issue": "N", "ticker": "SIND"}
 {"etf": "Y", "exchange": "P", "name": "Touchstone Strategic Income ETF", "test_issue": "N", "ticker": "SIO"}
 {"etf": "Y", "exchange": "P", "name": "VistaShares Target 15 S&P 100 Distribution ETF", "test_issue": "N", "ticker": "SIOO"}
-{"etf": "N", "exchange": "N", "name": "SITE Centers Corp. Common Stock", "test_issue": "N", "ticker": "SITC"}
 {"etf": "N", "exchange": "N", "name": "SiteOne Landscape Supply, Inc. Common Stock", "test_issue": "N", "ticker": "SITE"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long SITM Daily ETF", "test_issue": "N", "ticker": "SITX"}
 {"etf": "Y", "exchange": "P", "name": "abrdn Physical Silver Shares ETF", "test_issue": "N", "ticker": "SIVR"}
@@ -6116,6 +6114,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi SK hynix 2x Daily ETF", "test_issue": "N", "ticker": "SK"}
 {"etf": "N", "exchange": "N", "name": "Skeena Resources Limited Common Shares", "test_issue": "N", "ticker": "SKE"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Financials", "test_issue": "N", "ticker": "SKF"}
+{"etf": "Y", "exchange": "Z", "name": "Leverage Shares SK Group ETF", "test_issue": "N", "ticker": "SKHH"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily SK Hynix Bull 2X ETF", "test_issue": "N", "ticker": "SKHL"}
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Short Sk Hynix Daily ETF", "test_issue": "N", "ticker": "SKHQ"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra SK hynix", "test_issue": "N", "ticker": "SKHU"}
@@ -6609,7 +6608,6 @@
 {"etf": "N", "exchange": "A", "name": "International Tower Hill Mines, Ltd. Ordinary Shares (Canada)", "test_issue": "N", "ticker": "THM"}
 {"etf": "Y", "exchange": "N", "name": "THOR AdaptiveRisk Dynamic ETF", "test_issue": "N", "ticker": "THMR"}
 {"etf": "Y", "exchange": "P", "name": "ROBO Global Artificial Intelligence ETF", "test_issue": "N", "ticker": "THNQ"}
-{"etf": "Y", "exchange": "P", "name": "Amplify Weight Loss Drug & Treatment ETF", "test_issue": "N", "ticker": "THNR"}
 {"etf": "N", "exchange": "N", "name": "Thor Industries, Inc. Common Stock", "test_issue": "N", "ticker": "THO"}
 {"etf": "Y", "exchange": "P", "name": "Thornburg Premium Income Builder ETF", "test_issue": "N", "ticker": "THOR"}
 {"etf": "N", "exchange": "N", "name": "abrdn Healthcare Opportunities Fund Shares of Beneficial Interest", "test_issue": "N", "ticker": "THQ"}
@@ -6888,7 +6886,6 @@
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Copper K-1 Free ETF", "test_issue": "N", "ticker": "UCOP"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi UCTT 2x Daily ETF", "test_issue": "N", "ticker": "UCTX"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Ultra Buffer ETF - December", "test_issue": "N", "ticker": "UDEC"}
-{"etf": "Y", "exchange": "P", "name": "USCF Dividend Income Fund", "test_issue": "N", "ticker": "UDI"}
 {"etf": "Y", "exchange": "P", "name": "Franklin U.S. Core Dividend Tilt Index ETF", "test_issue": "N", "ticker": "UDIV"}
 {"etf": "Y", "exchange": "P", "name": "Invesco DB USD Index Bearish ETF", "test_issue": "N", "ticker": "UDN"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraPro Dow30", "test_issue": "N", "ticker": "UDOW"}

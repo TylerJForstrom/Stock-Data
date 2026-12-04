@@ -1052,7 +1052,7 @@
 {"category": "G", "etf": "Y", "name": "Concourse Capital Focused Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "CCFE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Cheche Group Inc. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CCG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Cheche Group Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "CCGWW", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "CCH Holdings Ltd - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CCHH", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "CCH Holdings Ltd - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CCHH", "valid_from": "2026-07-28", "valid_to": "2026-12-04"}
 {"category": "G", "etf": "Y", "name": "Global X China Semiconductor ETF", "provable_from": true, "test_issue": "N", "ticker": "CCHP", "valid_from": "2026-11-18", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CCII", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Unit", "provable_from": false, "test_issue": "N", "ticker": "CCIIU", "valid_from": "2026-07-28", "valid_to": null}
@@ -1301,7 +1301,7 @@
 {"category": "S", "etf": "N", "name": "Central Plains Bancshares, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CPBI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Canterbury Park Holding Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CPHC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "F/m Compoundr High Yield Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "CPHY", "valid_from": "2026-07-28", "valid_to": "2026-11-24"}
-{"category": "G", "etf": "Y", "name": "F/m Compoundr High Yield Bond ETF", "provable_from": true, "test_issue": "N", "ticker": "CPHY", "valid_from": "2026-11-25", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "F/m Compoundr High Yield Bond ETF", "provable_from": true, "test_issue": "N", "ticker": "CPHY", "valid_from": "2026-11-25", "valid_to": "2026-12-04"}
 {"category": "Q", "etf": "N", "name": "Cumberland Pharmaceuticals Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CPIX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "AB Core Plus Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "CPLS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Pop Culture Group Co., Ltd - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CPOP", "valid_from": "2026-07-28", "valid_to": null}
@@ -1695,7 +1695,8 @@
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - Unit", "provable_from": false, "test_issue": "N", "ticker": "EGHAU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "8x8 Inc - Common stock", "provable_from": false, "test_issue": "N", "ticker": "EGHT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "EHang Holdings Limited - ADS", "provable_from": false, "test_issue": "N", "ticker": "EH", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Eshallgo Inc. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "EHGO", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Eshallgo Inc. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "EHGO", "valid_from": "2026-07-28", "valid_to": "2026-12-04"}
+{"category": "S", "etf": "N", "name": "Eshallgo International Inc - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "EHGO", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Euroholdings Ltd. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EHLD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Even Herd Long Short ETF", "provable_from": false, "test_issue": "N", "ticker": "EHLS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "eHealth, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EHTH", "valid_from": "2026-07-28", "valid_to": null}
@@ -1882,6 +1883,7 @@
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long META Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "FBL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "FB Bancorp, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBLA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "FibroBiologics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBLG", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Football Manager SPAC Inc. - Units", "provable_from": true, "test_issue": "N", "ticker": "FBLLU", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "First Bancorp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBNC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Fidelity Disruptive Automation ETF", "provable_from": false, "test_issue": "N", "ticker": "FBOT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Forte Biosciences, Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBRX", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
@@ -1930,6 +1932,7 @@
 {"category": "G", "etf": "Y", "name": "First Trust Developed Markets ex-US Small Cap AlphaDEX Fund", "provable_from": false, "test_issue": "N", "ticker": "FDTS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Fidelity Disruptive Technology ETF", "provable_from": false, "test_issue": "N", "ticker": "FDTX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Fidus Investment Corporation - Closed End Fund", "provable_from": false, "test_issue": "N", "ticker": "FDUS", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Foodverse Holding Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "FDVS", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "5E Advanced Materials, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FEAM", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Fenbo Holdings Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "FEBO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "ENvue Medical, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FEED", "valid_from": "2026-07-28", "valid_to": "2026-09-16"}
@@ -4041,7 +4044,7 @@
 {"category": "Q", "etf": "N", "name": "Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031", "provable_from": false, "test_issue": "N", "ticker": "OXLCM", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "OXLCN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029", "provable_from": false, "test_issue": "N", "ticker": "OXLCO", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027", "provable_from": false, "test_issue": "N", "ticker": "OXLCZ", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027", "provable_from": false, "test_issue": "N", "ticker": "OXLCZ", "valid_from": "2026-07-28", "valid_to": "2026-12-04"}
 {"category": "Q", "etf": "N", "name": "Oxford Square Capital Corp. - Closed End Fund", "provable_from": false, "test_issue": "N", "ticker": "OXSQ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Oxford Square Capital Corp. - 5.50% Notes due 2028", "provable_from": false, "test_issue": "N", "ticker": "OXSQG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Oxford Square Capital Corp. - 7.75% Notes due 2030", "provable_from": false, "test_issue": "N", "ticker": "OXSQH", "valid_from": "2026-07-28", "valid_to": null}
@@ -4164,6 +4167,7 @@
 {"category": "S", "etf": "N", "name": "Pinnacle Food Group Limited - Class A Common Shares", "provable_from": false, "test_issue": "N", "ticker": "PFAI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Preferred Bank - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "PFBC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Pathfinder Disciplined US Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "PFDE", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Pathfinder Disciplined Midcap Equity ETF", "provable_from": true, "test_issue": "N", "ticker": "PFDM", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Preferred and Income Securities ETF", "provable_from": false, "test_issue": "N", "ticker": "PFF", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Principal Financial Group Inc - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "PFG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco Dorsey Wright Financial Momentum ETF", "provable_from": false, "test_issue": "N", "ticker": "PFI", "valid_from": "2026-07-28", "valid_to": null}
@@ -5915,6 +5919,7 @@
 {"category": "S", "etf": "N", "name": "XPEL, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XPEL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Expion360 Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XPON", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
 {"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "XPON", "valid_from": "2026-08-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "KICK CPU Index ETF", "provable_from": true, "test_issue": "N", "ticker": "XPU", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "NEOS Boosted Nasdaq-100 High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "XQQI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "DENTSPLY SIRONA Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XRAY", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Canary XRP ETF", "provable_from": false, "test_issue": "N", "ticker": "XRPC", "valid_from": "2026-07-28", "valid_to": null}
