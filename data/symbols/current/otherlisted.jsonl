@@ -179,12 +179,6 @@
 {"etf": "N", "exchange": "N", "name": "American Healthcare REIT, Inc. Common Stock", "test_issue": "N", "ticker": "AHR"}
 {"etf": "N", "exchange": "N", "name": "AH Realty Trust, Inc. Common Stock", "test_issue": "N", "ticker": "AHRT"}
 {"etf": "N", "exchange": "N", "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock", "test_issue": "N", "ticker": "AHRT$A"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc Common Stock", "test_issue": "N", "ticker": "AHT"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock", "test_issue": "N", "ticker": "AHT$D"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock", "test_issue": "N", "ticker": "AHT$F"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock", "test_issue": "N", "ticker": "AHT$G"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock", "test_issue": "N", "ticker": "AHT$H"}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock", "test_issue": "N", "ticker": "AHT$I"}
 {"etf": "Y", "exchange": "P", "name": "American Century Select High Yield ETF", "test_issue": "N", "ticker": "AHYB"}
 {"etf": "N", "exchange": "N", "name": "C3.ai, Inc. Class A Common Stock", "test_issue": "N", "ticker": "AI"}
 {"etf": "N", "exchange": "A", "name": "AIB Data Centers Inc. Common Stock", "test_issue": "N", "ticker": "AIB"}
@@ -3704,7 +3698,7 @@
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Flexible Income ETF", "test_issue": "N", "ticker": "JFLI"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Flexible Debt ETF", "test_issue": "N", "ticker": "JFLX"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Floating Rate Income Fund Common Stock", "test_issue": "N", "ticker": "JFR"}
-{"etf": "N", "exchange": "N", "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "JGH"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "JGH"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Active Growth ETF", "test_issue": "N", "ticker": "JGRO"}
 {"etf": "Y", "exchange": "P", "name": "Jensen Quality Growth ETF", "test_issue": "N", "ticker": "JGRW"}
 {"etf": "Y", "exchange": "P", "name": "John Hancock Fundamental All Cap Core ETF", "test_issue": "N", "ticker": "JHAC"}
@@ -4581,7 +4575,6 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Quality Fund III, Inc Common Stock", "test_issue": "N", "ticker": "MYI"}
 {"etf": "Y", "exchange": "Z", "name": "Cambria Micro and SmallCap Shareholder Yield ETF", "test_issue": "N", "ticker": "MYLD"}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield New York Quality Fund, Inc.Common Stock", "test_issue": "N", "ticker": "MYN"}
-{"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares", "test_issue": "N", "ticker": "MYND"}
 {"etf": "N", "exchange": "A", "name": "Myomo Inc. Common Stock", "test_issue": "N", "ticker": "MYO"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short MidCap400", "test_issue": "N", "ticker": "MYY"}
 {"etf": "N", "exchange": "N", "name": "MOZAYYX Acquisition Corp. Class A Ordinary Shares", "test_issue": "N", "ticker": "MZYX"}
@@ -4591,7 +4584,7 @@
 {"etf": "N", "exchange": "N", "name": "N-able, Inc. Common Stock", "test_issue": "N", "ticker": "NABL"}
 {"etf": "N", "exchange": "N", "name": "Nuveen California Quality Municipal Income Fund", "test_issue": "N", "ticker": "NAC"}
 {"etf": "Y", "exchange": "P", "name": "Impact Shares NAACP Minority Empowerment ETF", "test_issue": "N", "ticker": "NACP"}
-{"etf": "N", "exchange": "N", "name": "Nuveen Quality Municipal Income Fund Common Stock", "test_issue": "N", "ticker": "NAD"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest", "test_issue": "N", "ticker": "NAD"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily Homebuilders & Supplies Bull 3X ETF", "test_issue": "N", "ticker": "NAIL"}
 {"etf": "N", "exchange": "A", "name": "Northern Dynasty Minerals, Ltd. Common Stock", "test_issue": "N", "ticker": "NAK"}
 {"etf": "N", "exchange": "N", "name": "Nuveen New York Quality Municipal Income Fund Common Stock", "test_issue": "N", "ticker": "NAN"}
@@ -4641,7 +4634,7 @@
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc A Ordinary Shares", "test_issue": "N", "ticker": "NE"}
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc Tranche 2 Warrants", "test_issue": "N", "ticker": "NE.A"}
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc Tranche 1 Warrants", "test_issue": "N", "ticker": "NE.W"}
-{"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01", "test_issue": "N", "ticker": "NEA"}
+{"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "NEA"}
 {"etf": "Y", "exchange": "Z", "name": "iShares Short Duration Bond Active ETF", "test_issue": "N", "ticker": "NEAR"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long NBIS Daily ETF", "test_issue": "N", "ticker": "NEBX"}
 {"etf": "Y", "exchange": "P", "name": "xETFs AI Bottlenecks ETF", "test_issue": "N", "ticker": "NECK"}
@@ -4723,7 +4716,7 @@
 {"etf": "Y", "exchange": "P", "name": "NovaTide Flexible Allocation ETF", "test_issue": "N", "ticker": "NMBL"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Municipal Credit Opportunities Fund Common Shares", "test_issue": "N", "ticker": "NMCO"}
 {"etf": "N", "exchange": "N", "name": "Nouveau Monde Graphite Inc. Common Shares", "test_issue": "N", "ticker": "NMG"}
-{"etf": "N", "exchange": "N", "name": "Nuveen Municipal Income Fund, Inc. Common Stock", "test_issue": "N", "ticker": "NMI"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Municipal High Income Fund, Inc. Common Stock", "test_issue": "N", "ticker": "NMI"}
 {"etf": "N", "exchange": "A", "name": "Neuberger Energy Infrastructure and Income Fund Inc. Common Stock", "test_issue": "N", "ticker": "NML"}
 {"etf": "N", "exchange": "N", "name": "Navios Maritime Partners LP Common Units Representing Limited Partner Interests", "test_issue": "N", "ticker": "NMM"}
 {"etf": "N", "exchange": "N", "name": "Nomura Holdings Inc ADR American Depositary Shares", "test_issue": "N", "ticker": "NMR"}
@@ -4754,7 +4747,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi NOW 2x Daily ETF", "test_issue": "N", "ticker": "NOWX"}
 {"etf": "N", "exchange": "N", "name": "Neptune Insurance Holdings Inc. Class A Common Stock", "test_issue": "N", "ticker": "NP"}
 {"etf": "N", "exchange": "N", "name": "Northpointe Bancshares, Inc. Common Stock", "test_issue": "N", "ticker": "NPB"}
-{"etf": "N", "exchange": "N", "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "NPCT"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "NPCT"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Variable Rate Preferred & Income Fund Common Shares", "test_issue": "N", "ticker": "NPFD"}
 {"etf": "Y", "exchange": "Z", "name": "NPF Core Equity ETF", "test_issue": "N", "ticker": "NPFE"}
 {"etf": "N", "exchange": "N", "name": "National Presto Industries, Inc. Common Stock", "test_issue": "N", "ticker": "NPK"}

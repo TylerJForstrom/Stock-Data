@@ -190,12 +190,12 @@
 {"etf": "N", "exchange": "N", "name": "American Healthcare REIT, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AHR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "AH Realty Trust, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AHRT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHRT$A", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$D", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$F", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$G", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$H", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$I", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$D", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$F", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$G", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$H", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "AHT$I", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
 {"etf": "Y", "exchange": "P", "name": "American Century Select High Yield ETF", "provable_from": false, "test_issue": "N", "ticker": "AHYB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "C3.ai, Inc. Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "AIB Data Centers Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AIB", "valid_from": "2026-07-28", "valid_to": null}
@@ -3916,7 +3916,8 @@
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Flexible Income ETF", "provable_from": false, "test_issue": "N", "ticker": "JFLI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Flexible Debt ETF", "provable_from": false, "test_issue": "N", "ticker": "JFLX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen Floating Rate Income Fund Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JFR", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "JGH", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "JGH", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "JGH", "valid_from": "2026-12-05", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Active Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "JGRO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Jensen Quality Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "JGRW", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "John Hancock Fundamental All Cap Core ETF", "provable_from": false, "test_issue": "N", "ticker": "JHAC", "valid_from": "2026-07-28", "valid_to": null}
@@ -4860,7 +4861,7 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Quality Fund III, Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MYI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Cambria Micro and SmallCap Shareholder Yield ETF", "provable_from": false, "test_issue": "N", "ticker": "MYLD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield New York Quality Fund, Inc.Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MYN", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "MYND", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "MYND", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
 {"etf": "N", "exchange": "A", "name": "Myomo Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MYO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short MidCap400", "provable_from": false, "test_issue": "N", "ticker": "MYY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "MOZAYYX Acquisition Corp. Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "MZYX", "valid_from": "2026-07-28", "valid_to": null}
@@ -4870,7 +4871,8 @@
 {"etf": "N", "exchange": "N", "name": "N-able, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NABL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen California Quality Municipal Income Fund", "provable_from": false, "test_issue": "N", "ticker": "NAC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Impact Shares NAACP Minority Empowerment ETF", "provable_from": false, "test_issue": "N", "ticker": "NACP", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Nuveen Quality Municipal Income Fund Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAD", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Nuveen Quality Municipal Income Fund Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAD", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "NAD", "valid_from": "2026-12-05", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily Homebuilders & Supplies Bull 3X ETF", "provable_from": false, "test_issue": "N", "ticker": "NAIL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Northern Dynasty Minerals, Ltd. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAK", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen New York Quality Municipal Income Fund Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAN", "valid_from": "2026-07-28", "valid_to": null}
@@ -4923,7 +4925,8 @@
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "NE", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc Tranche 2 Warrants", "provable_from": false, "test_issue": "N", "ticker": "NE.A", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Noble Corporation plc Tranche 1 Warrants", "provable_from": false, "test_issue": "N", "ticker": "NE.W", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01", "provable_from": false, "test_issue": "N", "ticker": "NEA", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01", "provable_from": false, "test_issue": "N", "ticker": "NEA", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "NEA", "valid_from": "2026-12-05", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "iShares Short Duration Bond Active ETF", "provable_from": false, "test_issue": "N", "ticker": "NEAR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long NBIS Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "NEBX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "xETFs AI Bottlenecks ETF", "provable_from": true, "test_issue": "N", "ticker": "NECK", "valid_from": "2026-09-23", "valid_to": null}
@@ -5012,7 +5015,8 @@
 {"etf": "N", "exchange": "N", "name": "Nuveen Municipal Credit Opportunities Fund Rights (expiring October 7, 2026) Rights", "provable_from": true, "test_issue": "N", "ticker": "NMCO.R", "valid_from": "2026-09-10", "valid_to": "2026-10-07"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Municipal Credit Opportunities Fund Rights (expiring October 7, 2026) Rights when issued", "provable_from": true, "test_issue": "N", "ticker": "NMCO.V", "valid_from": "2026-09-04", "valid_to": "2026-09-10"}
 {"etf": "N", "exchange": "N", "name": "Nouveau Monde Graphite Inc. Common Shares", "provable_from": false, "test_issue": "N", "ticker": "NMG", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Nuveen Municipal Income Fund, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NMI", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Nuveen Municipal Income Fund, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NMI", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Municipal High Income Fund, Inc. Common Stock", "provable_from": true, "test_issue": "N", "ticker": "NMI", "valid_from": "2026-12-05", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Neuberger Energy Infrastructure and Income Fund Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NML", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Navios Maritime Partners LP Common Units Representing Limited Partner Interests", "provable_from": false, "test_issue": "N", "ticker": "NMM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nomura Holdings Inc ADR American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "NMR", "valid_from": "2026-07-28", "valid_to": null}
@@ -5046,7 +5050,8 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi NOW 2x Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "NOWX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Neptune Insurance Holdings Inc. Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Northpointe Bancshares, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NPB", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "NPCT", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "NPCT", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "N", "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "NPCT", "valid_from": "2026-12-05", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen Variable Rate Preferred & Income Fund Common Shares", "provable_from": false, "test_issue": "N", "ticker": "NPFD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "NPF Core Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "NPFE", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "National Presto Industries, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NPK", "valid_from": "2026-07-28", "valid_to": null}
