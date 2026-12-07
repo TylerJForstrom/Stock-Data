@@ -2,9 +2,9 @@
   "failures": [],
   "files": [
     {
-      "bytes": 671708,
+      "bytes": 671595,
       "name": "nasdaqlisted.jsonl",
-      "sha256": "3ac89f59cf8b19cb8b07d63afbc793fb09bb15a2455d3324659a26b83314eb9d"
+      "sha256": "800a3fe5fd76e5a3aa9c463f3c856e74c7fc82a7b0dee73eac9a002641adca28"
     },
     {
       "bytes": 945879,
@@ -23,16 +23,16 @@
     }
   ],
   "first_observed": {},
-  "generated_at_utc": "2026-12-06T16:20:44Z",
+  "generated_at_utc": "2026-12-07T20:44:14Z",
   "last_success": {
-    "nasdaqlisted": "2026-12-06",
-    "otherlisted": "2026-12-06",
-    "sec_company_tickers": "2026-12-06",
-    "sec_company_tickers_exchange": "2026-12-06"
+    "nasdaqlisted": "2026-12-07",
+    "otherlisted": "2026-12-07",
+    "sec_company_tickers": "2026-12-07",
+    "sec_company_tickers_exchange": "2026-12-07"
   },
   "license_note": "US-government public-domain source data (17 USC 105); derived work, freely redistributable.",
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-07",
   "source_urls": [
     "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
     "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
