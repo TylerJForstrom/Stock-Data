@@ -152,9 +152,9 @@
 {"category": "G", "etf": "N", "name": "Advanced Flower Capital Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AFCG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust Active Factor International ETF", "provable_from": true, "test_issue": "N", "ticker": "AFDM", "valid_from": "2026-09-14", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust Active Factor Emerging Markets ETF", "provable_from": true, "test_issue": "N", "ticker": "AFEM", "valid_from": "2026-09-14", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Ordinary Share", "provable_from": false, "test_issue": "N", "ticker": "AFJK", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Right", "provable_from": false, "test_issue": "N", "ticker": "AFJKR", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Unit", "provable_from": false, "test_issue": "N", "ticker": "AFJKU", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Ordinary Share", "provable_from": false, "test_issue": "N", "ticker": "AFJK", "valid_from": "2026-07-28", "valid_to": "2026-12-08"}
+{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Right", "provable_from": false, "test_issue": "N", "ticker": "AFJKR", "valid_from": "2026-07-28", "valid_to": "2026-12-08"}
+{"category": "G", "etf": "N", "name": "Aimei Health Technology Co., Ltd - Unit", "provable_from": false, "test_issue": "N", "ticker": "AFJKU", "valid_from": "2026-07-28", "valid_to": "2026-12-08"}
 {"category": "G", "etf": "Y", "name": "ARS Focused Opportunity Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "AFOS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Forafric Global PLC - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "AFRI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Forafric Global PLC - Warrants", "provable_from": false, "test_issue": "N", "ticker": "AFRIW", "valid_from": "2026-07-28", "valid_to": null}
@@ -683,7 +683,7 @@
 {"category": "G", "etf": "N", "name": "Better Home & Finance Holding Company - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BETR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Better Home & Finance Holding Company - Warrant", "provable_from": false, "test_issue": "N", "ticker": "BETRW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Bank First Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BFC", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "BlueFlare, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BFLR", "valid_from": "2026-11-25", "valid_to": null}
+{"category": "S", "etf": "N", "name": "BlueFlare, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BFLR", "valid_from": "2026-11-25", "valid_to": "2026-12-08"}
 {"category": "G", "etf": "Y", "name": "iShares Flexible Equity Active ETF", "provable_from": false, "test_issue": "N", "ticker": "BFLX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Bullfrog AI Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BFRG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Bullfrog AI Holdings, Inc. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "BFRGW", "valid_from": "2026-07-28", "valid_to": null}
@@ -1852,11 +1852,13 @@
 {"category": "Q", "etf": "N", "name": "National Vision Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EYE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "AB Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "EYEG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "EyePoint, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EYPT", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "AlphaDroid NextGen Defensive Momentum ETF", "provable_from": true, "test_issue": "N", "ticker": "EZAI", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "S", "etf": "N", "name": "EZGO Technologies Ltd. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "EZGO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "AlphaDroid Broad Markets Momentum ETF", "provable_from": false, "test_issue": "N", "ticker": "EZMO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "EZCORP, Inc. - Class A Non-Voting Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EZPW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Reliance Global Group, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EZRA", "valid_from": "2026-07-28", "valid_to": "2026-11-10"}
 {"category": "G", "etf": "Y", "name": "AlphaDroid Defensive Sector Rotation ETF", "provable_from": false, "test_issue": "N", "ticker": "EZRO", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF", "provable_from": true, "test_issue": "N", "ticker": "EZSX", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "First Advantage Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Fidelity AAA CLO ETF", "provable_from": false, "test_issue": "N", "ticker": "FAAA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust Alternative Absolute Return Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "FAAR", "valid_from": "2026-07-28", "valid_to": null}
@@ -2901,7 +2903,7 @@
 {"category": "G", "etf": "N", "name": "JATT II Acquisition Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JATT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Jazz Pharmaceuticals plc - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JAZZ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JBDI", "valid_from": "2026-07-28", "valid_to": "2026-11-02"}
-{"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "JBDI", "valid_from": "2026-11-02", "valid_to": null}
+{"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "JBDI", "valid_from": "2026-11-02", "valid_to": "2026-12-08"}
 {"category": "Q", "etf": "N", "name": "J.B. Hunt Transport Services, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JBHT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Jade Biosciences, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JBIO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "JetBlue Airways Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JBLU", "valid_from": "2026-07-28", "valid_to": null}
@@ -3050,7 +3052,8 @@
 {"category": "G", "etf": "Y", "name": "Global X AgTech & Food Innovation ETF", "provable_from": false, "test_issue": "N", "ticker": "KROP", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Keros Therapeutics, Inc. - common stock", "provable_from": false, "test_issue": "N", "ticker": "KROS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Korro Bio, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KRRO", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Korsana Biosciences, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "KRSA", "valid_from": "2026-09-09", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Korsana Biosciences, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "KRSA", "valid_from": "2026-09-09", "valid_to": "2026-12-08"}
+{"category": "S", "etf": "N", "name": "Korsana Biosciences, Inc. - Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "KRSA", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Karat Packaging Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KRT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Kura Sushi USA, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KRUS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Krystal Biotech, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KRYS", "valid_from": "2026-07-28", "valid_to": null}
@@ -3946,8 +3949,9 @@
 {"category": "Q", "etf": "N", "name": "Omada Health, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OMDA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Omeros Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OMER", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Odyssey Marine Exploration, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OMEX", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Ohmyhome Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "OMH", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Ohmyhome Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "OMH", "valid_from": "2026-07-28", "valid_to": "2026-12-08"}
 {"category": "S", "etf": "N", "name": "OMS Energy Technologies Inc. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "OMSE", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Ohmyswift Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "OMSW", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "ON Semiconductor Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ON", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Old National Bancorp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ONB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "ONBPO", "valid_from": "2026-07-28", "valid_to": null}
@@ -4622,6 +4626,7 @@
 {"category": "G", "etf": "Y", "name": "Russell Investments International Developed Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "RINT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Riot Platforms, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RIOT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Reitar Logtech Holdings Limited - Ordinary shares", "provable_from": false, "test_issue": "N", "ticker": "RITR", "valid_from": "2026-07-28", "valid_to": "2026-09-17"}
+{"category": "S", "etf": "N", "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "RITR", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Rivian Automotive, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RIVN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Republic Airways Holdings Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RJET", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Arcadia Biosciences, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RKDA", "valid_from": "2026-07-28", "valid_to": null}
@@ -4922,7 +4927,7 @@
 {"category": "Q", "etf": "N", "name": "Solid Biosciences Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLDB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Slide Insurance Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLDE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Solid Power, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLDP", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "Solid Power, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "SLDPW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Solid Power, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "SLDPW", "valid_from": "2026-07-28", "valid_to": "2026-12-08"}
 {"category": "S", "etf": "N", "name": "Super League Enterprise, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLE", "valid_from": "2026-07-28", "valid_to": "2026-12-03"}
 {"category": "S", "etf": "N", "name": "Smart Logistics Global Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "SLGB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Sol-Gel Technologies Ltd. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "SLGL", "valid_from": "2026-07-28", "valid_to": null}
@@ -6040,4 +6045,5 @@
 {"category": "Q", "etf": "N", "name": "Zevra Therapeutics, Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ZVRA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Zhengye Biotechnology Holding Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "ZYBT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Zymeworks Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ZYME", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "ZYMX", "valid_from": "2026-12-08", "valid_to": null}
 {"category": "S", "etf": "N", "name": "PTL LTD - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "ZYN", "valid_from": "2026-11-13", "valid_to": null}

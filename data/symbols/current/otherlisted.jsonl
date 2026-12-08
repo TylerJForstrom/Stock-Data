@@ -3110,6 +3110,7 @@
 {"etf": "Y", "exchange": "P", "name": "iShares Currency Hedged MSCI Japan ETF", "test_issue": "N", "ticker": "HEWJ"}
 {"etf": "Y", "exchange": "P", "name": "iShares Currency Hedged MSCI Eurozone ETF", "test_issue": "N", "ticker": "HEZU"}
 {"etf": "Y", "exchange": "N", "name": "DGA Core Plus Absolute Return ETF", "test_issue": "N", "ticker": "HF"}
+{"etf": "Y", "exchange": "Z", "name": "NAA Allocation ETF", "test_issue": "N", "ticker": "HFA"}
 {"etf": "Y", "exchange": "N", "name": "Unlimited HFEQ Equity Long/Short ETF", "test_issue": "N", "ticker": "HFEQ"}
 {"etf": "Y", "exchange": "N", "name": "Unlimited HFGM Global Macro ETF", "test_issue": "N", "ticker": "HFGM"}
 {"etf": "Y", "exchange": "Z", "name": "Hartford Large Cap Growth ETF", "test_issue": "N", "ticker": "HFGO"}
@@ -4575,6 +4576,7 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Quality Fund III, Inc Common Stock", "test_issue": "N", "ticker": "MYI"}
 {"etf": "Y", "exchange": "Z", "name": "Cambria Micro and SmallCap Shareholder Yield ETF", "test_issue": "N", "ticker": "MYLD"}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield New York Quality Fund, Inc.Common Stock", "test_issue": "N", "ticker": "MYN"}
+{"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares", "test_issue": "N", "ticker": "MYND"}
 {"etf": "N", "exchange": "A", "name": "Myomo Inc. Common Stock", "test_issue": "N", "ticker": "MYO"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short MidCap400", "test_issue": "N", "ticker": "MYY"}
 {"etf": "N", "exchange": "N", "name": "MOZAYYX Acquisition Corp. Class A Ordinary Shares", "test_issue": "N", "ticker": "MZYX"}
@@ -5921,6 +5923,7 @@
 {"etf": "N", "exchange": "N", "name": "SCE Trust VIII 6.95% Trust Preference Securities", "test_issue": "N", "ticker": "SCE$N"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Enhanced Core Bond ETF", "test_issue": "N", "ticker": "SCEC"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Hedged Equity Premium Income ETF", "test_issue": "N", "ticker": "SCEP"}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Large Cap Value Focused Factor ETF", "test_issue": "N", "ticker": "SCFL"}
 {"etf": "Y", "exchange": "P", "name": "Schwab U.S. Small-Cap ETF", "test_issue": "N", "ticker": "SCHA"}
 {"etf": "Y", "exchange": "P", "name": "Schwab U.S. Broad Market ETF", "test_issue": "N", "ticker": "SCHB"}
 {"etf": "Y", "exchange": "P", "name": "Schwab International Small-Cap Equity ETF", "test_issue": "N", "ticker": "SCHC"}
@@ -5956,14 +5959,17 @@
 {"etf": "Y", "exchange": "P", "name": "Schwab Municipal Bond ETF", "test_issue": "N", "ticker": "SCMB"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Multi-Strategy Income ETF", "test_issue": "N", "ticker": "SCMC"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series", "test_issue": "N", "ticker": "SCMY"}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF", "test_issue": "N", "ticker": "SCNC"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital National Municipal Bond ETF", "test_issue": "N", "ticker": "SCNM"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Bloomberg Crude Oil", "test_issue": "N", "ticker": "SCO"}
 {"etf": "Y", "exchange": "P", "name": "Sprott Physical Copper Trust Units", "test_issue": "N", "ticker": "SCOP"}
 {"etf": "Y", "exchange": "Z", "name": "Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF", "test_issue": "N", "ticker": "SCOW"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Short Duration Bond ETF", "test_issue": "N", "ticker": "SCSB"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series", "test_issue": "N", "ticker": "SCSE"}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Small Cap Value ETF", "test_issue": "N", "ticker": "SCSV"}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Ultra Short Bond ETF", "test_issue": "N", "ticker": "SCUB"}
 {"etf": "Y", "exchange": "P", "name": "Schwab Ultra-Short Income ETF", "test_issue": "N", "ticker": "SCUS"}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Virginia Intermediate Tax-Free ETF", "test_issue": "N", "ticker": "SCVA"}
 {"etf": "Y", "exchange": "P", "name": "Schwab High Yield Bond ETF", "test_issue": "N", "ticker": "SCYB"}
 {"etf": "N", "exchange": "N", "name": "SandRidge Energy, Inc. Common Stock", "test_issue": "N", "ticker": "SD"}
 {"etf": "Y", "exchange": "P", "name": "USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund", "test_issue": "N", "ticker": "SDCI"}
@@ -6159,6 +6165,7 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax SMCI Option Income Strategy ETF", "test_issue": "N", "ticker": "SMCY"}
 {"etf": "Y", "exchange": "P", "name": "Nomura Small and Mid Cap ETF", "test_issue": "N", "ticker": "SMDC"}
 {"etf": "Y", "exchange": "P", "name": "UltraPro Short MidCap400", "test_issue": "N", "ticker": "SMDD"}
+{"etf": "N", "exchange": "N", "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares", "test_issue": "N", "ticker": "SMDS"}
 {"etf": "Y", "exchange": "Z", "name": "ProShares Russell 2000 Dividend Growers ETF", "test_issue": "N", "ticker": "SMDV"}
 {"etf": "Y", "exchange": "P", "name": "Intech S&P Small-Mid Cap Diversified Alpha ETF", "test_issue": "N", "ticker": "SMDX"}
 {"etf": "N", "exchange": "N", "name": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)", "test_issue": "N", "ticker": "SMFG"}

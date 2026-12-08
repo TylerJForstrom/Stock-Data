@@ -3276,6 +3276,7 @@
 {"etf": "Y", "exchange": "P", "name": "iShares Currency Hedged MSCI Japan ETF", "provable_from": false, "test_issue": "N", "ticker": "HEWJ", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "iShares Currency Hedged MSCI Eurozone ETF", "provable_from": false, "test_issue": "N", "ticker": "HEZU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "DGA Core Plus Absolute Return ETF", "provable_from": false, "test_issue": "N", "ticker": "HF", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "NAA Allocation ETF", "provable_from": true, "test_issue": "N", "ticker": "HFA", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "Unlimited HFEQ Equity Long/Short ETF", "provable_from": false, "test_issue": "N", "ticker": "HFEQ", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "Unlimited HFGM Global Macro ETF", "provable_from": false, "test_issue": "N", "ticker": "HFGM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Hartford Large Cap Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "HFGO", "valid_from": "2026-07-28", "valid_to": null}
@@ -4862,6 +4863,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Cambria Micro and SmallCap Shareholder Yield ETF", "provable_from": false, "test_issue": "N", "ticker": "MYLD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield New York Quality Fund, Inc.Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MYN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "MYND", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
+{"etf": "N", "exchange": "A", "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "MYND", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Myomo Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MYO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short MidCap400", "provable_from": false, "test_issue": "N", "ticker": "MYY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "MOZAYYX Acquisition Corp. Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "MZYX", "valid_from": "2026-07-28", "valid_to": null}
@@ -6287,6 +6289,7 @@
 {"etf": "N", "exchange": "N", "name": "SCE Trust VIII 6.95% Trust Preference Securities", "provable_from": false, "test_issue": "N", "ticker": "SCE$N", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Enhanced Core Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCEC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Hedged Equity Premium Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SCEP", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Large Cap Value Focused Factor ETF", "provable_from": true, "test_issue": "N", "ticker": "SCFL", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Schwab U.S. Small-Cap ETF", "provable_from": false, "test_issue": "N", "ticker": "SCHA", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Schwab U.S. Broad Market ETF", "provable_from": false, "test_issue": "N", "ticker": "SCHB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Schwab International Small-Cap Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "SCHC", "valid_from": "2026-07-28", "valid_to": null}
@@ -6322,14 +6325,17 @@
 {"etf": "Y", "exchange": "P", "name": "Schwab Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCMB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Multi-Strategy Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SCMC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series", "provable_from": false, "test_issue": "N", "ticker": "SCMY", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF", "provable_from": true, "test_issue": "N", "ticker": "SCNC", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital National Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCNM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Bloomberg Crude Oil", "provable_from": false, "test_issue": "N", "ticker": "SCO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Sprott Physical Copper Trust Units", "provable_from": false, "test_issue": "N", "ticker": "SCOP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF", "provable_from": false, "test_issue": "N", "ticker": "SCOW", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Short Duration Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCSB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series", "provable_from": true, "test_issue": "N", "ticker": "SCSE", "valid_from": "2026-09-15", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Small Cap Value ETF", "provable_from": true, "test_issue": "N", "ticker": "SCSV", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Sterling Capital Ultra Short Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCUB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Schwab Ultra-Short Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SCUS", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "Sterling Capital Virginia Intermediate Tax-Free ETF", "provable_from": true, "test_issue": "N", "ticker": "SCVA", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Schwab High Yield Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "SCYB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "SandRidge Energy, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund", "provable_from": false, "test_issue": "N", "ticker": "SDCI", "valid_from": "2026-07-28", "valid_to": null}
@@ -6533,6 +6539,7 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax SMCI Option Income Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "SMCY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Nomura Small and Mid Cap ETF", "provable_from": true, "test_issue": "N", "ticker": "SMDC", "valid_from": "2026-11-09", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "UltraPro Short MidCap400", "provable_from": false, "test_issue": "N", "ticker": "SMDD", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares", "provable_from": true, "test_issue": "N", "ticker": "SMDS", "valid_from": "2026-12-08", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "ProShares Russell 2000 Dividend Growers ETF", "provable_from": false, "test_issue": "N", "ticker": "SMDV", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Intech S&P Small-Mid Cap Diversified Alpha ETF", "provable_from": false, "test_issue": "N", "ticker": "SMDX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)", "provable_from": false, "test_issue": "N", "ticker": "SMFG", "valid_from": "2026-07-28", "valid_to": null}
