@@ -440,9 +440,6 @@
 {"category": "G", "etf": "Y", "name": "Direxion Daily ASML Bull 2X ETF", "test_issue": "N", "ticker": "ASMU"}
 {"category": "Q", "etf": "N", "name": "Ascendis Pharma A/S - Ordinary Share", "test_issue": "N", "ticker": "ASND"}
 {"category": "Q", "etf": "N", "name": "Academy Sports and Outdoors, Inc. - Common Stock", "test_issue": "N", "ticker": "ASO"}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "ASPC"}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Right", "test_issue": "N", "ticker": "ASPCR"}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Unit", "test_issue": "N", "ticker": "ASPCU"}
 {"category": "Q", "etf": "N", "name": "Aspen Neuroscience, Inc. - Common Stock", "test_issue": "N", "ticker": "ASPE"}
 {"category": "S", "etf": "N", "name": "ASP Isotopes Inc. - Common Stock", "test_issue": "N", "ticker": "ASPI"}
 {"category": "Q", "etf": "N", "name": "Altisource Portfolio Solutions S.A. - Common Stock", "test_issue": "N", "ticker": "ASPS"}
@@ -653,6 +650,8 @@
 {"category": "G", "etf": "Y", "name": "iShares USD Green Bond ETF", "test_issue": "N", "ticker": "BGRN"}
 {"category": "G", "etf": "Y", "name": "iShares Large Cap Growth Active ETF", "test_issue": "N", "ticker": "BGRO"}
 {"category": "G", "etf": "Y", "name": "Baillie Gifford U.S. Equity Growth ETF", "test_issue": "N", "ticker": "BGUS"}
+{"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Class A Ordinary Shares", "test_issue": "N", "ticker": "BHAI"}
+{"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Rights", "test_issue": "N", "ticker": "BHAIR"}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Units", "test_issue": "N", "ticker": "BHAIU"}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp - Class A Ordinary Shares", "test_issue": "N", "ticker": "BHAV"}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp - Rights", "test_issue": "N", "ticker": "BHAVR"}
@@ -709,7 +708,7 @@
 {"category": "Q", "etf": "N", "name": "BillionToOne, Inc. - Class A common stock", "test_issue": "N", "ticker": "BLLN"}
 {"category": "Q", "etf": "N", "name": "Bloomin' Brands, Inc. - Common Stock", "test_issue": "N", "ticker": "BLMN"}
 {"category": "S", "etf": "N", "name": "Beeline Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "BLNE"}
-{"category": "S", "etf": "N", "name": "Blink Charging Co. - Common Stock", "test_issue": "N", "ticker": "BLNK"}
+{"category": "S", "etf": "N", "name": "Blink Energy Co. - Common Stock", "test_issue": "N", "ticker": "BLNK"}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "BLRK"}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Units", "test_issue": "N", "ticker": "BLRKU"}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Warrants", "test_issue": "N", "ticker": "BLRKW"}
@@ -910,6 +909,7 @@
 {"category": "Q", "etf": "N", "name": "CAE Inc - Common Shares", "test_issue": "N", "ticker": "CAE"}
 {"category": "G", "etf": "N", "name": "Cantor Equity Partners VII, Inc. - Class A Ordinary Shares", "test_issue": "N", "ticker": "CAES"}
 {"category": "G", "etf": "Y", "name": "Pacer US Small Cap Cash Cows Growth Leaders ETF", "test_issue": "N", "ticker": "CAFG"}
+{"category": "G", "etf": "Y", "name": "Calamos Nasdaq Autocallable Growth ETF", "test_issue": "N", "ticker": "CAGQ"}
 {"category": "Q", "etf": "N", "name": "Caris Life Sciences, Inc. - Common Stock", "test_issue": "N", "ticker": "CAI"}
 {"category": "G", "etf": "N", "name": "Collective Acquisition Corp. II - Class A Ordinary Shares", "test_issue": "N", "ticker": "CAII"}
 {"category": "G", "etf": "N", "name": "Collective Acquisition Corp. II - Units", "test_issue": "N", "ticker": "CAIIU"}
@@ -982,6 +982,7 @@
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Unit", "test_issue": "N", "ticker": "CCIIU"}
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Warrant", "test_issue": "N", "ticker": "CCIIW"}
 {"category": "G", "etf": "N", "name": "CareCloud, Inc. - Common Stock", "test_issue": "N", "ticker": "CCLD"}
+{"category": "G", "etf": "Y", "name": "Carbon Collective Long Horizon Core Equity ETF", "test_issue": "N", "ticker": "CCLO"}
 {"category": "G", "etf": "Y", "name": "Roundhill MLCC & Electronic Components ETF", "test_issue": "N", "ticker": "CCML"}
 {"category": "Q", "etf": "N", "name": "CNB Financial Corporation - Common Stock", "test_issue": "N", "ticker": "CCNE"}
 {"category": "Q", "etf": "N", "name": "CNB Financial Corporation - Depositary shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed- Rate Non-Cumulative Perpetual Preferred Stock", "test_issue": "N", "ticker": "CCNEP"}
@@ -2683,7 +2684,6 @@
 {"category": "Q", "etf": "N", "name": "JAKKS Pacific, Inc. - Common Stock", "test_issue": "N", "ticker": "JAKK"}
 {"category": "G", "etf": "N", "name": "Janux Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "JANX"}
 {"category": "G", "etf": "Y", "name": "Horizon Kinetics Japan Owner Operator ETF", "test_issue": "N", "ticker": "JAPN"}
-{"category": "G", "etf": "N", "name": "JATT II Acquisition Corp - Ordinary Shares", "test_issue": "N", "ticker": "JATT"}
 {"category": "Q", "etf": "N", "name": "Jazz Pharmaceuticals plc - Ordinary Shares", "test_issue": "N", "ticker": "JAZZ"}
 {"category": "Q", "etf": "N", "name": "J.B. Hunt Transport Services, Inc. - Common Stock", "test_issue": "N", "ticker": "JBHT"}
 {"category": "S", "etf": "N", "name": "Jade Biosciences, Inc. - Common Stock", "test_issue": "N", "ticker": "JBIO"}
@@ -2835,7 +2835,6 @@
 {"category": "Q", "etf": "N", "name": "Kyntra Bio, Inc. - Common Stock", "test_issue": "N", "ticker": "KYNB"}
 {"category": "Q", "etf": "N", "name": "Kyverna Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "KYTX"}
 {"category": "S", "etf": "N", "name": "Kazia Therapeutics Limited - American Depositary Shares", "test_issue": "N", "ticker": "KZIA"}
-{"category": "Q", "etf": "N", "name": "Standard BioTools Inc. - Common Stock", "test_issue": "N", "ticker": "LAB"}
 {"category": "S", "etf": "N", "name": "Lakewood-Amedex Biotherapeutics Inc. - Common Stock", "test_issue": "N", "ticker": "LABT"}
 {"category": "Q", "etf": "N", "name": "SEALSQ Corp - Ordinary Shares", "test_issue": "N", "ticker": "LAES"}
 {"category": "G", "etf": "N", "name": "LaFayette Acquisition Corp. - Ordinary Share", "test_issue": "N", "ticker": "LAFA"}
@@ -4915,6 +4914,7 @@
 {"category": "G", "etf": "N", "name": "TriSalus Life Sciences, Inc. - Common Stock", "test_issue": "N", "ticker": "TLSI"}
 {"category": "G", "etf": "N", "name": "TriSalus Life Sciences, Inc. - Warrant", "test_issue": "N", "ticker": "TLSIW"}
 {"category": "G", "etf": "Y", "name": "iShares 20+ Year Treasury Bond ETF", "test_issue": "N", "ticker": "TLT"}
+{"category": "S", "etf": "N", "name": "Talawar Tx Inc. - Common stock", "test_issue": "N", "ticker": "TLWR"}
 {"category": "Q", "etf": "N", "name": "Telix Pharmaceuticals Limited - American Depositary Shares", "test_issue": "N", "ticker": "TLX"}
 {"category": "G", "etf": "Y", "name": "Thornburg Multi Sector Bond ETF", "test_issue": "N", "ticker": "TMB"}
 {"category": "Q", "etf": "N", "name": "TMC the metals company Inc. - Common Stock", "test_issue": "N", "ticker": "TMC"}
@@ -4972,6 +4972,7 @@
 {"category": "Q", "etf": "N", "name": "Thomson Reuters Corp - Common Shares", "test_issue": "N", "ticker": "TRI"}
 {"category": "Q", "etf": "N", "name": "Trinity Biotech plc - American Depositary Shares", "test_issue": "N", "ticker": "TRIB"}
 {"category": "Q", "etf": "N", "name": "TripAdvisor, Inc. - Common Stock", "test_issue": "N", "ticker": "TRIP"}
+{"category": "Q", "etf": "N", "name": "Treeline Biosciences, Inc.  - Common Stock", "test_issue": "N", "ticker": "TRLN"}
 {"category": "Q", "etf": "N", "name": "Trimble Inc. - Common Stock", "test_issue": "N", "ticker": "TRMB"}
 {"category": "Q", "etf": "N", "name": "TORM plc - Class A Common Stock", "test_issue": "N", "ticker": "TRMD"}
 {"category": "Q", "etf": "N", "name": "Trustmark Corporation - Common Stock", "test_issue": "N", "ticker": "TRMK"}

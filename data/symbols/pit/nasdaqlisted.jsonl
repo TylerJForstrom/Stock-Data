@@ -471,9 +471,9 @@
 {"category": "G", "etf": "Y", "name": "Direxion Daily ASML Bull 2X ETF", "provable_from": false, "test_issue": "N", "ticker": "ASMU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Ascendis Pharma A/S - Ordinary Share", "provable_from": false, "test_issue": "N", "ticker": "ASND", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Academy Sports and Outdoors, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ASO", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "ASPC", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Right", "provable_from": false, "test_issue": "N", "ticker": "ASPCR", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Unit", "provable_from": false, "test_issue": "N", "ticker": "ASPCU", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "ASPC", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Right", "provable_from": false, "test_issue": "N", "ticker": "ASPCR", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"category": "S", "etf": "N", "name": "A SPAC III Acquisition Corp. - Unit", "provable_from": false, "test_issue": "N", "ticker": "ASPCU", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"category": "Q", "etf": "N", "name": "Aspen Neuroscience, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "ASPE", "valid_from": "2026-10-30", "valid_to": null}
 {"category": "S", "etf": "N", "name": "ASP Isotopes Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ASPI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Altisource Portfolio Solutions S.A. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ASPS", "valid_from": "2026-07-28", "valid_to": null}
@@ -705,6 +705,8 @@
 {"category": "G", "etf": "Y", "name": "iShares USD Green Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BGRN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Large Cap Growth Active ETF", "provable_from": false, "test_issue": "N", "ticker": "BGRO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Baillie Gifford U.S. Equity Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "BGUS", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "BHAI", "valid_from": "2026-12-09", "valid_to": null}
+{"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Rights", "provable_from": true, "test_issue": "N", "ticker": "BHAIR", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp II - Units", "provable_from": true, "test_issue": "N", "ticker": "BHAIU", "valid_from": "2026-10-29", "valid_to": null}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "BHAV", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "BHAV Acquisition Corp - Rights", "provable_from": false, "test_issue": "N", "ticker": "BHAVR", "valid_from": "2026-07-28", "valid_to": null}
@@ -766,7 +768,8 @@
 {"category": "Q", "etf": "N", "name": "BillionToOne, Inc. - Class A common stock", "provable_from": false, "test_issue": "N", "ticker": "BLLN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Bloomin' Brands, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BLMN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Beeline Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BLNE", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Blink Charging Co. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BLNK", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Blink Charging Co. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BLNK", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"category": "S", "etf": "N", "name": "Blink Energy Co. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BLNK", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "BLRK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Units", "provable_from": false, "test_issue": "N", "ticker": "BLRKU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Bluerock Acquisition Corp. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "BLRKW", "valid_from": "2026-07-28", "valid_to": null}
@@ -985,6 +988,7 @@
 {"category": "Q", "etf": "N", "name": "CAE Inc - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "CAE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Cantor Equity Partners VII, Inc. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAES", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Pacer US Small Cap Cash Cows Growth Leaders ETF", "provable_from": false, "test_issue": "N", "ticker": "CAFG", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Calamos Nasdaq Autocallable Growth ETF", "provable_from": true, "test_issue": "N", "ticker": "CAGQ", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Caris Life Sciences, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CAI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Collective Acquisition Corp. II - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAII", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Collective Acquisition Corp. II - Units", "provable_from": false, "test_issue": "N", "ticker": "CAIIU", "valid_from": "2026-07-28", "valid_to": null}
@@ -1058,6 +1062,7 @@
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Unit", "provable_from": false, "test_issue": "N", "ticker": "CCIIU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Cohen Circle Acquisition Corp. II - Warrant", "provable_from": false, "test_issue": "N", "ticker": "CCIIW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "CareCloud, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CCLD", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Carbon Collective Long Horizon Core Equity ETF", "provable_from": true, "test_issue": "N", "ticker": "CCLO", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Roundhill MLCC & Electronic Components ETF", "provable_from": true, "test_issue": "N", "ticker": "CCML", "valid_from": "2026-09-10", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "CNB Financial Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CCNE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "CNB Financial Corporation - Depositary shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed- Rate Non-Cumulative Perpetual Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "CCNEP", "valid_from": "2026-07-28", "valid_to": null}
@@ -2900,7 +2905,7 @@
 {"category": "Q", "etf": "N", "name": "JAKKS Pacific, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JAKK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Janux Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JANX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Horizon Kinetics Japan Owner Operator ETF", "provable_from": false, "test_issue": "N", "ticker": "JAPN", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "JATT II Acquisition Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JATT", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "JATT II Acquisition Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JATT", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"category": "Q", "etf": "N", "name": "Jazz Pharmaceuticals plc - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JAZZ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JBDI", "valid_from": "2026-07-28", "valid_to": "2026-11-02"}
 {"category": "S", "etf": "N", "name": "JBDI Holdings Limited - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "JBDI", "valid_from": "2026-11-02", "valid_to": "2026-12-08"}
@@ -3082,7 +3087,7 @@
 {"category": "Q", "etf": "N", "name": "Kyntra Bio, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KYNB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Kyverna Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KYTX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Kazia Therapeutics Limited - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "KZIA", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "Standard BioTools Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "LAB", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Standard BioTools Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "LAB", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"category": "S", "etf": "N", "name": "Lakewood-Amedex Biotherapeutics Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "LABT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long LAC Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "LACG", "valid_from": "2026-07-28", "valid_to": "2026-07-29"}
 {"category": "Q", "etf": "N", "name": "SEALSQ Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "LAES", "valid_from": "2026-07-28", "valid_to": null}
@@ -5323,6 +5328,7 @@
 {"category": "G", "etf": "N", "name": "TriSalus Life Sciences, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TLSI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "TriSalus Life Sciences, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "TLSIW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares 20+ Year Treasury Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "TLT", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Talawar Tx Inc. - Common stock", "provable_from": true, "test_issue": "N", "ticker": "TLWR", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Telix Pharmaceuticals Limited - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "TLX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Thornburg Multi Sector Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "TMB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "TMC the metals company Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TMC", "valid_from": "2026-07-28", "valid_to": null}
@@ -5385,6 +5391,7 @@
 {"category": "Q", "etf": "N", "name": "Thomson Reuters Corp - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "TRI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Trinity Biotech plc - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "TRIB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "TripAdvisor, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TRIP", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Treeline Biosciences, Inc.  - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "TRLN", "valid_from": "2026-12-09", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Trimble Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TRMB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "TORM plc - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TRMD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Trustmark Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TRMK", "valid_from": "2026-07-28", "valid_to": null}

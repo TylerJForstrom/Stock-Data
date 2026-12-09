@@ -481,7 +481,7 @@
 {"cik": 1051512, "exchange": "NYSE", "provable_from": false, "ticker": "TDS", "title": "TELEPHONE & DATA SYSTEMS INC /DE/", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1051512, "exchange": "NYSE", "provable_from": false, "ticker": "TDS-PU", "title": "TELEPHONE & DATA SYSTEMS INC /DE/", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1051512, "exchange": "NYSE", "provable_from": false, "ticker": "TDS-PV", "title": "TELEPHONE & DATA SYSTEMS INC /DE/", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1051512, "exchange": null, "provable_from": true, "ticker": "TDSPRV", "title": "TELEPHONE & DATA SYSTEMS INC /DE/", "valid_from": "2026-11-10", "valid_to": null}
+{"cik": 1051512, "exchange": null, "provable_from": true, "ticker": "TDSPRV", "title": "TELEPHONE & DATA SYSTEMS INC /DE/", "valid_from": "2026-11-10", "valid_to": "2026-12-09"}
 {"cik": 1051627, "exchange": "Nasdaq", "provable_from": false, "ticker": "AXTI", "title": "AXT INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1052354, "exchange": null, "provable_from": false, "ticker": "MADL", "title": "MAN AHL DIVERSIFIED I LP", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1052752, "exchange": "NYSE", "provable_from": false, "ticker": "GTY", "title": "GETTY REALTY CORP /MD/", "valid_from": "2026-07-28", "valid_to": null}
@@ -724,7 +724,7 @@
 {"cik": 1084048, "exchange": "Nasdaq", "provable_from": false, "ticker": "ZD", "title": "ZIFF DAVIS, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1084201, "exchange": "Nasdaq", "provable_from": false, "ticker": "SVA", "title": "SINOVAC BIOTECH LTD", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1084267, "exchange": "OTC", "provable_from": false, "ticker": "MOBQ", "title": "Mobiquity Technologies, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1084267, "exchange": "OTC", "provable_from": false, "ticker": "MOBQW", "title": "Mobiquity Technologies, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1084267, "exchange": "OTC", "provable_from": false, "ticker": "MOBQW", "title": "Mobiquity Technologies, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1084475, "exchange": "OTC", "provable_from": false, "ticker": "NIHK", "title": "Video River Networks, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1084551, "exchange": "OTC", "provable_from": false, "ticker": "CRDV", "title": "Community Redevelopment Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1084554, "exchange": "Nasdaq", "provable_from": false, "ticker": "LTBR", "title": "LIGHTBRIDGE Corp", "valid_from": "2026-07-28", "valid_to": null}
@@ -830,6 +830,7 @@
 {"cik": 1098462, "exchange": "OTC", "provable_from": false, "ticker": "MTLK", "title": "METALINK LTD", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1098482, "exchange": "OTC", "provable_from": false, "ticker": "INNI", "title": "Innovaro, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-11-07"}
 {"cik": 1098482, "exchange": null, "provable_from": true, "ticker": "INNI", "title": "Innovaro, Inc.", "valid_from": "2026-11-07", "valid_to": "2026-11-10"}
+{"cik": 1098482, "exchange": "OTC", "provable_from": true, "ticker": "INNI", "title": "Innovaro, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1098482, "exchange": "OTC", "provable_from": true, "ticker": "INNID", "title": "Innovaro, Inc.", "valid_from": "2026-10-28", "valid_to": null}
 {"cik": 1098972, "exchange": "Nasdaq", "provable_from": false, "ticker": "AGEN", "title": "AGENUS INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1099160, "exchange": "Nasdaq", "provable_from": false, "ticker": "BBGI", "title": "BEASLEY BROADCAST GROUP INC", "valid_from": "2026-07-28", "valid_to": null}
@@ -840,7 +841,8 @@
 {"cik": 1099234, "exchange": "OTC", "provable_from": false, "ticker": "MLMC", "title": "FrankSpeech Network, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1099369, "exchange": "OTC", "provable_from": false, "ticker": "DSNY", "title": "DESTINY MEDIA TECHNOLOGIES INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1099590, "exchange": "Nasdaq", "provable_from": false, "ticker": "MELI", "title": "MERCADOLIBRE INC", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1099668, "exchange": "OTC", "provable_from": false, "ticker": "FOTB", "title": "FIRST OTTAWA BANCSHARES, INC.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1099668, "exchange": "OTC", "provable_from": true, "ticker": "ACBT", "title": "FIRST OTTAWA BANCSHARES, INC.", "valid_from": "2026-12-09", "valid_to": null}
+{"cik": 1099668, "exchange": "OTC", "provable_from": false, "ticker": "FOTB", "title": "FIRST OTTAWA BANCSHARES, INC.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1099800, "exchange": "NYSE", "provable_from": false, "ticker": "EW", "title": "Edwards Lifesciences Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1100682, "exchange": "NYSE", "provable_from": false, "ticker": "CRL", "title": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1101026, "exchange": "OTC", "provable_from": false, "ticker": "ZIVO", "title": "Zivo Bioscience, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -1310,7 +1312,7 @@
 {"cik": 1190935, "exchange": "NYSE", "provable_from": false, "ticker": "PTY", "title": "PIMCO CORPORATE & INCOME OPPORTUNITY FUND", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1191070, "exchange": "Nasdaq", "provable_from": false, "ticker": "NEUP", "title": "Neuphoria Therapeutics Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1191832, "exchange": "OTC", "provable_from": false, "ticker": "KNGRF", "title": "Kingsmen Resources Ltd.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1192323, "exchange": "OTC", "provable_from": false, "ticker": "SPST", "title": "Superstar Platforms Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1192323, "exchange": "OTC", "provable_from": false, "ticker": "SPST", "title": "Superstar Platforms Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1192448, "exchange": "NYSE", "provable_from": false, "ticker": "GKOS", "title": "GLAUKOS Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1193158, "exchange": "OTC", "provable_from": true, "ticker": "NXTN", "title": "NEXT10, INC", "valid_from": "2026-09-24", "valid_to": null}
 {"cik": 1195737, "exchange": "NYSE", "provable_from": false, "ticker": "NEA", "title": "Nuveen AMT-Free Quality Municipal Income Fund", "valid_from": "2026-07-28", "valid_to": null}
@@ -1395,6 +1397,7 @@
 {"cik": 1232582, "exchange": "NYSE", "provable_from": false, "ticker": "AHT-PG", "title": "ASHFORD HOSPITALITY TRUST INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1232582, "exchange": "NYSE", "provable_from": false, "ticker": "AHT-PH", "title": "ASHFORD HOSPITALITY TRUST INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1232582, "exchange": "NYSE", "provable_from": false, "ticker": "AHT-PI", "title": "ASHFORD HOSPITALITY TRUST INC", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1232582, "exchange": null, "provable_from": true, "ticker": "AHTR", "title": "ASHFORD HOSPITALITY TRUST INC", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1233087, "exchange": "NYSE", "provable_from": false, "ticker": "FTF", "title": "FRANKLIN LTD DURATION INCOME TRUST", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1233681, "exchange": "NYSE", "provable_from": false, "ticker": "BLW", "title": "BLACKROCK Ltd DURATION INCOME TRUST", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1234006, "exchange": "Nasdaq", "provable_from": false, "ticker": "GOOD", "title": "GLADSTONE COMMERCIAL CORP", "valid_from": "2026-07-28", "valid_to": null}
@@ -1570,6 +1573,7 @@
 {"cik": 1285819, "exchange": "Nasdaq", "provable_from": false, "ticker": "OMER", "title": "OMEROS CORP", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1285828, "exchange": "OTC", "provable_from": true, "ticker": "FITY", "title": "Fifty 1 Labs, Inc.", "valid_from": "2026-08-17", "valid_to": "2026-08-18"}
 {"cik": 1285828, "exchange": "OTC", "provable_from": true, "ticker": "FITY", "title": "Fifty 1 Labs, Inc.", "valid_from": "2026-08-19", "valid_to": null}
+{"cik": 1285828, "exchange": "OTC", "provable_from": true, "ticker": "FITYD", "title": "Fifty 1 Labs, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1285890, "exchange": "NYSE", "provable_from": false, "ticker": "IGD", "title": "Voya GLOBAL EQUITY DIVIDEND & PREMIUM OPPORTUNITY FUND", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1286043, "exchange": "NYSE", "provable_from": false, "ticker": "KRG", "title": "KITE REALTY GROUP TRUST", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1286139, "exchange": "Nasdaq", "provable_from": false, "ticker": "LZ", "title": "LEGALZOOM.COM, INC.", "valid_from": "2026-07-28", "valid_to": null}
@@ -2242,6 +2246,7 @@
 {"cik": 1394039, "exchange": "OTC", "provable_from": false, "ticker": "CYDVF", "title": "Century Lithium Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1394056, "exchange": "Nasdaq", "provable_from": false, "ticker": "OSS", "title": "ONE STOP SYSTEMS, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1394108, "exchange": "OTC", "provable_from": false, "ticker": "SUIC", "title": "SUIC Worldwide Holdings Ltd.", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
+{"cik": 1394108, "exchange": "OTC", "provable_from": true, "ticker": "SUIC", "title": "SUIC Worldwide Holdings Ltd.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1394189, "exchange": "OTC", "provable_from": false, "ticker": "CHPGF", "title": "Chesapeake Gold Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1394638, "exchange": "OTC", "provable_from": false, "ticker": "DWAY", "title": "Driveitaway Holdings, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1394832, "exchange": "NYSE", "provable_from": false, "ticker": "ATS", "title": "ATS Corp /ATS", "valid_from": "2026-07-28", "valid_to": null}
@@ -2400,6 +2405,7 @@
 {"cik": 1414767, "exchange": "Nasdaq", "provable_from": false, "ticker": "NCPLW", "title": "Netcapital Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1414932, "exchange": "Nasdaq", "provable_from": false, "ticker": "OCSL", "title": "Oaktree Specialty Lending Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1414953, "exchange": "OTC", "provable_from": false, "ticker": "MOJO", "title": "EQUATOR Beverage Co", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1415306, "exchange": "OTC", "provable_from": true, "ticker": "PSRU", "title": "Valiant Eagle, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1415311, "exchange": "NYSE", "provable_from": false, "ticker": "AGQ", "title": "ProShares Trust II", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1415311, "exchange": "NYSE", "provable_from": false, "ticker": "BOIL", "title": "ProShares Trust II", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1415311, "exchange": "NYSE", "provable_from": false, "ticker": "EUO", "title": "ProShares Trust II", "valid_from": "2026-07-28", "valid_to": null}
@@ -2921,7 +2927,7 @@
 {"cik": 1478242, "exchange": "NYSE", "provable_from": false, "ticker": "IQV", "title": "IQVIA HOLDINGS INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1478320, "exchange": "Nasdaq", "provable_from": false, "ticker": "ADPT", "title": "Adaptive Biotechnologies Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1478454, "exchange": "Nasdaq", "provable_from": false, "ticker": "EBMT", "title": "Eagle Bancorp Montana, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
-{"cik": 1478454, "exchange": "Nasdaq", "provable_from": true, "ticker": "EBMT", "title": "Opportunity Bancorp, Inc.", "valid_from": "2026-11-30", "valid_to": null}
+{"cik": 1478454, "exchange": "Nasdaq", "provable_from": true, "ticker": "EBMT", "title": "Opportunity Bancorp, Inc.", "valid_from": "2026-11-30", "valid_to": "2026-12-09"}
 {"cik": 1478454, "exchange": "Nasdaq", "provable_from": true, "ticker": "OBMT", "title": "Opportunity Bancorp, Inc.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 1478888, "exchange": "NYSE", "provable_from": false, "ticker": "NBB", "title": "Nuveen Taxable Municipal Income Fund", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1479094, "exchange": "NYSE", "provable_from": false, "ticker": "STAG", "title": "STAG Industrial, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -3531,7 +3537,7 @@
 {"cik": 1548536, "exchange": "Nasdaq", "provable_from": false, "ticker": "SCZM", "title": "Santacruz Silver Mining Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1548717, "exchange": "NYSE", "provable_from": false, "ticker": "LDP", "title": "Cohen & Steers Ltd Duration Preferred & Income Fund, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1548901, "exchange": "OTC", "provable_from": true, "ticker": "KLRGF", "title": "Keller Group plc/ADR", "valid_from": "2026-10-15", "valid_to": null}
-{"cik": 1548958, "exchange": "OTC", "provable_from": false, "ticker": "BBBXF", "title": "Brixton Metals Corp", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1548958, "exchange": "OTC", "provable_from": false, "ticker": "BBBXF", "title": "Brixton Metals Corp", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1549084, "exchange": "Nasdaq", "provable_from": false, "ticker": "CHRN", "title": "ChronoScale Holdings Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1549107, "exchange": "NYSE", "provable_from": false, "ticker": "MANU", "title": "Manchester United plc", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1549145, "exchange": "OTC", "provable_from": false, "ticker": "BIOF", "title": "BLUE BIOFUELS, INC.", "valid_from": "2026-07-28", "valid_to": null}
@@ -3779,7 +3785,8 @@
 {"cik": 1577552, "exchange": "OTC", "provable_from": false, "ticker": "BBAAY", "title": "Alibaba Group Holding Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1577568, "exchange": "OTC", "provable_from": false, "ticker": "HEXEY", "title": "Euronext Athens Holding S.A./ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1577670, "exchange": "NYSE", "provable_from": false, "ticker": "LADR", "title": "Ladder Capital Corp", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1577783, "exchange": "OTC", "provable_from": false, "ticker": "SIREF", "title": "Sirios Resources Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1577783, "exchange": "OTC", "provable_from": true, "ticker": "SIRED", "title": "Sirios Resources Inc.", "valid_from": "2026-12-09", "valid_to": null}
+{"cik": 1577783, "exchange": "OTC", "provable_from": false, "ticker": "SIREF", "title": "Sirios Resources Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1578348, "exchange": "Nasdaq", "provable_from": false, "ticker": "ICMB", "title": "Investcorp Credit Management BDC, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1578453, "exchange": "NYSE", "provable_from": false, "ticker": "DLNG", "title": "Dynagas LNG Partners LP", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1578453, "exchange": "NYSE", "provable_from": false, "ticker": "DLNG-PA", "title": "Dynagas LNG Partners LP", "valid_from": "2026-07-28", "valid_to": null}
@@ -3926,6 +3933,7 @@
 {"cik": 1593538, "exchange": "Nasdaq", "provable_from": false, "ticker": "JSM", "title": "NAVIENT CORP", "valid_from": "2026-07-28", "valid_to": "2026-11-01"}
 {"cik": 1593538, "exchange": "Nasdaq", "provable_from": false, "ticker": "NAVI", "title": "NAVIENT CORP", "valid_from": "2026-07-28", "valid_to": "2026-11-01"}
 {"cik": 1593549, "exchange": "OTC", "provable_from": false, "ticker": "LIVG", "title": "Livento Group, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-11-23"}
+{"cik": 1593549, "exchange": "OTC", "provable_from": true, "ticker": "LIVG", "title": "Livento Group, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1593899, "exchange": "Nasdaq", "provable_from": false, "ticker": "AVIR", "title": "Atea Pharmaceuticals, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1593984, "exchange": "Nasdaq", "provable_from": false, "ticker": "MDWD", "title": "MediWound Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1594204, "exchange": "OTC", "provable_from": false, "ticker": "RBTK", "title": "ZHEN DING RESOURCES INC.", "valid_from": "2026-07-28", "valid_to": null}
@@ -3981,13 +3989,14 @@
 {"cik": 1601712, "exchange": "NYSE", "provable_from": false, "ticker": "SYF-PA", "title": "Synchrony Financial", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1601712, "exchange": "NYSE", "provable_from": false, "ticker": "SYF-PB", "title": "Synchrony Financial", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1601830, "exchange": "Nasdaq", "provable_from": false, "ticker": "RXRX", "title": "RECURSION PHARMACEUTICALS, INC.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1601936, "exchange": "OTC", "provable_from": true, "ticker": "CYTOD", "title": "Altamira Therapeutics Ltd.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1601936, "exchange": "OTC", "provable_from": false, "ticker": "CYTOF", "title": "Altamira Therapeutics Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1601992, "exchange": "OTC", "provable_from": true, "ticker": "SNPTF", "title": "Sunny Optical Technology (Group) Co Limited/ADR", "valid_from": "2026-11-01", "valid_to": null}
 {"cik": 1601992, "exchange": "OTC", "provable_from": true, "ticker": "SOTGY", "title": "Sunny Optical Technology (Group) Co Limited/ADR", "valid_from": "2026-11-01", "valid_to": null}
 {"cik": 1602409, "exchange": "Nasdaq", "provable_from": true, "ticker": "BFLR", "title": "FingerMotion, Inc.", "valid_from": "2026-11-30", "valid_to": "2026-12-05"}
 {"cik": 1602409, "exchange": "Nasdaq", "provable_from": true, "ticker": "BFLR", "title": "BLUEFLARE, INC.", "valid_from": "2026-12-05", "valid_to": null}
 {"cik": 1602409, "exchange": "Nasdaq", "provable_from": false, "ticker": "FNGR", "title": "FingerMotion, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-05"}
-{"cik": 1602409, "exchange": "Nasdaq", "provable_from": true, "ticker": "FNGR", "title": "BLUEFLARE, INC.", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 1602409, "exchange": "Nasdaq", "provable_from": true, "ticker": "FNGR", "title": "BLUEFLARE, INC.", "valid_from": "2026-12-05", "valid_to": "2026-12-09"}
 {"cik": 1602584, "exchange": "Nasdaq", "provable_from": false, "ticker": "CCD", "title": "Calamos Dynamic Convertible & Income Fund", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1602658, "exchange": "Nasdaq", "provable_from": false, "ticker": "ISTR", "title": "Investar Holding Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1602842, "exchange": "Nasdaq", "provable_from": false, "ticker": "ORIO", "title": "Orion Digital Corp.", "valid_from": "2026-07-28", "valid_to": null}
@@ -4129,7 +4138,8 @@
 {"cik": 1618755, "exchange": null, "provable_from": false, "ticker": "QSP", "title": "Restaurant Brands International Limited Partnership", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1618755, "exchange": "OTC", "provable_from": false, "ticker": "RSTRF", "title": "Restaurant Brands International Limited Partnership", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1618756, "exchange": "NYSE", "provable_from": false, "ticker": "QSR", "title": "Restaurant Brands International Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1618835, "exchange": "OTC", "provable_from": false, "ticker": "EVFM", "title": "Evofem Biosciences, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1618835, "exchange": "OTC", "provable_from": false, "ticker": "EVFM", "title": "Evofem Biosciences, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 1618835, "exchange": null, "provable_from": true, "ticker": "EVFM", "title": "Evofem Biosciences, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1618835, "exchange": "OTC", "provable_from": true, "ticker": "EVFMD", "title": "Evofem Biosciences, Inc.", "valid_from": "2026-11-23", "valid_to": null}
 {"cik": 1619096, "exchange": "OTC", "provable_from": false, "ticker": "SNTW", "title": "Summit Networks Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1619227, "exchange": "OTC", "provable_from": false, "ticker": "CLOW", "title": "Cloudweb, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-08-09"}
@@ -4170,6 +4180,7 @@
 {"cik": 1622536, "exchange": "Nasdaq", "provable_from": false, "ticker": "TLN", "title": "Talen Energy Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1622629, "exchange": "OTC", "provable_from": false, "ticker": "SXGCF", "title": "Southern Cross Gold Consolidated Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1622996, "exchange": "OTC", "provable_from": false, "ticker": "ACBM", "title": "ACRO BIOMEDICAL CO., LTD.", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
+{"cik": 1622996, "exchange": "OTC", "provable_from": true, "ticker": "ACBM", "title": "ACRO BIOMEDICAL CO., LTD.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1623526, "exchange": "Nasdaq", "provable_from": false, "ticker": "STOK", "title": "Stoke Therapeutics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1623925, "exchange": "NYSE", "provable_from": false, "ticker": "AM", "title": "Antero Midstream Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1624322, "exchange": "Nasdaq", "provable_from": false, "ticker": "BFST", "title": "Business First Bancshares, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -4805,8 +4816,10 @@
 {"cik": 1703590, "exchange": "OTC", "provable_from": true, "ticker": "FGFI", "title": "First Greenwich Financial, Inc.", "valid_from": "2026-10-23", "valid_to": null}
 {"cik": 1703625, "exchange": "OTC", "provable_from": false, "ticker": "BLIS", "title": "NAPC Defense, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-09-10"}
 {"cik": 1703625, "exchange": "OTC", "provable_from": true, "ticker": "NAPD", "title": "NAPC Defense, Inc.", "valid_from": "2026-08-22", "valid_to": null}
-{"cik": 1703644, "exchange": "NYSE", "provable_from": false, "ticker": "GPMT", "title": "Granite Point Mortgage Trust Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1703644, "exchange": "NYSE", "provable_from": false, "ticker": "GPMT", "title": "Granite Point Mortgage Trust Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 1703644, "exchange": "OTC", "provable_from": true, "ticker": "GPMT", "title": "Granite Point Mortgage Trust Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1703644, "exchange": "NYSE", "provable_from": false, "ticker": "GPMT-PA", "title": "Granite Point Mortgage Trust Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1703644, "exchange": "OTC", "provable_from": true, "ticker": "GPMTP", "title": "Granite Point Mortgage Trust Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1703647, "exchange": "Nasdaq", "provable_from": false, "ticker": "KRRO", "title": "Korro Bio, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1703956, "exchange": "Nasdaq", "provable_from": false, "ticker": "BBCP", "title": "Concrete Pumping Holdings, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1704287, "exchange": "Nasdaq", "provable_from": false, "ticker": "BJDX", "title": "Bluejay Diagnostics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -5117,6 +5130,7 @@
 {"cik": 1738699, "exchange": "Nasdaq", "provable_from": false, "ticker": "WKEY", "title": "Wisekey International Holding S.A.", "valid_from": "2026-07-28", "valid_to": "2026-10-09"}
 {"cik": 1738699, "exchange": "Nasdaq", "provable_from": true, "ticker": "WKEY", "title": "WISeQey Corp.", "valid_from": "2026-10-09", "valid_to": "2026-10-21"}
 {"cik": 1738699, "exchange": null, "provable_from": true, "ticker": "WKEY", "title": "WISeQey Corp.", "valid_from": "2026-10-21", "valid_to": "2026-11-01"}
+{"cik": 1738699, "exchange": "Nasdaq", "provable_from": true, "ticker": "WQEY", "title": "WISeQey Corp.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1738699, "exchange": "OTC", "provable_from": false, "ticker": "WSKEF", "title": "Wisekey International Holding S.A.", "valid_from": "2026-07-28", "valid_to": "2026-10-09"}
 {"cik": 1738699, "exchange": "OTC", "provable_from": true, "ticker": "WSKEF", "title": "WISeQey Corp.", "valid_from": "2026-10-09", "valid_to": null}
 {"cik": 1738758, "exchange": "Nasdaq", "provable_from": false, "ticker": "CHR", "title": "Cheer Holding, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -5553,7 +5567,7 @@
 {"cik": 1787117, "exchange": null, "provable_from": false, "ticker": "REF", "title": "Reformation Inc.", "valid_from": "2026-07-28", "valid_to": "2026-08-05"}
 {"cik": 1787117, "exchange": "NYSE", "provable_from": true, "ticker": "REF", "title": "Reformation Inc.", "valid_from": "2026-08-05", "valid_to": null}
 {"cik": 1787297, "exchange": "Nasdaq", "provable_from": false, "ticker": "PASG", "title": "Passage BIO, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
-{"cik": 1787297, "exchange": "Nasdaq", "provable_from": true, "ticker": "PASG", "title": "Remix Therapeutics, Inc.", "valid_from": "2026-11-30", "valid_to": null}
+{"cik": 1787297, "exchange": "Nasdaq", "provable_from": true, "ticker": "PASG", "title": "Remix Therapeutics, Inc.", "valid_from": "2026-11-30", "valid_to": "2026-12-09"}
 {"cik": 1787297, "exchange": "Nasdaq", "provable_from": true, "ticker": "RMTX", "title": "Remix Therapeutics, Inc.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 1787306, "exchange": "Nasdaq", "provable_from": false, "ticker": "ARQT", "title": "Arcutis Biotherapeutics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1787400, "exchange": "Nasdaq", "provable_from": false, "ticker": "NKTX", "title": "Nkarta, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -5773,7 +5787,8 @@
 {"cik": 1805594, "exchange": "Nasdaq", "provable_from": false, "ticker": "JWEL", "title": "Jowell Global Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1805651, "exchange": "Nasdaq", "provable_from": false, "ticker": "MKTW", "title": "MARKETWISE, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1805833, "exchange": "NYSE", "provable_from": false, "ticker": "SST", "title": "System1, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1805833, "exchange": null, "provable_from": true, "ticker": "SSTO", "title": "System1, Inc.", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 1805833, "exchange": null, "provable_from": true, "ticker": "SSTO", "title": "System1, Inc.", "valid_from": "2026-12-05", "valid_to": "2026-12-09"}
+{"cik": 1805833, "exchange": "OTC", "provable_from": true, "ticker": "SSTO", "title": "System1, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1805833, "exchange": "OTC", "provable_from": false, "ticker": "SSTPW", "title": "System1, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1806201, "exchange": "Nasdaq", "provable_from": false, "ticker": "LPRO", "title": "Open Lending Corp", "valid_from": "2026-07-28", "valid_to": "2026-08-17"}
 {"cik": 1806201, "exchange": "Nasdaq", "provable_from": true, "ticker": "LPRO", "title": "Open Lending Corp", "valid_from": "2026-08-18", "valid_to": "2026-08-19"}
@@ -5932,7 +5947,7 @@
 {"cik": 1817358, "exchange": "Nasdaq", "provable_from": false, "ticker": "ASO", "title": "Academy Sports & Outdoors, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1817511, "exchange": "OTC", "provable_from": false, "ticker": "SOPAQ", "title": "SOCIETY PASS INCORPORATED.", "valid_from": "2026-07-28", "valid_to": "2026-09-01"}
 {"cik": 1817511, "exchange": null, "provable_from": true, "ticker": "SOPAQ", "title": "SOCIETY PASS INCORPORATED.", "valid_from": "2026-09-01", "valid_to": "2026-09-04"}
-{"cik": 1817511, "exchange": "OTC", "provable_from": true, "ticker": "SOPAQ", "title": "SOCIETY PASS INCORPORATED.", "valid_from": "2026-09-04", "valid_to": null}
+{"cik": 1817511, "exchange": "OTC", "provable_from": true, "ticker": "SOPAQ", "title": "SOCIETY PASS INCORPORATED.", "valid_from": "2026-09-04", "valid_to": "2026-12-09"}
 {"cik": 1817713, "exchange": "Nasdaq", "provable_from": false, "ticker": "JANX", "title": "Janux Therapeutics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1817740, "exchange": "NYSE", "provable_from": false, "ticker": "AUST", "title": "Austin Gold Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1817760, "exchange": "Nasdaq", "provable_from": false, "ticker": "SMTK", "title": "SmartKem, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -6262,7 +6277,7 @@
 {"cik": 1836875, "exchange": "Nasdaq", "provable_from": true, "ticker": "NVVE", "title": "Nuvve Holding Corp.", "valid_from": "2026-08-02", "valid_to": "2026-08-05"}
 {"cik": 1836875, "exchange": "OTC", "provable_from": true, "ticker": "NVVE", "title": "Nuvve Holding Corp.", "valid_from": "2026-08-05", "valid_to": null}
 {"cik": 1836981, "exchange": "NYSE", "provable_from": false, "ticker": "BBAI", "title": "BigBear.ai Holdings, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1836981, "exchange": "NYSE", "provable_from": false, "ticker": "BBAI-WT", "title": "BigBear.ai Holdings, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1836981, "exchange": "NYSE", "provable_from": false, "ticker": "BBAI-WT", "title": "BigBear.ai Holdings, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1837014, "exchange": "NYSE", "provable_from": false, "ticker": "SMRT", "title": "SmartRent, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1837240, "exchange": "Nasdaq", "provable_from": false, "ticker": "SYM", "title": "Symbotic Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1837254, "exchange": "OTC", "provable_from": false, "ticker": "MEHA", "title": "Functional Brands Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -6275,7 +6290,7 @@
 {"cik": 1837671, "exchange": "OTC", "provable_from": false, "ticker": "CPPTL", "title": "Copper Property CTL Pass Through Trust", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1837774, "exchange": "OTC", "provable_from": false, "ticker": "GIPL", "title": "Global Innovative Platforms Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1837821, "exchange": "Nasdaq", "provable_from": false, "ticker": "ZJYL", "title": "Jin Medical International Ltd.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1838003, "exchange": null, "provable_from": false, "ticker": "EMI", "title": "Encore Medical, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1838003, "exchange": null, "provable_from": false, "ticker": "EMI", "title": "Encore Medical, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1838028, "exchange": "CBOE", "provable_from": false, "ticker": "HODL", "title": "VanEck Bitcoin ETF", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1838163, "exchange": "Nasdaq", "provable_from": false, "ticker": "BNAI", "title": "Brand Engagement Network Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1838163, "exchange": "Nasdaq", "provable_from": false, "ticker": "BNAIW", "title": "Brand Engagement Network Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -6712,7 +6727,7 @@
 {"cik": 1861107, "exchange": "Nasdaq", "provable_from": false, "ticker": "CBLL", "title": "Ceribell, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1861115, "exchange": "NYSE", "provable_from": false, "ticker": "NMAI", "title": "Nuveen Multi-Asset Income Fund", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1861123, "exchange": "Nasdaq", "provable_from": false, "ticker": "EIKN", "title": "Eikon Therapeutics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1861233, "exchange": "OTC", "provable_from": false, "ticker": "ILLMF", "title": "illumin Holdings Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1861233, "exchange": "OTC", "provable_from": false, "ticker": "ILLMF", "title": "illumin Holdings Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1861448, "exchange": "OTC", "provable_from": false, "ticker": "ITRE", "title": "IntriEnergy, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1861479, "exchange": "OTC", "provable_from": false, "ticker": "TRGXF", "title": "Terra Rossa Gold Ltd.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1861560, "exchange": "Nasdaq", "provable_from": false, "ticker": "NUVL", "title": "Nuvalent, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-07-29"}
@@ -6829,7 +6844,7 @@
 {"cik": 1867834, "exchange": "Nasdaq", "provable_from": false, "ticker": "BRAG", "title": "Bragg Gaming Group Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1867949, "exchange": "Nasdaq", "provable_from": false, "ticker": "REFI", "title": "Chicago Atlantic Real Estate Finance, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1868050, "exchange": "OTC", "provable_from": true, "ticker": "CPCPD", "title": "CopperCorp Resources Inc.", "valid_from": "2026-11-23", "valid_to": null}
-{"cik": 1868050, "exchange": "OTC", "provable_from": false, "ticker": "CPCPF", "title": "CopperCorp Resources Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1868050, "exchange": "OTC", "provable_from": false, "ticker": "CPCPF", "title": "CopperCorp Resources Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1868159, "exchange": "Nasdaq", "provable_from": false, "ticker": "LINE", "title": "Lineage, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1868275, "exchange": "Nasdaq", "provable_from": false, "ticker": "CEG", "title": "Constellation Energy Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1868279, "exchange": "Nasdaq", "provable_from": false, "ticker": "AVBP", "title": "ArriVent BioPharma, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -6956,7 +6971,8 @@
 {"cik": 1879403, "exchange": "Nasdaq", "provable_from": true, "ticker": "SRTM", "title": "La Rosa Holdings Corp.", "valid_from": "2026-10-23", "valid_to": "2026-11-01"}
 {"cik": 1879403, "exchange": "Nasdaq", "provable_from": true, "ticker": "SRTM", "title": "Stratum Holdings Corp.", "valid_from": "2026-11-01", "valid_to": null}
 {"cik": 1879726, "exchange": "Nasdaq", "provable_from": false, "ticker": "SIDU", "title": "Sidus Space Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1879754, "exchange": "Nasdaq", "provable_from": false, "ticker": "EHGO", "title": "EShallGo Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1879754, "exchange": "Nasdaq", "provable_from": false, "ticker": "EHGO", "title": "EShallGo Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 1879754, "exchange": "Nasdaq", "provable_from": true, "ticker": "EHGO", "title": "Eshallgo International Inc", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1879848, "exchange": "OTC", "provable_from": false, "ticker": "PEVM", "title": "PHOENIX MOTOR INC.", "valid_from": "2026-07-28", "valid_to": "2026-08-05"}
 {"cik": 1879848, "exchange": null, "provable_from": true, "ticker": "PEVM", "title": "PHOENIX MOTOR INC.", "valid_from": "2026-08-05", "valid_to": "2026-08-17"}
 {"cik": 1879848, "exchange": "OTC", "provable_from": true, "ticker": "PEVM", "title": "PHOENIX MOTOR INC.", "valid_from": "2026-08-17", "valid_to": "2026-08-18"}
@@ -6969,7 +6985,8 @@
 {"cik": 1880319, "exchange": "NYSE", "provable_from": false, "ticker": "PRM", "title": "Perimeter Solutions, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-11-07"}
 {"cik": 1880319, "exchange": "NYSE", "provable_from": true, "ticker": "PRM", "title": "Perimeter Group Inc.", "valid_from": "2026-11-07", "valid_to": null}
 {"cik": 1880343, "exchange": "NYSE", "provable_from": false, "ticker": "AMZE", "title": "AMAZE HOLDINGS, INC.", "valid_from": "2026-07-28", "valid_to": "2026-10-05"}
-{"cik": 1880343, "exchange": "OTC", "provable_from": true, "ticker": "AMZE", "title": "AMAZE HOLDINGS, INC.", "valid_from": "2026-10-05", "valid_to": null}
+{"cik": 1880343, "exchange": "OTC", "provable_from": true, "ticker": "AMZE", "title": "AMAZE HOLDINGS, INC.", "valid_from": "2026-10-05", "valid_to": "2026-12-09"}
+{"cik": 1880343, "exchange": null, "provable_from": true, "ticker": "AMZE", "title": "AMAZE HOLDINGS, INC.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1880343, "exchange": "OTC", "provable_from": true, "ticker": "AMZED", "title": "AMAZE HOLDINGS, INC.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 1880431, "exchange": "OTC", "provable_from": false, "ticker": "VHABW", "title": "Vocodia Holdings Corp", "valid_from": "2026-07-28", "valid_to": "2026-07-29"}
 {"cik": 1880431, "exchange": "OTC", "provable_from": true, "ticker": "VHABW", "title": "Vocodia Holdings Corp", "valid_from": "2026-07-30", "valid_to": "2026-08-01"}
@@ -6988,10 +7005,11 @@
 {"cik": 1881487, "exchange": "Nasdaq", "provable_from": false, "ticker": "ACDC", "title": "ProFrac Holding Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1881551, "exchange": "Nasdaq", "provable_from": false, "ticker": "STI", "title": "Solidion Technology Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1881592, "exchange": "Nasdaq", "provable_from": false, "ticker": "NSTS", "title": "NSTS Bancorp, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-10-15"}
-{"cik": 1882198, "exchange": "Nasdaq", "provable_from": true, "ticker": "AGXI", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-12-03", "valid_to": null}
-{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEK", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEKU", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEKW", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1882198, "exchange": "Nasdaq", "provable_from": true, "ticker": "AGXI", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-12-03", "valid_to": "2026-12-09"}
+{"cik": 1882198, "exchange": "Nasdaq", "provable_from": true, "ticker": "AGXI", "title": "ACE GREEN HOLDINGS, INC.", "valid_from": "2026-12-09", "valid_to": null}
+{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEK", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEKU", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 1882198, "exchange": "OTC", "provable_from": false, "ticker": "ATEKW", "title": "Athena Technology Acquisition Corp. II", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1882464, "exchange": "OTC", "provable_from": false, "ticker": "MSSAF", "title": "Metal Sky Star Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-10-10"}
 {"cik": 1882464, "exchange": "OTC", "provable_from": false, "ticker": "MSSUF", "title": "Metal Sky Star Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-10-05"}
 {"cik": 1882464, "exchange": "OTC", "provable_from": false, "ticker": "MSSWF", "title": "Metal Sky Star Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-10-05"}
@@ -7012,7 +7030,9 @@
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ACLEW", "title": "Alternus Clean Energy, Inc.", "valid_from": "2026-08-01", "valid_to": "2026-08-02"}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ACLEW", "title": "Alternus Clean Energy, Inc.", "valid_from": "2026-08-05", "valid_to": "2026-09-10"}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ACLEW", "title": "Aedis Energy Inc.", "valid_from": "2026-09-10", "valid_to": "2026-11-30"}
+{"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ACLEW", "title": "Aedis Energy Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ADIS", "title": "Aedis Energy Inc.", "valid_from": "2026-09-30", "valid_to": "2026-11-30"}
+{"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ADIS", "title": "Aedis Energy Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ALCE", "title": "Alternus Clean Energy, Inc.", "valid_from": "2026-07-29", "valid_to": "2026-07-30"}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ALCE", "title": "Alternus Clean Energy, Inc.", "valid_from": "2026-08-01", "valid_to": "2026-08-02"}
 {"cik": 1883984, "exchange": "OTC", "provable_from": true, "ticker": "ALCE", "title": "Alternus Clean Energy, Inc.", "valid_from": "2026-08-05", "valid_to": "2026-08-26"}
@@ -7101,7 +7121,7 @@
 {"cik": 1890361, "exchange": "Nasdaq", "provable_from": false, "ticker": "ASPCU", "title": "ASPAC III Acquisition Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1891027, "exchange": "NYSE", "provable_from": false, "ticker": "MNTN", "title": "MNTN, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1891101, "exchange": "NYSE", "provable_from": false, "ticker": "BRCC", "title": "BRC Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 1891512, "exchange": "OTC", "provable_from": false, "ticker": "XTXXF", "title": "Adastra Holdings Ltd.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1891512, "exchange": "OTC", "provable_from": false, "ticker": "XTXXF", "title": "Adastra Holdings Ltd.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 1891856, "exchange": "Nasdaq", "provable_from": false, "ticker": "GENK", "title": "GEN Restaurant Group, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1891944, "exchange": "Nasdaq", "provable_from": false, "ticker": "PMEC", "title": "Primech Holdings Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1892274, "exchange": "Nasdaq", "provable_from": false, "ticker": "GV", "title": "Visionary Holdings Inc.", "valid_from": "2026-07-28", "valid_to": "2026-08-17"}
@@ -7273,6 +7293,7 @@
 {"cik": 1905688, "exchange": "OTC", "provable_from": false, "ticker": "MAUUF", "title": "AERO ENERGY Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1905920, "exchange": "Nasdaq", "provable_from": false, "ticker": "GLXG", "title": "Galaxy Payroll Group Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1905956, "exchange": "Nasdaq", "provable_from": false, "ticker": "TGL", "title": "TREASURE GLOBAL INC", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1905956, "exchange": "Nasdaq", "provable_from": true, "ticker": "TSGB", "title": "TREASURE GLOBAL INC", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1906324, "exchange": "Nasdaq", "provable_from": false, "ticker": "QDEL", "title": "QuidelOrtho Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1906364, "exchange": "Nasdaq", "provable_from": false, "ticker": "BXBL", "title": "FG Merger II Corp.", "valid_from": "2026-07-28", "valid_to": "2026-07-29"}
 {"cik": 1906364, "exchange": "Nasdaq", "provable_from": true, "ticker": "BXBL", "title": "BOXABL Inc.", "valid_from": "2026-07-29", "valid_to": "2026-07-31"}
@@ -7539,6 +7560,7 @@
 {"cik": 1944885, "exchange": "Nasdaq", "provable_from": false, "ticker": "APLMW", "title": "Apollomics Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1944902, "exchange": "Nasdaq", "provable_from": false, "ticker": "OMH", "title": "Ohmyhome Ltd", "valid_from": "2026-07-28", "valid_to": "2026-11-19"}
 {"cik": 1944902, "exchange": "Nasdaq", "provable_from": true, "ticker": "OMH", "title": "Ohmyswift Ltd", "valid_from": "2026-11-19", "valid_to": null}
+{"cik": 1944902, "exchange": "Nasdaq", "provable_from": true, "ticker": "OMSW", "title": "Ohmyswift Ltd", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1944955, "exchange": "OTC", "provable_from": false, "ticker": "GSKRF", "title": "FIRST NORDIC METALS CORP.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1945166, "exchange": "OTC", "provable_from": false, "ticker": "MECPF", "title": "MUSTANG ENERGY CORP.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1945240, "exchange": "Nasdaq", "provable_from": false, "ticker": "ROMA", "title": "Roma Green Finance Ltd", "valid_from": "2026-07-28", "valid_to": null}
@@ -7591,6 +7613,7 @@
 {"cik": 1951089, "exchange": "OTC", "provable_from": false, "ticker": "CRTMF", "title": "Critical Metals Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1951222, "exchange": "Nasdaq", "provable_from": false, "ticker": "LAES", "title": "SEALSQ Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1951229, "exchange": "Nasdaq", "provable_from": false, "ticker": "RITR", "title": "Reitar Logtech Holdings Ltd", "valid_from": "2026-07-28", "valid_to": "2026-09-30"}
+{"cik": 1951229, "exchange": "Nasdaq", "provable_from": true, "ticker": "RITR", "title": "Reitar Logtech Holdings Ltd", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 1951229, "exchange": "OTC", "provable_from": true, "ticker": "RITRD", "title": "Reitar Logtech Holdings Ltd", "valid_from": "2026-11-17", "valid_to": null}
 {"cik": 1951229, "exchange": "OTC", "provable_from": true, "ticker": "RITRF", "title": "Reitar Logtech Holdings Ltd", "valid_from": "2026-09-22", "valid_to": "2026-11-30"}
 {"cik": 1951229, "exchange": null, "provable_from": true, "ticker": "RITRF", "title": "Reitar Logtech Holdings Ltd", "valid_from": "2026-11-30", "valid_to": null}
@@ -8047,7 +8070,7 @@
 {"cik": 2000756, "exchange": "Nasdaq", "provable_from": true, "ticker": "NXATW", "title": "Nexus Advanced Technologies Inc.", "valid_from": "2026-09-15", "valid_to": null}
 {"cik": 2000775, "exchange": "Nasdaq", "provable_from": false, "ticker": "BKHA", "title": "Black Hawk Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-11-23"}
 {"cik": 2000775, "exchange": "Nasdaq", "provable_from": true, "ticker": "BKHA", "title": "Vesicor Therapeutics Holdings, Inc.", "valid_from": "2026-11-23", "valid_to": "2026-12-05"}
-{"cik": 2000775, "exchange": null, "provable_from": true, "ticker": "BKHA", "title": "Vesicor Therapeutics Holdings, Inc.", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 2000775, "exchange": null, "provable_from": true, "ticker": "BKHA", "title": "Vesicor Therapeutics Holdings, Inc.", "valid_from": "2026-12-05", "valid_to": "2026-12-09"}
 {"cik": 2000775, "exchange": "Nasdaq", "provable_from": false, "ticker": "BKHAR", "title": "Black Hawk Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-11-23"}
 {"cik": 2000775, "exchange": "Nasdaq", "provable_from": true, "ticker": "BKHAR", "title": "Vesicor Therapeutics Holdings, Inc.", "valid_from": "2026-11-23", "valid_to": "2026-12-05"}
 {"cik": 2000775, "exchange": "Nasdaq", "provable_from": false, "ticker": "BKHAU", "title": "Black Hawk Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-11-23"}
@@ -8058,7 +8081,8 @@
 {"cik": 2001249, "exchange": "OTC", "provable_from": true, "ticker": "MDXR", "title": "MEDICAL EXERCISE INC.", "valid_from": "2026-09-22", "valid_to": null}
 {"cik": 2001288, "exchange": "Nasdaq", "provable_from": false, "ticker": "PN", "title": "PN Smart Energy Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2001557, "exchange": "Nasdaq", "provable_from": false, "ticker": "INV", "title": "Innventure, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2001557, "exchange": "OTC", "provable_from": false, "ticker": "INVLW", "title": "Innventure, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2001557, "exchange": "OTC", "provable_from": true, "ticker": "INVLQ", "title": "Innventure, Inc.", "valid_from": "2026-12-09", "valid_to": null}
+{"cik": 2001557, "exchange": "OTC", "provable_from": false, "ticker": "INVLW", "title": "Innventure, Inc.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 2001699, "exchange": "Nasdaq", "provable_from": false, "ticker": "HPAI", "title": "Helport AI Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2001699, "exchange": "Nasdaq", "provable_from": false, "ticker": "HPAIW", "title": "Helport AI Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2001794, "exchange": "Nasdaq", "provable_from": false, "ticker": "CIGL", "title": "Concorde International Group Ltd.", "valid_from": "2026-07-28", "valid_to": null}
@@ -8074,7 +8098,7 @@
 {"cik": 2003061, "exchange": "Nasdaq", "provable_from": false, "ticker": "STFS", "title": "Star Fashion Culture Holdings Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2003292, "exchange": "NYSE", "provable_from": false, "ticker": "KLAR", "title": "Klarna Group plc", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2003750, "exchange": "OTC", "provable_from": false, "ticker": "MGSD", "title": "Maitong Sunshine Cultural Development Co., Ltd", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2003813, "exchange": "OTC", "provable_from": false, "ticker": "NMCPF", "title": "Nuvau Minerals Corp", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2003813, "exchange": "OTC", "provable_from": false, "ticker": "NMCPF", "title": "Nuvau Minerals Corp", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 2003977, "exchange": "Nasdaq", "provable_from": false, "ticker": "CRE", "title": "Cre8 Enterprise Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2004024, "exchange": "Nasdaq", "provable_from": false, "ticker": "LHSW", "title": "Lianhe Sowell International Group Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 200406, "exchange": "NYSE", "provable_from": false, "ticker": "JNJ", "title": "JOHNSON & JOHNSON", "valid_from": "2026-07-28", "valid_to": null}
@@ -8222,7 +8246,7 @@
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": true, "ticker": "EVRLW", "title": "Everli Global Holdings Inc.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": false, "ticker": "MACI", "title": "Melar Acquisition Corp. I/Cayman", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": true, "ticker": "MACI", "title": "Everli Global Holdings Inc.", "valid_from": "2026-11-30", "valid_to": "2026-12-05"}
-{"cik": 2016221, "exchange": null, "provable_from": true, "ticker": "MACI", "title": "Everli Global Holdings Inc.", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 2016221, "exchange": null, "provable_from": true, "ticker": "MACI", "title": "Everli Global Holdings Inc.", "valid_from": "2026-12-05", "valid_to": "2026-12-09"}
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": false, "ticker": "MACIU", "title": "Melar Acquisition Corp. I/Cayman", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": true, "ticker": "MACIU", "title": "Everli Global Holdings Inc.", "valid_from": "2026-11-30", "valid_to": "2026-12-05"}
 {"cik": 2016221, "exchange": "Nasdaq", "provable_from": false, "ticker": "MACIW", "title": "Melar Acquisition Corp. I/Cayman", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
@@ -8927,6 +8951,7 @@
 {"cik": 2065287, "exchange": "OTC", "provable_from": true, "ticker": "DNKC", "title": "Dankon Corp", "valid_from": "2026-07-29", "valid_to": "2026-07-30"}
 {"cik": 2065287, "exchange": "OTC", "provable_from": true, "ticker": "DNKC", "title": "Dankon Corp", "valid_from": "2026-08-01", "valid_to": "2026-08-02"}
 {"cik": 2065287, "exchange": "OTC", "provable_from": true, "ticker": "DNKC", "title": "Dankon Corp", "valid_from": "2026-08-05", "valid_to": null}
+{"cik": 2065462, "exchange": "OTC", "provable_from": true, "ticker": "AGXIW", "title": "Ace Green Recycling, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2065485, "exchange": "OTC", "provable_from": false, "ticker": "JXADF", "title": "JX Advanced Metals Corporation/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2065485, "exchange": "OTC", "provable_from": false, "ticker": "JXAMY", "title": "JX Advanced Metals Corporation/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2065601, "exchange": "Nasdaq", "provable_from": false, "ticker": "CBC", "title": "Central Bancompany, Inc.", "valid_from": "2026-07-28", "valid_to": null}
@@ -9848,10 +9873,11 @@
 {"cik": 2102155, "exchange": "NYSE", "provable_from": false, "ticker": "QLEP", "title": "Quantum Leap Acquisition Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2102155, "exchange": "NYSE", "provable_from": false, "ticker": "QLEP-WT", "title": "Quantum Leap Acquisition Corp", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2102593, "exchange": "OTC", "provable_from": false, "ticker": "NRGFF", "title": "AE Fuels Corp", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCA-UN", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCAC-UN", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCAC-WT", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCA-UN", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCAC-UN", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 2102713, "exchange": "NYSE", "provable_from": false, "ticker": "KCAC-WT", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
 {"cik": 2102713, "exchange": "NYSE", "provable_from": true, "ticker": "NTH", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 2102713, "exchange": "NYSE", "provable_from": true, "ticker": "NTH-WT", "title": "Kensington Capital Acquisition Corp. VI", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2102720, "exchange": null, "provable_from": true, "ticker": "TARX", "title": "Tarsier Pharma Ltd.", "valid_from": "2026-07-29", "valid_to": "2026-07-31"}
 {"cik": 2102720, "exchange": null, "provable_from": true, "ticker": "TARX", "title": "Tarsier Pharma Ltd.", "valid_from": "2026-08-01", "valid_to": "2026-10-16"}
 {"cik": 2102771, "exchange": "Nasdaq", "provable_from": false, "ticker": "KEYY", "title": "Keystone Acquisition Corp.", "valid_from": "2026-07-28", "valid_to": null}
@@ -9900,7 +9926,7 @@
 {"cik": 2104882, "exchange": "NYSE", "provable_from": false, "ticker": "EROK", "title": "EagleRock Land, LLC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2104943, "exchange": null, "provable_from": false, "ticker": "EFGH", "title": "Embed Financial Group Holdings", "valid_from": "2026-07-28", "valid_to": "2026-09-27"}
 {"cik": 2105038, "exchange": "Nasdaq", "provable_from": true, "ticker": "CZZL", "title": "Cizzle Brands Corp", "valid_from": "2026-11-21", "valid_to": null}
-{"cik": 2105038, "exchange": "OTC", "provable_from": true, "ticker": "CZZLF", "title": "Cizzle Brands Corp", "valid_from": "2026-08-22", "valid_to": null}
+{"cik": 2105038, "exchange": "OTC", "provable_from": true, "ticker": "CZZLF", "title": "Cizzle Brands Corp", "valid_from": "2026-08-22", "valid_to": "2026-12-09"}
 {"cik": 2105139, "exchange": null, "provable_from": false, "ticker": "ADIG", "title": "ADI GLOBAL DISTRIBUTION INC.", "valid_from": "2026-07-28", "valid_to": "2026-08-09"}
 {"cik": 2105139, "exchange": "NYSE", "provable_from": true, "ticker": "ADIG", "title": "ADI GLOBAL DISTRIBUTION INC.", "valid_from": "2026-08-09", "valid_to": null}
 {"cik": 2105139, "exchange": "NYSE", "provable_from": true, "ticker": "ADIG-WI", "title": "ADI GLOBAL DISTRIBUTION INC.", "valid_from": "2026-08-05", "valid_to": "2026-08-09"}
@@ -9946,7 +9972,7 @@
 {"cik": 2107946, "exchange": "OTC", "provable_from": false, "ticker": "YMTKF", "title": "Yamato Kogyo Co. Ltd/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2107960, "exchange": "OTC", "provable_from": false, "ticker": "SWCPF", "title": "SWCC Corp/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2107968, "exchange": null, "provable_from": false, "ticker": "WQEY", "title": "WISeKey International Corp.", "valid_from": "2026-07-28", "valid_to": "2026-10-05"}
-{"cik": 2107968, "exchange": "Nasdaq", "provable_from": true, "ticker": "WQEY", "title": "WISeQey Corp.", "valid_from": "2026-10-09", "valid_to": null}
+{"cik": 2107968, "exchange": "Nasdaq", "provable_from": true, "ticker": "WQEY", "title": "WISeQey Corp.", "valid_from": "2026-10-09", "valid_to": "2026-12-09"}
 {"cik": 2107989, "exchange": "OTC", "provable_from": false, "ticker": "KELRF", "title": "Keisei Electric Railway Co. Ltd/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2107989, "exchange": "OTC", "provable_from": false, "ticker": "KERCY", "title": "Keisei Electric Railway Co. Ltd/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2108124, "exchange": "OTC", "provable_from": false, "ticker": "ODERF", "title": "Odakyu Electric Railway Co., Ltd./ADR", "valid_from": "2026-07-28", "valid_to": null}
@@ -10258,6 +10284,7 @@
 {"cik": 2131303, "exchange": "Nasdaq", "provable_from": true, "ticker": "SCQCU", "title": "SPACCircle Acquisition Corp.", "valid_from": "2026-11-01", "valid_to": null}
 {"cik": 2131303, "exchange": "Nasdaq", "provable_from": true, "ticker": "SCQCW", "title": "SPACCircle Acquisition Corp.", "valid_from": "2026-11-11", "valid_to": "2026-11-13"}
 {"cik": 2131303, "exchange": "Nasdaq", "provable_from": true, "ticker": "SCQCW", "title": "SPACCircle Acquisition Corp.", "valid_from": "2026-11-14", "valid_to": null}
+{"cik": 2131322, "exchange": "OTC", "provable_from": true, "ticker": "VGTCF", "title": "Victory Giant Technology (HuiZhou) Co., Ltd./ADR", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2131322, "exchange": "OTC", "provable_from": false, "ticker": "VGTHY", "title": "Victory Giant Technology (HuiZhou) Co., Ltd./ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2131350, "exchange": null, "provable_from": false, "ticker": "BRTM", "title": "B&R Technology Merger Corp.", "valid_from": "2026-07-28", "valid_to": "2026-09-12"}
 {"cik": 2131350, "exchange": "Nasdaq", "provable_from": true, "ticker": "BRTM", "title": "B&R Technology Merger Corp.", "valid_from": "2026-09-12", "valid_to": null}
@@ -10357,6 +10384,7 @@
 {"cik": 2137137, "exchange": "OTC", "provable_from": false, "ticker": "BEMPY", "title": "Bangkok Expressway & Metro Public Co Limited/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2137137, "exchange": "OTC", "provable_from": true, "ticker": "BEMTF", "title": "Bangkok Expressway & Metro Public Co Limited/ADR", "valid_from": "2026-11-05", "valid_to": null}
 {"cik": 2137137, "exchange": "OTC", "provable_from": true, "ticker": "BKKXF", "title": "Bangkok Expressway & Metro Public Co Limited/ADR", "valid_from": "2026-11-05", "valid_to": null}
+{"cik": 2137291, "exchange": "OTC", "provable_from": true, "ticker": "KRITF", "title": "Krait Critical Minerals Corp.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2137358, "exchange": "OTC", "provable_from": false, "ticker": "OSOPF", "title": "Osotspa Public Co Limited/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2137679, "exchange": null, "provable_from": false, "ticker": "OCLT", "title": "OceanLight Acquisition Corp", "valid_from": "2026-07-28", "valid_to": "2026-09-12"}
 {"cik": 2137679, "exchange": "Nasdaq", "provable_from": true, "ticker": "OCLT", "title": "OceanLight Acquisition Corp", "valid_from": "2026-09-12", "valid_to": null}
@@ -10398,7 +10426,7 @@
 {"cik": 2140977, "exchange": "OTC", "provable_from": true, "ticker": "DLTYY", "title": "Delton Technology Guangzhou Inc./ADR", "valid_from": "2026-10-15", "valid_to": null}
 {"cik": 2141099, "exchange": "OTC", "provable_from": false, "ticker": "RGAKF", "title": "Rigaku Holdings Corporation/ADR", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2141099, "exchange": "OTC", "provable_from": false, "ticker": "RGKUY", "title": "Rigaku Holdings Corporation/ADR", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 2141116, "exchange": "OTC", "provable_from": true, "ticker": "SCNLD", "title": "Scancell Holdings plc", "valid_from": "2026-10-28", "valid_to": null}
+{"cik": 2141116, "exchange": "OTC", "provable_from": true, "ticker": "SCNLD", "title": "Scancell Holdings plc", "valid_from": "2026-10-28", "valid_to": "2026-12-09"}
 {"cik": 2141116, "exchange": null, "provable_from": true, "ticker": "SCNLF", "title": "Scancell Holdings plc", "valid_from": "2026-11-21", "valid_to": "2026-11-23"}
 {"cik": 2141116, "exchange": "OTC", "provable_from": true, "ticker": "SCNLF", "title": "Scancell Holdings plc", "valid_from": "2026-11-23", "valid_to": null}
 {"cik": 2141406, "exchange": null, "provable_from": true, "ticker": "ACCV", "title": "Accelevation Holdings Corp.", "valid_from": "2026-09-06", "valid_to": "2026-10-01"}
@@ -10440,7 +10468,8 @@
 {"cik": 2145378, "exchange": "OTC", "provable_from": true, "ticker": "GDTTY", "title": "Guangdong Dtech Technology Co., Ltd./ADR", "valid_from": "2026-08-26", "valid_to": null}
 {"cik": 2145424, "exchange": "OTC", "provable_from": true, "ticker": "PHCAF", "title": "Phoenix Metals Corp.", "valid_from": "2026-09-10", "valid_to": null}
 {"cik": 2145470, "exchange": null, "provable_from": true, "ticker": "SMDS", "title": "DS SMITH LTD", "valid_from": "2026-11-01", "valid_to": "2026-11-30"}
-{"cik": 2145470, "exchange": null, "provable_from": true, "ticker": "SMDS", "title": "DS SMITH PLC", "valid_from": "2026-11-30", "valid_to": null}
+{"cik": 2145470, "exchange": null, "provable_from": true, "ticker": "SMDS", "title": "DS SMITH PLC", "valid_from": "2026-11-30", "valid_to": "2026-12-09"}
+{"cik": 2145470, "exchange": "NYSE", "provable_from": true, "ticker": "SMDS", "title": "DS SMITH PLC", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2145659, "exchange": "Nasdaq", "provable_from": true, "ticker": "JTTT", "title": "JATT III Acquisition Corp", "valid_from": "2026-09-01", "valid_to": null}
 {"cik": 2146310, "exchange": null, "provable_from": true, "ticker": "IPHX", "title": "Inflection Point Acquisition Corp. VIII", "valid_from": "2026-09-01", "valid_to": "2026-10-05"}
 {"cik": 2146310, "exchange": "Nasdaq", "provable_from": true, "ticker": "IPHX", "title": "Inflection Point Acquisition Corp. VIII", "valid_from": "2026-10-05", "valid_to": null}
@@ -10468,6 +10497,7 @@
 {"cik": 2148546, "exchange": null, "provable_from": true, "ticker": "PTRT", "title": "Patriot Mobile Inc.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 2149111, "exchange": "OTC", "provable_from": true, "ticker": "PITAF", "title": "Poste Italiane S.p.A./ADR", "valid_from": "2026-08-26", "valid_to": null}
 {"cik": 2149111, "exchange": "OTC", "provable_from": true, "ticker": "PSTEY", "title": "Poste Italiane S.p.A./ADR", "valid_from": "2026-08-26", "valid_to": null}
+{"cik": 2149535, "exchange": null, "provable_from": true, "ticker": "CALD", "title": "Sonic Holdco, Inc.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2149916, "exchange": null, "provable_from": true, "ticker": "TCXB", "title": "TCGX Acquisition Corp. II", "valid_from": "2026-09-30", "valid_to": "2026-10-21"}
 {"cik": 2149916, "exchange": "Nasdaq", "provable_from": true, "ticker": "TCXB", "title": "TCGX Acquisition Corp. II", "valid_from": "2026-10-21", "valid_to": null}
 {"cik": 2150455, "exchange": null, "provable_from": true, "ticker": "PGA", "title": "POP GLOBAL ACQUISITION Ltd", "valid_from": "2026-10-05", "valid_to": null}
@@ -10501,6 +10531,8 @@
 {"cik": 2154119, "exchange": "OTC", "provable_from": true, "ticker": "CNGMY", "title": "CNGR Advanced Material Co., Ltd/ADR", "valid_from": "2026-09-22", "valid_to": null}
 {"cik": 2154524, "exchange": null, "provable_from": true, "ticker": "KPGH", "title": "Kelly Partners Group Holdings Ltd", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 215466, "exchange": "NYSE", "provable_from": false, "ticker": "CDE", "title": "Coeur Mining, Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2155175, "exchange": "OTC", "provable_from": true, "ticker": "VNTEF", "title": "Vinte Viviendas Integrales, S.A.B. DE C.V./ADR", "valid_from": "2026-12-09", "valid_to": null}
+{"cik": 2155175, "exchange": "OTC", "provable_from": true, "ticker": "VNTEY", "title": "Vinte Viviendas Integrales, S.A.B. DE C.V./ADR", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 2155226, "exchange": null, "provable_from": true, "ticker": "UNIC", "title": "Unlimited Unicorn Opportunities Fund I", "valid_from": "2026-09-19", "valid_to": null}
 {"cik": 2155258, "exchange": "OTC", "provable_from": true, "ticker": "JSTWF", "title": "JOST Werke SE/ADR", "valid_from": "2026-09-30", "valid_to": null}
 {"cik": 2155258, "exchange": "OTC", "provable_from": true, "ticker": "JSTYY", "title": "JOST Werke SE/ADR", "valid_from": "2026-09-30", "valid_to": null}
@@ -10540,6 +10572,7 @@
 {"cik": 2164826, "exchange": "OTC", "provable_from": true, "ticker": "UBTRY", "title": "UBTECH ROBOTICS CORP LTD./ADR", "valid_from": "2026-11-23", "valid_to": null}
 {"cik": 2166480, "exchange": null, "provable_from": true, "ticker": "FFRY", "title": "FrenchFry Holdings, Inc.", "valid_from": "2026-11-30", "valid_to": null}
 {"cik": 21665, "exchange": "NYSE", "provable_from": false, "ticker": "CL", "title": "COLGATE PALMOLIVE CO", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2167500, "exchange": "OTC", "provable_from": true, "ticker": "AREHY", "title": "ARE Holdings, Inc./ADR", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 216851, "exchange": "NYSE", "provable_from": false, "ticker": "PEO", "title": "ADAMS NATURAL RESOURCES FUND, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 217346, "exchange": "NYSE", "provable_from": false, "ticker": "TXT", "title": "TEXTRON INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 217410, "exchange": "NYSE", "provable_from": false, "ticker": "UL", "title": "UNILEVER PLC", "valid_from": "2026-07-28", "valid_to": null}
@@ -11431,7 +11464,7 @@
 {"cik": 75252, "exchange": null, "provable_from": true, "ticker": "ACCH", "title": "ACCENDRA HEALTH INC/VA/", "valid_from": "2026-11-19", "valid_to": "2026-11-21"}
 {"cik": 75252, "exchange": "OTC", "provable_from": true, "ticker": "ACCH", "title": "ACCENDRA HEALTH INC/VA/", "valid_from": "2026-11-21", "valid_to": null}
 {"cik": 75252, "exchange": "NYSE", "provable_from": false, "ticker": "ACH", "title": "ACCENDRA HEALTH INC/VA/", "valid_from": "2026-07-28", "valid_to": "2026-11-30"}
-{"cik": 75252, "exchange": null, "provable_from": true, "ticker": "ACH", "title": "ACCENDRA HEALTH INC/VA/", "valid_from": "2026-11-30", "valid_to": null}
+{"cik": 75252, "exchange": null, "provable_from": true, "ticker": "ACH", "title": "ACCENDRA HEALTH INC/VA/", "valid_from": "2026-11-30", "valid_to": "2026-12-09"}
 {"cik": 752642, "exchange": "NYSE", "provable_from": false, "ticker": "UMH", "title": "UMH PROPERTIES, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 752642, "exchange": "NYSE", "provable_from": false, "ticker": "UMH-PD", "title": "UMH PROPERTIES, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 752714, "exchange": "Nasdaq", "provable_from": false, "ticker": "MGRC", "title": "MCGRATH RENTCORP", "valid_from": "2026-07-28", "valid_to": null}
@@ -11653,7 +11686,8 @@
 {"cik": 799288, "exchange": "Nasdaq", "provable_from": false, "ticker": "LE", "title": "LANDS' END, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 799292, "exchange": "NYSE", "provable_from": false, "ticker": "MHO", "title": "M/I HOMES, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 799850, "exchange": "Nasdaq", "provable_from": false, "ticker": "CRMT", "title": "AMERICAS CARMART INC", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 799850, "exchange": null, "provable_from": true, "ticker": "CRMTQ", "title": "AMERICAS CARMART INC", "valid_from": "2026-12-05", "valid_to": null}
+{"cik": 799850, "exchange": null, "provable_from": true, "ticker": "CRMTQ", "title": "AMERICAS CARMART INC", "valid_from": "2026-12-05", "valid_to": "2026-12-09"}
+{"cik": 799850, "exchange": "OTC", "provable_from": true, "ticker": "CRMTQ", "title": "AMERICAS CARMART INC", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 80035, "exchange": "Nasdaq", "provable_from": false, "ticker": "PLPC", "title": "PREFORMED LINE PRODUCTS CO", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 800457, "exchange": "Nasdaq", "provable_from": false, "ticker": "DGICA", "title": "DONEGAL GROUP INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 800457, "exchange": "Nasdaq", "provable_from": false, "ticker": "DGICB", "title": "DONEGAL GROUP INC", "valid_from": "2026-07-28", "valid_to": null}
@@ -12229,7 +12263,8 @@
 {"cik": 893847, "exchange": "Nasdaq", "provable_from": false, "ticker": "HWBK", "title": "HAWTHORN BANCSHARES, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 893949, "exchange": "NYSE", "provable_from": false, "ticker": "MD", "title": "Pediatrix Medical Group, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 894158, "exchange": "NYSE", "provable_from": false, "ticker": "TOVX", "title": "Theriva Biologics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 894315, "exchange": "NYSE", "provable_from": false, "ticker": "SITC", "title": "SITE Centers Corp.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 894315, "exchange": "NYSE", "provable_from": false, "ticker": "SITC", "title": "SITE Centers Corp.", "valid_from": "2026-07-28", "valid_to": "2026-12-09"}
+{"cik": 894315, "exchange": "OTC", "provable_from": true, "ticker": "SITC", "title": "SITE Centers Corp.", "valid_from": "2026-12-09", "valid_to": null}
 {"cik": 89439, "exchange": "NYSE", "provable_from": false, "ticker": "MLI", "title": "MUELLER INDUSTRIES INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 894405, "exchange": "Nasdaq", "provable_from": false, "ticker": "ARCB", "title": "ARCBEST CORP /DE/", "valid_from": "2026-07-28", "valid_to": "2026-08-09"}
 {"cik": 894405, "exchange": "Nasdaq", "provable_from": true, "ticker": "ARCB", "title": "ARCBEST CORP /TX/", "valid_from": "2026-08-09", "valid_to": null}

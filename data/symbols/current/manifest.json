@@ -2,37 +2,37 @@
   "failures": [],
   "files": [
     {
-      "bytes": 671409,
+      "bytes": 671521,
       "name": "nasdaqlisted.jsonl",
-      "sha256": "bcfe9ddb38ffbc16744ea1d7a3e90385d20c71d5b565c9310f682e6ee61f0f1e"
+      "sha256": "20df676fcd48c5c29bd5fa1b030cd2669950df89b1316451aa582255fb141207"
     },
     {
-      "bytes": 946828,
+      "bytes": 946936,
       "name": "otherlisted.jsonl",
-      "sha256": "1580efbe640f84a667979cb100f32847134d6b7e0908d4f911c4c24136ffb31e"
+      "sha256": "6314f917e5c2aed772311d46e024835ed1b18c5531d183ac4a23229b6df25a8c"
     },
     {
-      "bytes": 730147,
+      "bytes": 729891,
       "name": "sec_company_tickers.jsonl",
-      "sha256": "da1372b41f854ac4dff376f00d89588e9253c7804b240c1d04c01fa57bb12c3a"
+      "sha256": "eb9f50fc5977c4b5b9a98c33cb84ffa3786329f19e4f68c41f581f3c2117ed56"
     },
     {
-      "bytes": 942788,
+      "bytes": 942475,
       "name": "sec_company_tickers_exchange.jsonl",
-      "sha256": "2422d94df2157edfbca75aa2f44dfb1e80b6feb3ed66e525da0b7508c5550127"
+      "sha256": "a686c6fb06194ba8390d92212bcf12e0fa478d4c8c015e0e6186328c09328e58"
     }
   ],
   "first_observed": {},
-  "generated_at_utc": "2026-12-08T19:29:43Z",
+  "generated_at_utc": "2026-12-09T22:23:53Z",
   "last_success": {
-    "nasdaqlisted": "2026-12-08",
-    "otherlisted": "2026-12-08",
-    "sec_company_tickers": "2026-12-08",
-    "sec_company_tickers_exchange": "2026-12-08"
+    "nasdaqlisted": "2026-12-09",
+    "otherlisted": "2026-12-09",
+    "sec_company_tickers": "2026-12-09",
+    "sec_company_tickers_exchange": "2026-12-09"
   },
   "license_note": "US-government public-domain source data (17 USC 105); derived work, freely redistributable.",
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-09",
   "source_urls": [
     "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
     "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
