@@ -76,6 +76,7 @@
 {"category": "S", "etf": "N", "name": "Alpha Cognition Inc. - Common Stock", "test_issue": "N", "ticker": "ACOG"}
 {"category": "S", "etf": "N", "name": "Aclarion, Inc. - Common Stock", "test_issue": "N", "ticker": "ACON"}
 {"category": "S", "etf": "N", "name": "Aclarion, Inc. - Warrant", "test_issue": "N", "ticker": "ACONW"}
+{"category": "G", "etf": "Y", "name": "Allspring Large Cap Core Fund", "test_issue": "N", "ticker": "ACOR"}
 {"category": "G", "etf": "Y", "name": "ProShares Nasdaq-100 Autocallable Income ETF", "test_issue": "N", "ticker": "ACQQ"}
 {"category": "Q", "etf": "N", "name": "Aclaris Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "ACRS"}
 {"category": "G", "etf": "Y", "name": "ProShares Russell 2000 Autocallable Income ETF", "test_issue": "N", "ticker": "ACRT"}
@@ -349,6 +350,7 @@
 {"category": "G", "etf": "Y", "name": "ProShares UltraShort Anthropic", "test_issue": "N", "ticker": "ANTY"}
 {"category": "G", "etf": "Y", "name": "GraniteShares Autocallable NVDA ETF", "test_issue": "N", "ticker": "ANV"}
 {"category": "G", "etf": "Y", "name": "Angel Oak High Yield Opportunities ETF", "test_issue": "N", "ticker": "AOHY"}
+{"category": "S", "etf": "N", "name": "American Ocean Minerals Corporation - Common Stock", "test_issue": "N", "ticker": "AOMC"}
 {"category": "Q", "etf": "N", "name": "Alpha and Omega Semiconductor Limited - Common Shares", "test_issue": "N", "ticker": "AOSL"}
 {"category": "G", "etf": "Y", "name": "AOT Growth and Innovation ETF", "test_issue": "N", "ticker": "AOTG"}
 {"category": "Q", "etf": "N", "name": "American Outdoor Brands, Inc. - Common Stock", "test_issue": "N", "ticker": "AOUT"}
@@ -360,6 +362,7 @@
 {"category": "Q", "etf": "N", "name": "American Public Education, Inc. - Common Stock", "test_issue": "N", "ticker": "APEI"}
 {"category": "Q", "etf": "N", "name": "Agora, Inc. - ADS", "test_issue": "N", "ticker": "API"}
 {"category": "Q", "etf": "N", "name": "Applied Digital Corporation - Common Stock", "test_issue": "N", "ticker": "APLD"}
+{"category": "G", "etf": "Y", "name": "Allspring Premier Large Company Growth Fund", "test_issue": "N", "ticker": "APLG"}
 {"category": "S", "etf": "N", "name": "Apollomics Inc. - Class A Ordinary Shares", "test_issue": "N", "ticker": "APLM"}
 {"category": "S", "etf": "N", "name": "Apollomics Inc. - Warrant", "test_issue": "N", "ticker": "APLMW"}
 {"category": "G", "etf": "N", "name": "AmperCap Acquisition Company - Ordinary Shares", "test_issue": "N", "ticker": "APMC"}
@@ -886,6 +889,7 @@
 {"category": "G", "etf": "N", "name": "BrainsWay Ltd. - American Depositary Shares", "test_issue": "N", "ticker": "BWAY"}
 {"category": "S", "etf": "N", "name": "Bridgewater Bancshares, Inc. - Common Stock", "test_issue": "N", "ticker": "BWB"}
 {"category": "S", "etf": "N", "name": "Bridgewater Bancshares, Inc. - Depositary Shares, Each Representing a 1/100th Interest in a Share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series A", "test_issue": "N", "ticker": "BWBBP"}
+{"category": "G", "etf": "Y", "name": "Brickworks Extended Market ETF", "test_issue": "N", "ticker": "BWEM"}
 {"category": "S", "etf": "N", "name": "Broadwind, Inc. - Common Stock", "test_issue": "N", "ticker": "BWEN"}
 {"category": "G", "etf": "N", "name": "Bankwell Financial Group, Inc. - Common Stock", "test_issue": "N", "ticker": "BWFG"}
 {"category": "Q", "etf": "N", "name": "The Baldwin Insurance Group, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "BWIN"}
@@ -1464,8 +1468,11 @@
 {"category": "S", "etf": "N", "name": "Dermata Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "DRMA"}
 {"category": "G", "etf": "Y", "name": "REX Drone ETF", "test_issue": "N", "ticker": "DRNZ"}
 {"category": "Q", "etf": "N", "name": "Leonardo DRS, Inc. - Common Stock", "test_issue": "N", "ticker": "DRS"}
+{"category": "G", "etf": "Y", "name": "WisdomTree Structured Gold Fund", "test_issue": "N", "ticker": "DRTG"}
 {"category": "S", "etf": "N", "name": "Alpha Tau Medical Ltd. - Ordinary Shares", "test_issue": "N", "ticker": "DRTS"}
 {"category": "S", "etf": "N", "name": "Alpha Tau Medical Ltd. - Warrant", "test_issue": "N", "ticker": "DRTSW"}
+{"category": "G", "etf": "Y", "name": "WisdomTree Unconstrained Defined Outcome Fund", "test_issue": "N", "ticker": "DRTU"}
+{"category": "G", "etf": "Y", "name": "WisdomTree U.S. Core Defined Outcome Fund", "test_issue": "N", "ticker": "DRTW"}
 {"category": "S", "etf": "N", "name": "Bright Minds Biosciences Inc. - common stock", "test_issue": "N", "ticker": "DRUG"}
 {"category": "Q", "etf": "N", "name": "Driven Brands Holdings Inc. - Common Stock", "test_issue": "N", "ticker": "DRVN"}
 {"category": "G", "etf": "N", "name": "Daedalus Special Acquisition Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "DSAC"}
@@ -2404,6 +2411,7 @@
 {"category": "Q", "etf": "N", "name": "Hancock Whitney Corporation - Common Stock", "test_issue": "N", "ticker": "HWC"}
 {"category": "Q", "etf": "N", "name": "Hancock Whitney Corporation - 6.25% Subordinated Notes due 2060", "test_issue": "N", "ticker": "HWCPZ"}
 {"category": "G", "etf": "Y", "name": "Hotchkis & Wiley Global Value Fund", "test_issue": "N", "ticker": "HWGV"}
+{"category": "G", "etf": "Y", "name": "Hotchkis & Wiley High Yield Fund", "test_issue": "N", "ticker": "HWHY"}
 {"category": "G", "etf": "Y", "name": "Hotchkis & Wiley International Value Fund", "test_issue": "N", "ticker": "HWIV"}
 {"category": "Q", "etf": "N", "name": "Hawkins, Inc. - Common Stock", "test_issue": "N", "ticker": "HWKN"}
 {"category": "G", "etf": "Y", "name": "Hotchkis & Wiley Mid-Cap Value Fund", "test_issue": "N", "ticker": "HWMV"}
@@ -3294,7 +3302,6 @@
 {"category": "S", "etf": "N", "name": "Marwynn Holdings, Inc. - Common stock", "test_issue": "N", "ticker": "MWYN"}
 {"category": "Q", "etf": "N", "name": "MaxCyte, Inc. - Common Stock", "test_issue": "N", "ticker": "MXCT"}
 {"category": "Q", "etf": "N", "name": "MaxLinear, Inc - Common Stock", "test_issue": "N", "ticker": "MXL"}
-{"category": "G", "etf": "Y", "name": "State Street My2026 Corporate Bond ETF", "test_issue": "N", "ticker": "MYCF"}
 {"category": "G", "etf": "Y", "name": "State Street My2027 Corporate Bond ETF", "test_issue": "N", "ticker": "MYCG"}
 {"category": "G", "etf": "Y", "name": "State Street My2028 Corporate Bond ETF", "test_issue": "N", "ticker": "MYCH"}
 {"category": "G", "etf": "Y", "name": "State Street My2029 Corporate Bond ETF", "test_issue": "N", "ticker": "MYCI"}
@@ -3313,7 +3320,6 @@
 {"category": "G", "etf": "Y", "name": "State Street My2030 High Yield Corporate Bond ETF", "test_issue": "N", "ticker": "MYHD"}
 {"category": "G", "etf": "Y", "name": "State Street My2031 High Yield Corporate Bond ETF", "test_issue": "N", "ticker": "MYHE"}
 {"category": "G", "etf": "Y", "name": "State Street My2032 High Yield Corporate Bond ETF", "test_issue": "N", "ticker": "MYHF"}
-{"category": "G", "etf": "Y", "name": "State Street My2026 Municipal Bond ETF", "test_issue": "N", "ticker": "MYMF"}
 {"category": "G", "etf": "Y", "name": "State Street My2027 Municipal Bond ETF", "test_issue": "N", "ticker": "MYMG"}
 {"category": "G", "etf": "Y", "name": "State Street My2028 Municipal Bond ETF", "test_issue": "N", "ticker": "MYMH"}
 {"category": "G", "etf": "Y", "name": "State Street My2029 Municipal Bond ETF", "test_issue": "N", "ticker": "MYMI"}
@@ -3331,6 +3337,7 @@
 {"category": "Q", "etf": "N", "name": "The Marzetti Company - Common Stock", "test_issue": "N", "ticker": "MZTI"}
 {"category": "G", "etf": "N", "name": "Nano Labs Ltd - Class A Ordinary Shares", "test_issue": "N", "ticker": "NA"}
 {"category": "S", "etf": "N", "name": "NaaS Technology Inc. - American Depositary Shares", "test_issue": "N", "ticker": "NAAS"}
+{"category": "S", "etf": "N", "name": "National Capital Bancorp, Inc. - Common Stock", "test_issue": "N", "ticker": "NACB"}
 {"category": "S", "etf": "N", "name": "Niagen Bioscience, Inc. - Common Stock", "test_issue": "N", "ticker": "NAGE"}
 {"category": "G", "etf": "N", "name": "Natural Alternatives International, Inc. - Common Stock", "test_issue": "N", "ticker": "NAII"}
 {"category": "G", "etf": "N", "name": "Nakamoto Inc. - Common Stock", "test_issue": "N", "ticker": "NAKA"}
@@ -3638,7 +3645,6 @@
 {"category": "Q", "etf": "N", "name": "Omnicell, Inc. - Common Stock", "test_issue": "N", "ticker": "OMCL"}
 {"category": "Q", "etf": "N", "name": "Omada Health, Inc. - Common Stock", "test_issue": "N", "ticker": "OMDA"}
 {"category": "G", "etf": "N", "name": "Omeros Corporation - Common Stock", "test_issue": "N", "ticker": "OMER"}
-{"category": "S", "etf": "N", "name": "Odyssey Marine Exploration, Inc. - Common Stock", "test_issue": "N", "ticker": "OMEX"}
 {"category": "S", "etf": "N", "name": "OMS Energy Technologies Inc. - Ordinary Shares", "test_issue": "N", "ticker": "OMSE"}
 {"category": "S", "etf": "N", "name": "Ohmyswift Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "OMSW"}
 {"category": "Q", "etf": "N", "name": "ON Semiconductor Corporation - Common Stock", "test_issue": "N", "ticker": "ON"}
@@ -4318,7 +4324,6 @@
 {"category": "S", "etf": "N", "name": "Repay Holdings Corporation - Class A Common Stock", "test_issue": "N", "ticker": "RPAY"}
 {"category": "G", "etf": "N", "name": "Rapid7, Inc. - Common Stock", "test_issue": "N", "ticker": "RPD"}
 {"category": "S", "etf": "N", "name": "Republic Power Group Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "RPGL"}
-{"category": "S", "etf": "N", "name": "Rapid Micro Biosystems, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "RPID"}
 {"category": "Q", "etf": "N", "name": "Royalty Pharma plc - Class A Ordinary Shares", "test_issue": "N", "ticker": "RPRX"}
 {"category": "S", "etf": "N", "name": "Richtech Robotics Inc. - Class B Common Stock", "test_issue": "N", "ticker": "RR"}
 {"category": "Q", "etf": "N", "name": "Red River Bancshares, Inc. - Common Stock", "test_issue": "N", "ticker": "RRBI"}
@@ -4866,7 +4871,6 @@
 {"category": "G", "etf": "Y", "name": "Thornburg Focus Growth Fund", "test_issue": "N", "ticker": "TFGZ"}
 {"category": "G", "etf": "Y", "name": "T. Rowe Price Financials ETF", "test_issue": "N", "ticker": "TFNS"}
 {"category": "Q", "etf": "N", "name": "TFS Financial Corporation - Common Stock", "test_issue": "N", "ticker": "TFSL"}
-{"category": "S", "etf": "N", "name": "The GrowHub Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "TGHL"}
 {"category": "G", "etf": "Y", "name": "China AI Tigers LLM ETF", "test_issue": "N", "ticker": "TGRZ"}
 {"category": "S", "etf": "N", "name": "TG Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "TGTX"}
 {"category": "S", "etf": "N", "name": "Target Hospitality Corp. - Common Stock", "test_issue": "N", "ticker": "TH"}
