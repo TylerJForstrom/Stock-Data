@@ -84,7 +84,7 @@
 {"category": "G", "etf": "Y", "name": "ProShares S&P 500 Autocallable Income ETF", "test_issue": "N", "ticker": "ACSP"}
 {"category": "Q", "etf": "N", "name": "Enact Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "ACT"}
 {"category": "Q", "etf": "N", "name": "Acacia Research Corporation - Common Stock", "test_issue": "N", "ticker": "ACTG"}
-{"category": "G", "etf": "N", "name": "Actuate Therapeutics, Inc. - Common stock", "test_issue": "N", "ticker": "ACTU"}
+{"category": "S", "etf": "N", "name": "Actuate Therapeutics, Inc. - Common stock", "test_issue": "N", "ticker": "ACTU"}
 {"category": "G", "etf": "Y", "name": "iShares MSCI ACWI ETF", "test_issue": "N", "ticker": "ACWI"}
 {"category": "G", "etf": "Y", "name": "iShares MSCI ACWI ex U.S. ETF", "test_issue": "N", "ticker": "ACWX"}
 {"category": "S", "etf": "N", "name": "Acurx Pharmaceuticals, Inc. - Common Stock", "test_issue": "N", "ticker": "ACXP"}
@@ -243,9 +243,6 @@
 {"category": "Q", "etf": "N", "name": "Allegiant Travel Company - Common Stock", "test_issue": "N", "ticker": "ALGT"}
 {"category": "Q", "etf": "N", "name": "Alignment Healthcare, Inc. - Common Stock", "test_issue": "N", "ticker": "ALHC"}
 {"category": "G", "etf": "Y", "name": "Argent Focused Small Cap ETF", "test_issue": "N", "ticker": "ALIL"}
-{"category": "G", "etf": "N", "name": "Calisa Acquisition Corp - Ordinary shares", "test_issue": "N", "ticker": "ALIS"}
-{"category": "G", "etf": "N", "name": "Calisa Acquisition Corp - Right", "test_issue": "N", "ticker": "ALISR"}
-{"category": "G", "etf": "N", "name": "Calisa Acquisition Corp - Units", "test_issue": "N", "ticker": "ALISU"}
 {"category": "Q", "etf": "N", "name": "Alkermes plc - Ordinary Shares", "test_issue": "N", "ticker": "ALKS"}
 {"category": "Q", "etf": "N", "name": "Alkami Technology, Inc. - Common Stock", "test_issue": "N", "ticker": "ALKT"}
 {"category": "Q", "etf": "N", "name": "Allogene Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "ALLO"}
@@ -1416,6 +1413,7 @@
 {"category": "Q", "etf": "N", "name": "Diversified Healthcare Trust  - 6.25% Senior Notes Due 2046", "test_issue": "N", "ticker": "DHCNL"}
 {"category": "G", "etf": "N", "name": "1stdibs.com, Inc. - Common Stock", "test_issue": "N", "ticker": "DIBS"}
 {"category": "Q", "etf": "N", "name": "Diodes Incorporated - Common Stock", "test_issue": "N", "ticker": "DIOD"}
+{"category": "G", "etf": "Y", "name": "Northern Trust Rare Earth & Critical Metals ETF", "test_issue": "N", "ticker": "DIRT"}
 {"category": "G", "etf": "Y", "name": "Altrius Global Dividend ETF", "test_issue": "N", "ticker": "DIVD"}
 {"category": "S", "etf": "N", "name": "Daily Journal Corp. (S.C.) - Common Stock", "test_issue": "N", "ticker": "DJCO"}
 {"category": "G", "etf": "N", "name": "Trump Media & Technology Group Corp. - Common Stock", "test_issue": "N", "ticker": "DJT"}
@@ -2243,10 +2241,12 @@
 {"category": "S", "etf": "N", "name": "Gulf Resources, Inc. - Common Stock", "test_issue": "N", "ticker": "GURE"}
 {"category": "G", "etf": "Y", "name": "Goldman Sachs Enhanced U.S. Equity ETF", "test_issue": "N", "ticker": "GUSE"}
 {"category": "G", "etf": "N", "name": "Fractyl Health, Inc. - Common Stock", "test_issue": "N", "ticker": "GUTS"}
+{"category": "G", "etf": "N", "name": "Goodvision AI Holding Limited - Class A Ordinary shares", "test_issue": "N", "ticker": "GVAI"}
 {"category": "S", "etf": "N", "name": "Globavend Holdings Limited - Ord Shares", "test_issue": "N", "ticker": "GVH"}
 {"category": "G", "etf": "Y", "name": "Goldman Sachs Value Opportunities ETF", "test_issue": "N", "ticker": "GVLE"}
 {"category": "S", "etf": "N", "name": "Greenwave Technology Solutions, Inc. - Common Stock", "test_issue": "N", "ticker": "GWAV"}
 {"category": "G", "etf": "N", "name": "Global Water Resources, Inc. - common stock", "test_issue": "N", "ticker": "GWRS"}
+{"category": "G", "etf": "Y", "name": "Northern Trust US Gigawatt ETF", "test_issue": "N", "ticker": "GWTT"}
 {"category": "S", "etf": "N", "name": "Gaxos.ai Inc. - Common Stock", "test_issue": "N", "ticker": "GXAI"}
 {"category": "G", "etf": "Y", "name": "Global X Dorsey Wright Thematic ETF", "test_issue": "N", "ticker": "GXDW"}
 {"category": "S", "etf": "N", "name": "Game Your Game, Inc. - Common Stock", "test_issue": "N", "ticker": "GYGY"}
@@ -2595,7 +2595,6 @@
 {"category": "Q", "etf": "N", "name": "Intuit Inc. - Common Stock", "test_issue": "N", "ticker": "INTU"}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long INTC Daily ETF", "test_issue": "N", "ticker": "INTW"}
 {"category": "S", "etf": "N", "name": "Intrusion Inc. - Common Stock", "test_issue": "N", "ticker": "INTZ"}
-{"category": "G", "etf": "N", "name": "Innventure, Inc. - Common Stock", "test_issue": "N", "ticker": "INV"}
 {"category": "Q", "etf": "N", "name": "Innoviva, Inc. - Common Stock", "test_issue": "N", "ticker": "INVA"}
 {"category": "S", "etf": "N", "name": "INVE Technologies, Inc. - Common Stock", "test_issue": "N", "ticker": "INVE"}
 {"category": "S", "etf": "N", "name": "Innoviz Technologies Ltd. - Ordinary shares", "test_issue": "N", "ticker": "INVZ"}
@@ -4217,7 +4216,6 @@
 {"category": "S", "etf": "N", "name": "Reborn Coffee, Inc. - Common Stock", "test_issue": "N", "ticker": "REBN"}
 {"category": "S", "etf": "N", "name": "Rectitude Holdings Ltd - Ordinary Shares", "test_issue": "N", "ticker": "RECT"}
 {"category": "G", "etf": "N", "name": "Chicago Atlantic Real Estate Finance, Inc. - Common Stock", "test_issue": "N", "ticker": "REFI"}
-{"category": "S", "etf": "N", "name": "Research Frontiers Incorporated - Common Stock", "test_issue": "N", "ticker": "REFR"}
 {"category": "Q", "etf": "N", "name": "Regency Centers Corporation - Common Stock", "test_issue": "N", "ticker": "REG"}
 {"category": "Q", "etf": "N", "name": "Regency Centers Corporation - 5.875% Series B Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "REGCO"}
 {"category": "Q", "etf": "N", "name": "Regency Centers Corporation - 6.25% Series A Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "REGCP"}
@@ -4366,7 +4364,7 @@
 {"category": "G", "etf": "N", "name": "RxSight, Inc. - Common Stock", "test_issue": "N", "ticker": "RXST"}
 {"category": "Q", "etf": "N", "name": "Rackspace Technology, Inc. - Common Stock", "test_issue": "N", "ticker": "RXT"}
 {"category": "Q", "etf": "N", "name": "Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares", "test_issue": "N", "ticker": "RYAAY"}
-{"category": "S", "etf": "N", "name": "Ruanyun Edai Technology Inc. - Ordinary shares", "test_issue": "N", "ticker": "RYET"}
+{"category": "S", "etf": "N", "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares", "test_issue": "N", "ticker": "RYET"}
 {"category": "S", "etf": "N", "name": "RYTHM, Inc. - Common Stock", "test_issue": "N", "ticker": "RYM"}
 {"category": "S", "etf": "N", "name": "rYojbaba Co., Ltd. - Common Shares", "test_issue": "N", "ticker": "RYOJ"}
 {"category": "G", "etf": "N", "name": "Rhythm Pharmaceuticals, Inc. - Common Stock", "test_issue": "N", "ticker": "RYTM"}

@@ -834,6 +834,7 @@
 {"etf": "N", "exchange": "N", "name": "BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "BIT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Bitcoin ETF ", "provable_from": false, "test_issue": "N", "ticker": "BITB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "BITC", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Bitcoin ETF", "provable_from": true, "test_issue": "N", "ticker": "BITH", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short Bitcoin ETF", "provable_from": false, "test_issue": "N", "ticker": "BITI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Bitcoin ETF", "provable_from": false, "test_issue": "N", "ticker": "BITO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Crypto Industry Innovators ETF", "provable_from": false, "test_issue": "N", "ticker": "BITQ", "valid_from": "2026-07-28", "valid_to": null}
@@ -1059,7 +1060,7 @@
 {"etf": "Y", "exchange": "P", "name": "MicroSectors FANG & Innovation 3x Leveraged ETN", "provable_from": false, "test_issue": "N", "ticker": "BULZ", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Burford Capital Limited Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "BUR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Burlington Stores, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BURL", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "A", "name": "Nuburu, Inc. Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BURU", "valid_from": "2026-09-14", "valid_to": null}
+{"etf": "N", "exchange": "A", "name": "Nuburu, Inc. Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BURU", "valid_from": "2026-09-14", "valid_to": "2026-12-12"}
 {"etf": "Y", "exchange": "Z", "name": "Brandes U.S. Value ETF", "provable_from": false, "test_issue": "N", "ticker": "BUSA", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "EA Bridgeway Ultra-Small Company Market ETF", "provable_from": false, "test_issue": "N", "ticker": "BUSM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "Strive Enhanced Income Short Maturity ETF", "provable_from": false, "test_issue": "N", "ticker": "BUXX", "valid_from": "2026-07-28", "valid_to": null}
@@ -1145,6 +1146,7 @@
 {"etf": "N", "exchange": "N", "name": "Cato Corporation (The) Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CATO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Perspective Therapeutics, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CATX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Equities 15% Structured Buffer ETF - August Series", "provable_from": true, "test_issue": "N", "ticker": "CAUG", "valid_from": "2026-08-04", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "VanEck California 0-5 Year Muni Ladder ETF", "provable_from": true, "test_issue": "N", "ticker": "CAV", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "CAVA Group, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CAVA", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Calamos Least-Of Autocallable Income ETF", "provable_from": true, "test_issue": "N", "ticker": "CAYN", "valid_from": "2026-10-26", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Chubb Limited  Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CB", "valid_from": "2026-07-28", "valid_to": null}
@@ -1632,9 +1634,11 @@
 {"etf": "N", "exchange": "N", "name": "Curtiss-Wright Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CW", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Bloomberg Convertible Securities ETF", "provable_from": false, "test_issue": "N", "ticker": "CWB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily CSI China Internet Index Bull 2X ETF", "provable_from": false, "test_issue": "N", "ticker": "CWEB", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Causeway Emerging Markets Equity ETF", "provable_from": true, "test_issue": "N", "ticker": "CWEM", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Clearway Energy, Inc. Class C Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CWEN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Camping World Holdings, Inc. Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CWH", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR MSCI ACWI ex-US ETF", "provable_from": false, "test_issue": "N", "ticker": "CWI", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Causeway International Equity ETF", "provable_from": true, "test_issue": "N", "ticker": "CWIE", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Cushman & Wakefield Ltd. Common Shares", "provable_from": false, "test_issue": "N", "ticker": "CWK", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "AdvisorShares Focused Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "CWS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "California Water Service Group Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CWT", "valid_from": "2026-07-28", "valid_to": "2026-11-28"}
@@ -1975,7 +1979,7 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock Debt Strategies Fund, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DSU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Diana Shipping inc. common stock", "provable_from": false, "test_issue": "N", "ticker": "DSX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands)", "provable_from": false, "test_issue": "N", "ticker": "DSX$B", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Diana Shipping inc. Warrants", "provable_from": false, "test_issue": "N", "ticker": "DSX.W", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Diana Shipping inc. Warrants", "provable_from": false, "test_issue": "N", "ticker": "DSX.W", "valid_from": "2026-07-28", "valid_to": "2026-12-12"}
 {"etf": "N", "exchange": "N", "name": "Dynatrace, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Sparkline International Intangible Value ETF", "provable_from": false, "test_issue": "N", "ticker": "DTAN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080", "provable_from": false, "test_issue": "N", "ticker": "DTB", "valid_from": "2026-07-28", "valid_to": null}
@@ -2018,6 +2022,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Davis Select Worldwide ETF", "provable_from": false, "test_issue": "N", "ticker": "DWLD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree International Equity Fund", "provable_from": false, "test_issue": "N", "ticker": "DWM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree International Multifactor Fund", "provable_from": false, "test_issue": "N", "ticker": "DWMF", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046", "provable_from": true, "test_issue": "N", "ticker": "DWTS", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Principal Long Duration ETF", "provable_from": false, "test_issue": "N", "ticker": "DWWN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P International Dividend ETF", "provable_from": false, "test_issue": "N", "ticker": "DWX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Dynex Capital, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DX", "valid_from": "2026-07-28", "valid_to": null}
@@ -2332,6 +2337,7 @@
 {"etf": "Y", "exchange": "P", "name": "Grayscale Ethereum Staking Mini ETF Shares", "provable_from": false, "test_issue": "N", "ticker": "ETH", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Ether ETF", "provable_from": false, "test_issue": "N", "ticker": "ETHD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Grayscale Ethereum Staking ETF Shares", "provable_from": false, "test_issue": "N", "ticker": "ETHE", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Ether ETF", "provable_from": true, "test_issue": "N", "ticker": "ETHK", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Amplify Etho Climate Leadership U.S. ETF", "provable_from": false, "test_issue": "N", "ticker": "ETHO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Ether ETF", "provable_from": false, "test_issue": "N", "ticker": "ETHT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "2x Ether ETF", "provable_from": false, "test_issue": "N", "ticker": "ETHU", "valid_from": "2026-07-28", "valid_to": null}
@@ -2879,7 +2885,7 @@
 {"etf": "N", "exchange": "N", "name": "Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "GBAB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Glacier Bancorp, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "GBCI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "iShares Government/Credit Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "GBF", "valid_from": "2026-07-28", "valid_to": "2026-09-01"}
-{"etf": "Y", "exchange": "P", "name": "Gabelli High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "GBHI", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Gabelli High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "GBHI", "valid_from": "2026-07-28", "valid_to": "2026-12-12"}
 {"etf": "Y", "exchange": "P", "name": "Goldman Sachs Access Treasury 0-1 Year ETF", "provable_from": false, "test_issue": "N", "ticker": "GBIL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Goldman Sachs Core Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "GBND", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "New Concept Energy, Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "GBR", "valid_from": "2026-07-28", "valid_to": null}
@@ -3007,6 +3013,7 @@
 {"etf": "N", "exchange": "A", "name": "GoldMining Inc. Common Shares", "provable_from": false, "test_issue": "N", "ticker": "GLDG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "SPDR Gold MiniShares Trust", "provable_from": false, "test_issue": "N", "ticker": "GLDM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Nicholas Gold Income ETF", "provable_from": false, "test_issue": "N", "ticker": "GLDN", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Gold ETF", "provable_from": true, "test_issue": "N", "ticker": "GLDU", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Roundhill Gold WeeklyPay ETF", "provable_from": false, "test_issue": "N", "ticker": "GLDW", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "GalaxyEdge Acquisition Corporation Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "GLED", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one ordinary share", "provable_from": false, "test_issue": "N", "ticker": "GLED.R", "valid_from": "2026-07-28", "valid_to": null}
@@ -3319,7 +3326,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Equities 100% Structured Buffer ETF - June Series", "provable_from": false, "test_issue": "N", "ticker": "HJUN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)", "provable_from": false, "test_issue": "N", "ticker": "HKD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Hecla Mining Company Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HL", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Hecla Mining Company Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "HL$B", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Hecla Mining Company Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "HL$B", "valid_from": "2026-07-28", "valid_to": "2026-12-12"}
 {"etf": "N", "exchange": "N", "name": "Herbalife Ltd. Common Shares", "provable_from": false, "test_issue": "N", "ticker": "HLF", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Houlihan Lokey, Inc. Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HLI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Helios Technologies, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HLIO", "valid_from": "2026-07-28", "valid_to": null}
@@ -4887,6 +4894,7 @@
 {"etf": "Y", "exchange": "P", "name": "Tema Space Innovators ETF", "provable_from": false, "test_issue": "N", "ticker": "NASA", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nordic American Tankers Limited Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "NCR Atleos Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NATL", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Natural Gas ETF", "provable_from": true, "test_issue": "N", "ticker": "NATX", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Innovator Growth-100 Power Buffer ETF - August", "provable_from": false, "test_issue": "N", "ticker": "NAUG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen Arizona Quality Municipal Income Fund Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NAZ", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "NBB", "valid_from": "2026-07-28", "valid_to": null}
@@ -5182,6 +5190,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi NYC Based ETF", "provable_from": false, "test_issue": "N", "ticker": "NYNY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Global X NYSE 100 ETF", "provable_from": false, "test_issue": "N", "ticker": "NYSX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "New York Times Company (The) Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NYT", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "VanEck New York 0-5 Year Muni Ladder ETF", "provable_from": true, "test_issue": "N", "ticker": "NYV", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "xETFs NVDA Daily Income ETF", "provable_from": false, "test_issue": "N", "ticker": "NYYY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nuveen Municipal Credit Income Fund ", "provable_from": false, "test_issue": "N", "ticker": "NZF", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Realty Income Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "O", "valid_from": "2026-07-28", "valid_to": null}
@@ -5256,6 +5265,7 @@
 {"etf": "Y", "exchange": "TXSE", "name": "Texas Capital Texas Oil Index ETF", "provable_from": true, "test_issue": "N", "ticker": "OILT", "valid_from": "2026-10-29", "valid_to": "2026-11-02"}
 {"etf": "Y", "exchange": "F", "name": "Texas Capital Texas Oil Index ETF", "provable_from": true, "test_issue": "N", "ticker": "OILT", "valid_from": "2026-11-02", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN", "provable_from": false, "test_issue": "N", "ticker": "OILU", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Crude Oil ETF", "provable_from": true, "test_issue": "N", "ticker": "OILY", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Oil States International, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OIS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "ONEOK, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OKE", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Corgi OKLO 2x Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "OKLC", "valid_from": "2026-07-28", "valid_to": null}
@@ -5664,6 +5674,7 @@
 {"etf": "Y", "exchange": "P", "name": "FIS Christian Stock Fund", "provable_from": false, "test_issue": "N", "ticker": "PRAY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "Parnassus Core Select ETF", "provable_from": false, "test_issue": "N", "ticker": "PRCS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Principal Spectrum Preferred Securities Active ETF", "provable_from": false, "test_issue": "N", "ticker": "PREF", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "PGIM US Real Estate ETF", "provable_from": true, "test_issue": "N", "ticker": "PREI", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Invesco RAFI US 1000 ETF", "provable_from": false, "test_issue": "N", "ticker": "PRF", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "PIMCO Preferred and Capital Securities Active Exchange-Traded Fund", "provable_from": false, "test_issue": "N", "ticker": "PRFD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "PROG Holdings, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "PRG", "valid_from": "2026-07-28", "valid_to": null}
@@ -6521,6 +6532,7 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax Ultra Short Option Income Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "SLTY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "iShares Silver Trust", "provable_from": false, "test_issue": "N", "ticker": "SLV", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "NEOS Silver High Income ETF", "provable_from": true, "test_issue": "N", "ticker": "SLVI", "valid_from": "2026-10-07", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "3x Silver ETF", "provable_from": true, "test_issue": "N", "ticker": "SLVK", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Sylvamo Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLVM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI Global Silver and Metals Miners ETF", "provable_from": false, "test_issue": "N", "ticker": "SLVP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Nicholas Silver Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SLVX", "valid_from": "2026-07-28", "valid_to": null}
@@ -7479,6 +7491,7 @@
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Russell2000", "provable_from": false, "test_issue": "N", "ticker": "UWM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "UWM Holdings Corporation Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "UWMC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "UWM Holdings Corporation Rights (November 12, 2026) Rights when issued", "provable_from": true, "test_issue": "N", "ticker": "UWMC.V", "valid_from": "2026-10-01", "valid_to": "2026-10-06"}
+{"etf": "Y", "exchange": "P", "name": "Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046", "provable_from": true, "test_issue": "N", "ticker": "UWTU", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Roundhill Uranium ETF", "provable_from": false, "test_issue": "N", "ticker": "UX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Uncapped Accelerator ETF - April", "provable_from": false, "test_issue": "N", "ticker": "UXAP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Industrials", "provable_from": false, "test_issue": "N", "ticker": "UXI", "valid_from": "2026-07-28", "valid_to": null}
@@ -7692,6 +7705,7 @@
 {"etf": "Y", "exchange": "P", "name": "Vident U.S. Equity Strategy ETF", "provable_from": false, "test_issue": "N", "ticker": "VUSE", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Wellington U.S. Growth Active ETF", "provable_from": false, "test_issue": "N", "ticker": "VUSG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Voya Ultra Short Income ETF", "provable_from": false, "test_issue": "N", "ticker": "VUSI", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Vanguard U.S. Small-Mid Cap Active ETF", "provable_from": true, "test_issue": "N", "ticker": "VUSM", "valid_from": "2026-12-12", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Wellington U.S. Value Active ETF", "provable_from": false, "test_issue": "N", "ticker": "VUSV", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Large-Cap ETF", "provable_from": false, "test_issue": "N", "ticker": "VV", "valid_from": "2026-07-28", "valid_to": "2026-07-29"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Large-Cap ETF", "provable_from": true, "test_issue": "N", "ticker": "VV", "valid_from": "2026-07-29", "valid_to": null}

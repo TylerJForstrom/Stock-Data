@@ -786,6 +786,7 @@
 {"etf": "N", "exchange": "N", "name": "BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "BIT"}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Bitcoin ETF ", "test_issue": "N", "ticker": "BITB"}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF", "test_issue": "N", "ticker": "BITC"}
+{"etf": "Y", "exchange": "Z", "name": "3x Bitcoin ETF", "test_issue": "N", "ticker": "BITH"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Short Bitcoin ETF", "test_issue": "N", "ticker": "BITI"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Bitcoin ETF", "test_issue": "N", "ticker": "BITO"}
 {"etf": "Y", "exchange": "P", "name": "Bitwise Crypto Industry Innovators ETF", "test_issue": "N", "ticker": "BITQ"}
@@ -1001,7 +1002,6 @@
 {"etf": "Y", "exchange": "P", "name": "MicroSectors FANG & Innovation 3x Leveraged ETN", "test_issue": "N", "ticker": "BULZ"}
 {"etf": "N", "exchange": "N", "name": "Burford Capital Limited Ordinary Shares", "test_issue": "N", "ticker": "BUR"}
 {"etf": "N", "exchange": "N", "name": "Burlington Stores, Inc. Common Stock", "test_issue": "N", "ticker": "BURL"}
-{"etf": "N", "exchange": "A", "name": "Nuburu, Inc. Common Stock", "test_issue": "N", "ticker": "BURU"}
 {"etf": "Y", "exchange": "Z", "name": "Brandes U.S. Value ETF", "test_issue": "N", "ticker": "BUSA"}
 {"etf": "Y", "exchange": "Z", "name": "EA Bridgeway Ultra-Small Company Market ETF", "test_issue": "N", "ticker": "BUSM"}
 {"etf": "Y", "exchange": "N", "name": "Strive Enhanced Income Short Maturity ETF", "test_issue": "N", "ticker": "BUXX"}
@@ -1083,6 +1083,7 @@
 {"etf": "N", "exchange": "N", "name": "Cato Corporation (The) Class A Common Stock", "test_issue": "N", "ticker": "CATO"}
 {"etf": "N", "exchange": "A", "name": "Perspective Therapeutics, Inc. Common Stock", "test_issue": "N", "ticker": "CATX"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Equities 15% Structured Buffer ETF - August Series", "test_issue": "N", "ticker": "CAUG"}
+{"etf": "Y", "exchange": "Z", "name": "VanEck California 0-5 Year Muni Ladder ETF", "test_issue": "N", "ticker": "CAV"}
 {"etf": "N", "exchange": "N", "name": "CAVA Group, Inc. Common Stock", "test_issue": "N", "ticker": "CAVA"}
 {"etf": "Y", "exchange": "P", "name": "Calamos Least-Of Autocallable Income ETF", "test_issue": "N", "ticker": "CAYN"}
 {"etf": "N", "exchange": "N", "name": "Chubb Limited  Common Stock", "test_issue": "N", "ticker": "CB"}
@@ -1543,9 +1544,11 @@
 {"etf": "N", "exchange": "N", "name": "Curtiss-Wright Corporation Common Stock", "test_issue": "N", "ticker": "CW"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Bloomberg Convertible Securities ETF", "test_issue": "N", "ticker": "CWB"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily CSI China Internet Index Bull 2X ETF", "test_issue": "N", "ticker": "CWEB"}
+{"etf": "Y", "exchange": "P", "name": "Causeway Emerging Markets Equity ETF", "test_issue": "N", "ticker": "CWEM"}
 {"etf": "N", "exchange": "N", "name": "Clearway Energy, Inc. Class C Common Stock", "test_issue": "N", "ticker": "CWEN"}
 {"etf": "N", "exchange": "N", "name": "Camping World Holdings, Inc. Class A Common Stock", "test_issue": "N", "ticker": "CWH"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR MSCI ACWI ex-US ETF", "test_issue": "N", "ticker": "CWI"}
+{"etf": "Y", "exchange": "P", "name": "Causeway International Equity ETF", "test_issue": "N", "ticker": "CWIE"}
 {"etf": "N", "exchange": "N", "name": "Cushman & Wakefield Ltd. Common Shares", "test_issue": "N", "ticker": "CWK"}
 {"etf": "Y", "exchange": "P", "name": "AdvisorShares Focused Equity ETF", "test_issue": "N", "ticker": "CWS"}
 {"etf": "N", "exchange": "N", "name": "Watermark Utilities Common Stock", "test_issue": "N", "ticker": "CWT"}
@@ -1865,7 +1868,6 @@
 {"etf": "N", "exchange": "N", "name": "Blackrock Debt Strategies Fund, Inc. Common Stock", "test_issue": "N", "ticker": "DSU"}
 {"etf": "N", "exchange": "N", "name": "Diana Shipping inc. common stock", "test_issue": "N", "ticker": "DSX"}
 {"etf": "N", "exchange": "N", "name": "Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands)", "test_issue": "N", "ticker": "DSX$B"}
-{"etf": "N", "exchange": "N", "name": "Diana Shipping inc. Warrants", "test_issue": "N", "ticker": "DSX.W"}
 {"etf": "N", "exchange": "N", "name": "Dynatrace, Inc. Common Stock", "test_issue": "N", "ticker": "DT"}
 {"etf": "Y", "exchange": "P", "name": "Sparkline International Intangible Value ETF", "test_issue": "N", "ticker": "DTAN"}
 {"etf": "N", "exchange": "N", "name": "DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080", "test_issue": "N", "ticker": "DTB"}
@@ -1906,6 +1908,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Davis Select Worldwide ETF", "test_issue": "N", "ticker": "DWLD"}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree International Equity Fund", "test_issue": "N", "ticker": "DWM"}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree International Multifactor Fund", "test_issue": "N", "ticker": "DWMF"}
+{"etf": "Y", "exchange": "P", "name": "Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046", "test_issue": "N", "ticker": "DWTS"}
 {"etf": "Y", "exchange": "Z", "name": "Principal Long Duration ETF", "test_issue": "N", "ticker": "DWWN"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P International Dividend ETF", "test_issue": "N", "ticker": "DWX"}
 {"etf": "N", "exchange": "N", "name": "Dynex Capital, Inc. Common Stock", "test_issue": "N", "ticker": "DX"}
@@ -2198,6 +2201,7 @@
 {"etf": "Y", "exchange": "P", "name": "Grayscale Ethereum Staking Mini ETF Shares", "test_issue": "N", "ticker": "ETH"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Ether ETF", "test_issue": "N", "ticker": "ETHD"}
 {"etf": "Y", "exchange": "P", "name": "Grayscale Ethereum Staking ETF Shares", "test_issue": "N", "ticker": "ETHE"}
+{"etf": "Y", "exchange": "Z", "name": "3x Ether ETF", "test_issue": "N", "ticker": "ETHK"}
 {"etf": "Y", "exchange": "P", "name": "Amplify Etho Climate Leadership U.S. ETF", "test_issue": "N", "ticker": "ETHO"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Ether ETF", "test_issue": "N", "ticker": "ETHT"}
 {"etf": "Y", "exchange": "Z", "name": "2x Ether ETF", "test_issue": "N", "ticker": "ETHU"}
@@ -2733,7 +2737,6 @@
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Moderate Buffer ETF - August", "test_issue": "N", "ticker": "GAUG"}
 {"etf": "N", "exchange": "N", "name": "Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "GBAB"}
 {"etf": "N", "exchange": "N", "name": "Glacier Bancorp, Inc. Common Stock", "test_issue": "N", "ticker": "GBCI"}
-{"etf": "Y", "exchange": "P", "name": "Gabelli High Income ETF", "test_issue": "N", "ticker": "GBHI"}
 {"etf": "Y", "exchange": "P", "name": "Goldman Sachs Access Treasury 0-1 Year ETF", "test_issue": "N", "ticker": "GBIL"}
 {"etf": "Y", "exchange": "P", "name": "Goldman Sachs Core Bond ETF", "test_issue": "N", "ticker": "GBND"}
 {"etf": "N", "exchange": "A", "name": "New Concept Energy, Inc Common Stock", "test_issue": "N", "ticker": "GBR"}
@@ -2854,6 +2857,7 @@
 {"etf": "N", "exchange": "A", "name": "GoldMining Inc. Common Shares", "test_issue": "N", "ticker": "GLDG"}
 {"etf": "Y", "exchange": "P", "name": "SPDR Gold MiniShares Trust", "test_issue": "N", "ticker": "GLDM"}
 {"etf": "Y", "exchange": "P", "name": "Nicholas Gold Income ETF", "test_issue": "N", "ticker": "GLDN"}
+{"etf": "Y", "exchange": "Z", "name": "3x Gold ETF", "test_issue": "N", "ticker": "GLDU"}
 {"etf": "Y", "exchange": "Z", "name": "Roundhill Gold WeeklyPay ETF", "test_issue": "N", "ticker": "GLDW"}
 {"etf": "N", "exchange": "N", "name": "GalaxyEdge Acquisition Corporation Ordinary Shares", "test_issue": "N", "ticker": "GLED"}
 {"etf": "N", "exchange": "N", "name": "GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one ordinary share", "test_issue": "N", "ticker": "GLED.R"}
@@ -3152,7 +3156,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi U.S. Equities 100% Structured Buffer ETF - June Series", "test_issue": "N", "ticker": "HJUN"}
 {"etf": "N", "exchange": "N", "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)", "test_issue": "N", "ticker": "HKD"}
 {"etf": "N", "exchange": "N", "name": "Hecla Mining Company Common Stock", "test_issue": "N", "ticker": "HL"}
-{"etf": "N", "exchange": "N", "name": "Hecla Mining Company Preferred Stock", "test_issue": "N", "ticker": "HL$B"}
 {"etf": "N", "exchange": "N", "name": "Herbalife Ltd. Common Shares", "test_issue": "N", "ticker": "HLF"}
 {"etf": "N", "exchange": "N", "name": "Houlihan Lokey, Inc. Class A Common Stock", "test_issue": "N", "ticker": "HLI"}
 {"etf": "N", "exchange": "N", "name": "Helios Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "HLIO"}
@@ -4598,6 +4601,7 @@
 {"etf": "Y", "exchange": "P", "name": "Tema Space Innovators ETF", "test_issue": "N", "ticker": "NASA"}
 {"etf": "N", "exchange": "N", "name": "Nordic American Tankers Limited Common Stock", "test_issue": "N", "ticker": "NAT"}
 {"etf": "N", "exchange": "N", "name": "NCR Atleos Corporation Common Stock", "test_issue": "N", "ticker": "NATL"}
+{"etf": "Y", "exchange": "Z", "name": "3x Natural Gas ETF", "test_issue": "N", "ticker": "NATX"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator Growth-100 Power Buffer ETF - August", "test_issue": "N", "ticker": "NAUG"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Arizona Quality Municipal Income Fund Common Stock", "test_issue": "N", "ticker": "NAZ"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "NBB"}
@@ -4873,6 +4877,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi NYC Based ETF", "test_issue": "N", "ticker": "NYNY"}
 {"etf": "Y", "exchange": "P", "name": "Global X NYSE 100 ETF", "test_issue": "N", "ticker": "NYSX"}
 {"etf": "N", "exchange": "N", "name": "New York Times Company (The) Common Stock", "test_issue": "N", "ticker": "NYT"}
+{"etf": "Y", "exchange": "Z", "name": "VanEck New York 0-5 Year Muni Ladder ETF", "test_issue": "N", "ticker": "NYV"}
 {"etf": "Y", "exchange": "P", "name": "xETFs NVDA Daily Income ETF", "test_issue": "N", "ticker": "NYYY"}
 {"etf": "N", "exchange": "N", "name": "Nuveen Municipal Credit Income Fund ", "test_issue": "N", "ticker": "NZF"}
 {"etf": "N", "exchange": "N", "name": "Realty Income Corporation Common Stock", "test_issue": "N", "ticker": "O"}
@@ -4941,6 +4946,7 @@
 {"etf": "Y", "exchange": "Z", "name": "ProShares K-1 Free Crude Oil ETF", "test_issue": "N", "ticker": "OILK"}
 {"etf": "Y", "exchange": "F", "name": "Texas Capital Texas Oil Index ETF", "test_issue": "N", "ticker": "OILT"}
 {"etf": "Y", "exchange": "P", "name": "MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN", "test_issue": "N", "ticker": "OILU"}
+{"etf": "Y", "exchange": "Z", "name": "3x Crude Oil ETF", "test_issue": "N", "ticker": "OILY"}
 {"etf": "N", "exchange": "N", "name": "Oil States International, Inc. Common Stock", "test_issue": "N", "ticker": "OIS"}
 {"etf": "N", "exchange": "N", "name": "ONEOK, Inc. Common Stock", "test_issue": "N", "ticker": "OKE"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi OKLO 2x Daily ETF", "test_issue": "N", "ticker": "OKLC"}
@@ -5331,6 +5337,7 @@
 {"etf": "Y", "exchange": "P", "name": "FIS Christian Stock Fund", "test_issue": "N", "ticker": "PRAY"}
 {"etf": "Y", "exchange": "N", "name": "Parnassus Core Select ETF", "test_issue": "N", "ticker": "PRCS"}
 {"etf": "Y", "exchange": "P", "name": "Principal Spectrum Preferred Securities Active ETF", "test_issue": "N", "ticker": "PREF"}
+{"etf": "Y", "exchange": "Z", "name": "PGIM US Real Estate ETF", "test_issue": "N", "ticker": "PREI"}
 {"etf": "Y", "exchange": "P", "name": "Invesco RAFI US 1000 ETF", "test_issue": "N", "ticker": "PRF"}
 {"etf": "Y", "exchange": "P", "name": "PIMCO Preferred and Capital Securities Active Exchange-Traded Fund", "test_issue": "N", "ticker": "PRFD"}
 {"etf": "N", "exchange": "N", "name": "PROG Holdings, Inc. Common Stock", "test_issue": "N", "ticker": "PRG"}
@@ -6147,6 +6154,7 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax Ultra Short Option Income Strategy ETF", "test_issue": "N", "ticker": "SLTY"}
 {"etf": "Y", "exchange": "P", "name": "iShares Silver Trust", "test_issue": "N", "ticker": "SLV"}
 {"etf": "Y", "exchange": "Z", "name": "NEOS Silver High Income ETF", "test_issue": "N", "ticker": "SLVI"}
+{"etf": "Y", "exchange": "Z", "name": "3x Silver ETF", "test_issue": "N", "ticker": "SLVK"}
 {"etf": "N", "exchange": "N", "name": "Sylvamo Corporation Common Stock", "test_issue": "N", "ticker": "SLVM"}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI Global Silver and Metals Miners ETF", "test_issue": "N", "ticker": "SLVP"}
 {"etf": "Y", "exchange": "P", "name": "Nicholas Silver Income ETF", "test_issue": "N", "ticker": "SLVX"}
@@ -7027,6 +7035,7 @@
 {"etf": "Y", "exchange": "Z", "name": "ProShares Ultra VIX Short Term Futures ETF", "test_issue": "N", "ticker": "UVXY"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Russell2000", "test_issue": "N", "ticker": "UWM"}
 {"etf": "N", "exchange": "N", "name": "UWM Holdings Corporation Class A Common Stock", "test_issue": "N", "ticker": "UWMC"}
+{"etf": "Y", "exchange": "P", "name": "Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046", "test_issue": "N", "ticker": "UWTU"}
 {"etf": "Y", "exchange": "Z", "name": "Roundhill Uranium ETF", "test_issue": "N", "ticker": "UX"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Uncapped Accelerator ETF - April", "test_issue": "N", "ticker": "UXAP"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Industrials", "test_issue": "N", "ticker": "UXI"}
@@ -7218,6 +7227,7 @@
 {"etf": "Y", "exchange": "P", "name": "Vident U.S. Equity Strategy ETF", "test_issue": "N", "ticker": "VUSE"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Wellington U.S. Growth Active ETF", "test_issue": "N", "ticker": "VUSG"}
 {"etf": "Y", "exchange": "P", "name": "Voya Ultra Short Income ETF", "test_issue": "N", "ticker": "VUSI"}
+{"etf": "Y", "exchange": "P", "name": "Vanguard U.S. Small-Mid Cap Active ETF", "test_issue": "N", "ticker": "VUSM"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Wellington U.S. Value Active ETF", "test_issue": "N", "ticker": "VUSV"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Large-Cap ETF", "test_issue": "N", "ticker": "VV"}
 {"etf": "Y", "exchange": "Z", "name": "Vulcan Value Partners ETF", "test_issue": "N", "ticker": "VVPL"}
