@@ -379,7 +379,6 @@
 {"etf": "Y", "exchange": "P", "name": "Global X MSCI Argentina ETF", "test_issue": "N", "ticker": "ARGT"}
 {"etf": "Y", "exchange": "P", "name": "ARIA Opportunities ETF", "test_issue": "N", "ticker": "ARIA"}
 {"etf": "N", "exchange": "N", "name": "Aris Mining Corporation Common Shares", "test_issue": "N", "ticker": "ARIS"}
-{"etf": "Y", "exchange": "Z", "name": "ARK 21Shares Bitcoin ETF ", "test_issue": "N", "ticker": "ARKB"}
 {"etf": "Y", "exchange": "Z", "name": "ARK DIET Q1 Buffer ETF", "test_issue": "N", "ticker": "ARKD"}
 {"etf": "Y", "exchange": "Z", "name": "ARK DIET Q3 Buffer ETF", "test_issue": "N", "ticker": "ARKE"}
 {"etf": "Y", "exchange": "Z", "name": "ARK Blockchain & Fintech Innovation ETF", "test_issue": "N", "ticker": "ARKF"}
@@ -761,6 +760,7 @@
 {"etf": "Y", "exchange": "P", "name": "Common Shares of Beneficial Interest of Bitwise Hyperliquid ETF", "test_issue": "N", "ticker": "BHYP"}
 {"etf": "Y", "exchange": "P", "name": "Inspire 100 ETF", "test_issue": "N", "ticker": "BIBL"}
 {"etf": "Y", "exchange": "P", "name": "iShares International Dividend Active ETF", "test_issue": "N", "ticker": "BIDD"}
+{"etf": "Y", "exchange": "Z", "name": "BNY Mellon Active International Equity ETF", "test_issue": "N", "ticker": "BIEQ"}
 {"etf": "Y", "exchange": "P", "name": "YieldMax Target 12 Big 50 Option Income ETF", "test_issue": "N", "ticker": "BIGY"}
 {"etf": "N", "exchange": "N", "name": "Black Spade Acquisition III Co Class A Ordinary Shares", "test_issue": "N", "ticker": "BIII"}
 {"etf": "N", "exchange": "N", "name": "Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant", "test_issue": "N", "ticker": "BIII.U"}
@@ -1004,7 +1004,7 @@
 {"etf": "N", "exchange": "N", "name": "Burlington Stores, Inc. Common Stock", "test_issue": "N", "ticker": "BURL"}
 {"etf": "Y", "exchange": "Z", "name": "Brandes U.S. Value ETF", "test_issue": "N", "ticker": "BUSA"}
 {"etf": "Y", "exchange": "Z", "name": "EA Bridgeway Ultra-Small Company Market ETF", "test_issue": "N", "ticker": "BUSM"}
-{"etf": "Y", "exchange": "N", "name": "Strive Enhanced Income Short Maturity ETF", "test_issue": "N", "ticker": "BUXX"}
+{"etf": "Y", "exchange": "P", "name": "Strive Enhanced Income Short Maturity ETF", "test_issue": "N", "ticker": "BUXX"}
 {"etf": "Y", "exchange": "P", "name": "ProShares S&P 500 Buyback Aristocrats ETF", "test_issue": "N", "ticker": "BUYB"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares Man Buyout Beta Index ETF", "test_issue": "N", "ticker": "BUYO"}
 {"etf": "Y", "exchange": "Z", "name": "Main BuyWrite ETF", "test_issue": "N", "ticker": "BUYW"}
@@ -1846,7 +1846,7 @@
 {"etf": "N", "exchange": "N", "name": "Darden Restaurants, Inc. Common Stock", "test_issue": "N", "ticker": "DRI"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF", "test_issue": "N", "ticker": "DRIP"}
 {"etf": "Y", "exchange": "P", "name": "VistaShares Target 15 DRUKMacro Distribution ETF", "test_issue": "N", "ticker": "DRKY"}
-{"etf": "Y", "exchange": "N", "name": "Strive U.S. Energy ETF", "test_issue": "N", "ticker": "DRLL"}
+{"etf": "Y", "exchange": "P", "name": "Strive U.S. Energy ETF", "test_issue": "N", "ticker": "DRLL"}
 {"etf": "Y", "exchange": "Z", "name": "Tuttle Capital Memory Stack Income Blast ETF", "test_issue": "N", "ticker": "DRMP"}
 {"etf": "Y", "exchange": "P", "name": "XFUNDS Memory Income ETF", "test_issue": "N", "ticker": "DRMY"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily Real Estate Bull 3X ETF", "test_issue": "N", "ticker": "DRN"}
@@ -2678,7 +2678,7 @@
 {"etf": "N", "exchange": "N", "name": "Fortive Corporation Common Stock ", "test_issue": "N", "ticker": "FTV"}
 {"etf": "N", "exchange": "N", "name": "Presidio Production Company Class A Common Stock", "test_issue": "N", "ticker": "FTW"}
 {"etf": "N", "exchange": "N", "name": "Presidio Production Company Warrants, each whole warrant exercisable for one share of Class A common stock at an exercise price of $11.50 per share", "test_issue": "N", "ticker": "FTW.W"}
-{"etf": "Y", "exchange": "N", "name": "Strive Natural Resources and Security ETF", "test_issue": "N", "ticker": "FTWO"}
+{"etf": "Y", "exchange": "P", "name": "Strive Natural Resources and Security ETF", "test_issue": "N", "ticker": "FTWO"}
 {"etf": "N", "exchange": "N", "name": "FuboTV Inc. Class A Common Stock", "test_issue": "N", "ticker": "FUBO"}
 {"etf": "N", "exchange": "N", "name": "H. B. Fuller Company Common Stock", "test_issue": "N", "ticker": "FUL"}
 {"etf": "Y", "exchange": "P", "name": "First Trust Ultra Short Duration Municipal ETF", "test_issue": "N", "ticker": "FUMB"}
@@ -2732,6 +2732,7 @@
 {"etf": "Y", "exchange": "P", "name": "Guinness Atkinson Real Assets Income ETF", "test_issue": "N", "ticker": "GARA"}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI USA Quality GARP ETF", "test_issue": "N", "ticker": "GARP"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi Natural Gas Power & Turbines ETF", "test_issue": "N", "ticker": "GASZ"}
+{"etf": "Y", "exchange": "P", "name": "Gator Capital Long/Short ETF", "test_issue": "N", "ticker": "GATR"}
 {"etf": "N", "exchange": "N", "name": "GATX Corporation Common Stock", "test_issue": "N", "ticker": "GATX"}
 {"etf": "N", "exchange": "A", "name": "Galiano Gold Inc.", "test_issue": "N", "ticker": "GAU"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Moderate Buffer ETF - August", "test_issue": "N", "ticker": "GAUG"}
@@ -3648,9 +3649,6 @@
 {"etf": "Y", "exchange": "P", "name": "Janus Henderson AA-A CLO ETF", "test_issue": "N", "ticker": "JA"}
 {"etf": "Y", "exchange": "P", "name": "Janus Henderson AAA CLO ETF", "test_issue": "N", "ticker": "JAAA"}
 {"etf": "Y", "exchange": "P", "name": "Janus Henderson Asset-Backed Securities ETF", "test_issue": "N", "ticker": "JABS"}
-{"etf": "N", "exchange": "N", "name": "Jackson Acquisition Company II Class A Ordinary Shares", "test_issue": "N", "ticker": "JACS"}
-{"etf": "N", "exchange": "N", "name": "Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share", "test_issue": "N", "ticker": "JACS.R"}
-{"etf": "N", "exchange": "N", "name": "Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share", "test_issue": "N", "ticker": "JACS.U"}
 {"etf": "Y", "exchange": "Z", "name": "Aptus January Deep Buffer ETF", "test_issue": "N", "ticker": "JADB"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Active Developing Markets Equity ETF", "test_issue": "N", "ticker": "JADE"}
 {"etf": "N", "exchange": "A", "name": "Jaguar Uranium Corp. Class A Common Shares", "test_issue": "N", "ticker": "JAGU"}
@@ -3668,6 +3666,7 @@
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer20 Jan ETF", "test_issue": "N", "ticker": "JANW"}
 {"etf": "Y", "exchange": "Z", "name": "TrueShares Structured Outcome (January) ETF", "test_issue": "N", "ticker": "JANZ"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan Active Value ETF", "test_issue": "N", "ticker": "JAVA"}
+{"etf": "Y", "exchange": "P", "name": "Bitwise Janus Henderson AI Infrastructure Credit ETF", "test_issue": "N", "ticker": "JBAI"}
 {"etf": "Y", "exchange": "Z", "name": "Janus Henderson B-BBB CLO ETF", "test_issue": "N", "ticker": "JBBB"}
 {"etf": "N", "exchange": "N", "name": "JBG SMITH Properties Common Shares ", "test_issue": "N", "ticker": "JBGS"}
 {"etf": "N", "exchange": "N", "name": "Janus International Group, Inc. Common Stock", "test_issue": "N", "ticker": "JBI"}
@@ -3861,7 +3860,6 @@
 {"etf": "N", "exchange": "N", "name": "Korea Electric Power Corporation Common Stock", "test_issue": "N", "ticker": "KEP"}
 {"etf": "N", "exchange": "N", "name": "Kirby Corporation Common Stock", "test_issue": "N", "ticker": "KEX"}
 {"etf": "N", "exchange": "N", "name": "KeyCorp Common Stock", "test_issue": "N", "ticker": "KEY"}
-{"etf": "N", "exchange": "N", "name": "KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E", "test_issue": "N", "ticker": "KEY$I"}
 {"etf": "N", "exchange": "N", "name": "KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F", "test_issue": "N", "ticker": "KEY$J"}
 {"etf": "N", "exchange": "N", "name": "KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G", "test_issue": "N", "ticker": "KEY$K"}
 {"etf": "N", "exchange": "N", "name": "KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H", "test_issue": "N", "ticker": "KEY$L"}
@@ -4234,7 +4232,6 @@
 {"etf": "N", "exchange": "N", "name": "McDonald's Corporation Common Stock", "test_issue": "N", "ticker": "MCD"}
 {"etf": "Y", "exchange": "P", "name": "Matthews China Active ETF", "test_issue": "N", "ticker": "MCH"}
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long MCHP Daily ETF", "test_issue": "N", "ticker": "MCHG"}
-{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long MCHP Daily ETF", "test_issue": "N", "ticker": "MCHU"}
 {"etf": "N", "exchange": "N", "name": "Barings Corporate Investors Common Stock", "test_issue": "N", "ticker": "MCI"}
 {"etf": "N", "exchange": "N", "name": "McKesson Corporation Common Stock", "test_issue": "N", "ticker": "MCK"}
 {"etf": "N", "exchange": "N", "name": "XAI Madison Equity Premium Income Fund Common Shares", "test_issue": "N", "ticker": "MCN"}
@@ -4445,7 +4442,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi MPWR 2x Daily ETF", "test_issue": "N", "ticker": "MPWC"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long MPWR Daily ETF", "test_issue": "N", "ticker": "MPWX"}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Quality Fund, Inc. Common Stock", "test_issue": "N", "ticker": "MQY"}
-{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long MRAM Daily ETF", "test_issue": "N", "ticker": "MRAX"}
 {"etf": "Y", "exchange": "Z", "name": "PGIM S&P 500 Buffer 12 ETF - March", "test_issue": "N", "ticker": "MRCP"}
 {"etf": "Y", "exchange": "Z", "name": "ProShares Merger ETF", "test_issue": "N", "ticker": "MRGR"}
 {"etf": "N", "exchange": "N", "name": "Merck & Company, Inc. Common Stock (new)", "test_issue": "N", "ticker": "MRK"}
@@ -4934,7 +4930,6 @@
 {"etf": "N", "exchange": "A", "name": "Oragenics Inc. Common Stock", "test_issue": "N", "ticker": "OGEN"}
 {"etf": "N", "exchange": "N", "name": "Osisko Gold Group Inc. Common Shares", "test_issue": "N", "ticker": "OGG"}
 {"etf": "Y", "exchange": "P", "name": "ALPS O'Shares Global Internet Giants ETF", "test_issue": "N", "ticker": "OGIG"}
-{"etf": "N", "exchange": "N", "name": "Organon & Co. Common Stock ", "test_issue": "N", "ticker": "OGN"}
 {"etf": "N", "exchange": "N", "name": "ONE Gas, Inc. Common Stock", "test_issue": "N", "ticker": "OGS"}
 {"etf": "Y", "exchange": "P", "name": "Obra High Grade Structured Products ETF", "test_issue": "N", "ticker": "OGSP"}
 {"etf": "N", "exchange": "N", "name": "Omega Healthcare Investors, Inc. Common Stock", "test_issue": "N", "ticker": "OHI"}
@@ -6073,7 +6068,7 @@
 {"etf": "N", "exchange": "N", "name": "Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. Common Shares", "test_issue": "N", "ticker": "SHO"}
 {"etf": "N", "exchange": "N", "name": "Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "SHO$H"}
 {"etf": "N", "exchange": "N", "name": "Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "SHO$I"}
-{"etf": "Y", "exchange": "N", "name": "Strive U.S. Semiconductor ETF", "test_issue": "N", "ticker": "SHOC"}
+{"etf": "Y", "exchange": "P", "name": "Strive U.S. Semiconductor ETF", "test_issue": "N", "ticker": "SHOC"}
 {"etf": "Y", "exchange": "P", "name": "Pacer Industrials and Logistics ETF", "test_issue": "N", "ticker": "SHPP"}
 {"etf": "Y", "exchange": "P", "name": "Arimathea Catholic Core Bond ETF", "test_issue": "N", "ticker": "SHRD"}
 {"etf": "Y", "exchange": "P", "name": "Gotham Short Strategies ETF", "test_issue": "N", "ticker": "SHRT"}
@@ -6233,7 +6228,6 @@
 {"etf": "N", "exchange": "A", "name": "SunScout Holding Limited Class A Ordinary Shares", "test_issue": "N", "ticker": "SNSC"}
 {"etf": "Y", "exchange": "P", "name": "MRP SynthEquity ETF", "test_issue": "N", "ticker": "SNTH"}
 {"etf": "Y", "exchange": "Z", "name": "MRP SynthEquity Nasdaq 100 ETF", "test_issue": "N", "ticker": "SNTQ"}
-{"etf": "N", "exchange": "N", "name": "Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H", "test_issue": "N", "ticker": "SNUS$H"}
 {"etf": "N", "exchange": "N", "name": "TD SYNNEX Corporation Common Stock", "test_issue": "N", "ticker": "SNX"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long SNDK Daily ETF", "test_issue": "N", "ticker": "SNXX"}
 {"etf": "N", "exchange": "N", "name": "Southern Company (The) Common Stock", "test_issue": "N", "ticker": "SO"}
@@ -6405,7 +6399,6 @@
 {"etf": "Y", "exchange": "P", "name": "Schwab Crypto Thematic Natural Language Processing ETF", "test_issue": "N", "ticker": "STCE"}
 {"etf": "N", "exchange": "N", "name": "Standard Nuclear, Inc. Class A Common Stock", "test_issue": "N", "ticker": "STDN"}
 {"etf": "N", "exchange": "N", "name": "STERIS plc (Ireland) Ordinary Shares", "test_issue": "N", "ticker": "STE"}
-{"etf": "N", "exchange": "N", "name": "Stem, Inc. Class A Common Stock", "test_issue": "N", "ticker": "STEM"}
 {"etf": "Y", "exchange": "Z", "name": "iShares Large Cap 10% Target Buffer Sep ETF", "test_issue": "N", "ticker": "STEN"}
 {"etf": "N", "exchange": "N", "name": "SRH Total Return Fund, Inc. Common Stock", "test_issue": "N", "ticker": "STEW"}
 {"etf": "N", "exchange": "N", "name": "Sunlands Technology Group American Depositary Shares, representing Class A ordinary shares", "test_issue": "N", "ticker": "STG"}
@@ -6431,16 +6424,16 @@
 {"etf": "N", "exchange": "N", "name": "StubHub Holdings, Inc. Class A Common Stock", "test_issue": "N", "ticker": "STUB"}
 {"etf": "N", "exchange": "N", "name": "Stevanato Group S.p.A. Ordinary Shares", "test_issue": "N", "ticker": "STVN"}
 {"etf": "N", "exchange": "N", "name": "STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.", "test_issue": "N", "ticker": "STWD"}
-{"etf": "Y", "exchange": "N", "name": "Strive 1000 Dividend Growth ETF", "test_issue": "N", "ticker": "STXD"}
-{"etf": "Y", "exchange": "N", "name": "Strive Emerging Markets Ex-China ETF", "test_issue": "N", "ticker": "STXE"}
-{"etf": "Y", "exchange": "N", "name": "Strive 500 ETF", "test_issue": "N", "ticker": "STXF"}
-{"etf": "Y", "exchange": "N", "name": "Strive 1000 Growth ETF", "test_issue": "N", "ticker": "STXG"}
-{"etf": "Y", "exchange": "N", "name": "Strive Small-Cap ETF", "test_issue": "N", "ticker": "STXK"}
+{"etf": "Y", "exchange": "P", "name": "Strive 1000 Dividend Growth ETF", "test_issue": "N", "ticker": "STXD"}
+{"etf": "Y", "exchange": "P", "name": "Strive Emerging Markets Ex-China ETF", "test_issue": "N", "ticker": "STXE"}
+{"etf": "Y", "exchange": "P", "name": "Strive 500 ETF", "test_issue": "N", "ticker": "STXF"}
+{"etf": "Y", "exchange": "P", "name": "Strive 1000 Growth ETF", "test_issue": "N", "ticker": "STXG"}
+{"etf": "Y", "exchange": "P", "name": "Strive Small-Cap ETF", "test_issue": "N", "ticker": "STXK"}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2x Long STX ETF", "test_issue": "N", "ticker": "STXL"}
 {"etf": "N", "exchange": "A", "name": "Stereotaxis, Inc. Common Stock", "test_issue": "N", "ticker": "STXS"}
-{"etf": "Y", "exchange": "N", "name": "Strive Total Return Bond ETF", "test_issue": "N", "ticker": "STXT"}
+{"etf": "Y", "exchange": "P", "name": "Strive Total Return Bond ETF", "test_issue": "N", "ticker": "STXT"}
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long STX Daily ETF", "test_issue": "N", "ticker": "STXU"}
-{"etf": "Y", "exchange": "N", "name": "Strive 1000 Value ETF", "test_issue": "N", "ticker": "STXV"}
+{"etf": "Y", "exchange": "P", "name": "Strive 1000 Value ETF", "test_issue": "N", "ticker": "STXV"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long STX Daily ETF", "test_issue": "N", "ticker": "STXX"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi Lifestyle Brands ETF", "test_issue": "N", "ticker": "STYL"}
 {"etf": "N", "exchange": "N", "name": "Constellation Brands, Inc. Common Stock", "test_issue": "N", "ticker": "STZ"}
@@ -6487,7 +6480,7 @@
 {"etf": "N", "exchange": "N", "name": "AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.750% Perpetual Preferred Stock, Series C", "test_issue": "N", "ticker": "T$C"}
 {"etf": "Y", "exchange": "P", "name": "Transamerica Bond Active ETF", "test_issue": "N", "ticker": "TABD"}
 {"etf": "N", "exchange": "N", "name": "TransAlta Corporation Ordinary Shares", "test_issue": "N", "ticker": "TAC"}
-{"etf": "Y", "exchange": "P", "name": "Fairlead Tactical Sector ETF", "test_issue": "N", "ticker": "TACK"}
+{"etf": "Y", "exchange": "P", "name": "Amplify Fairlead Tactical Sector ETF", "test_issue": "N", "ticker": "TACK"}
 {"etf": "Y", "exchange": "P", "name": "T. Rowe Price Active Core International Equity ETF", "test_issue": "N", "ticker": "TACN"}
 {"etf": "Y", "exchange": "P", "name": "T. Rowe Price Active Core U.S. Equity ETF", "test_issue": "N", "ticker": "TACU"}
 {"etf": "Y", "exchange": "P", "name": "AB Tax-Aware Short Duration Municipal ETF", "test_issue": "N", "ticker": "TAFI"}
@@ -6516,6 +6509,7 @@
 {"etf": "Y", "exchange": "P", "name": "The Brinsmere Fund Growth ETF", "test_issue": "N", "ticker": "TBFG"}
 {"etf": "Y", "exchange": "P", "name": "TBG Dividend Focus ETF", "test_issue": "N", "ticker": "TBG"}
 {"etf": "N", "exchange": "N", "name": "TrueBlue, Inc. Common Stock", "test_issue": "N", "ticker": "TBI"}
+{"etf": "Y", "exchange": "Z", "name": "21shares Bitcoin ETF", "test_issue": "N", "ticker": "TBIT"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator 20  Year Treasury Bond 9 Buffer ETF - July", "test_issue": "N", "ticker": "TBJL"}
 {"etf": "Y", "exchange": "P", "name": "Invesco Short Term Treasury ETF", "test_issue": "N", "ticker": "TBLL"}
 {"etf": "Y", "exchange": "N", "name": "Tortoise Global Water ETF", "test_issue": "N", "ticker": "TBLU"}
@@ -6933,7 +6927,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Ultra Buffer ETF - March", "test_issue": "N", "ticker": "UMAR"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Ultra Buffer ETF - May", "test_issue": "N", "ticker": "UMAY"}
 {"etf": "N", "exchange": "N", "name": "United Microelectronics Corporation (NEW) Common Stock", "test_issue": "N", "ticker": "UMC"}
-{"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long UMC Daily ETF", "test_issue": "N", "ticker": "UMCU"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi UMC 2x Daily ETF", "test_issue": "N", "ticker": "UMCX"}
 {"etf": "Y", "exchange": "P", "name": "UltraPro MidCap400", "test_issue": "N", "ticker": "UMDD"}
 {"etf": "N", "exchange": "N", "name": "UMH Properties, Inc. Common Stock", "test_issue": "N", "ticker": "UMH"}
@@ -7149,7 +7142,6 @@
 {"etf": "N", "exchange": "N", "name": "Veralto Corp Common Stock ", "test_issue": "N", "ticker": "VLTO"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P 1500 Value Tilt ETF", "test_issue": "N", "ticker": "VLU"}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI USA Value Factor ETF", "test_issue": "N", "ticker": "VLUE"}
-{"etf": "Y", "exchange": "Z", "name": "Hartford US Value ETF", "test_issue": "N", "ticker": "VMAX"}
 {"etf": "N", "exchange": "N", "name": "Vulcan Materials Company (Holding Company) Common Stock", "test_issue": "N", "ticker": "VMC"}
 {"etf": "N", "exchange": "N", "name": "Valmont Industries, Inc. Common Stock", "test_issue": "N", "ticker": "VMI"}
 {"etf": "N", "exchange": "N", "name": "Invesco Municipal Opportunity Trust Common Stock", "test_issue": "N", "ticker": "VMO"}

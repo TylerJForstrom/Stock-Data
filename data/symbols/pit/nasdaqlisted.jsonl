@@ -26,6 +26,7 @@
 {"category": "Q", "etf": "N", "name": "Apple Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AAPL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Direxion Daily AAPL Bull 2X ETF", "provable_from": false, "test_issue": "N", "ticker": "AAPU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Aardvark Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AARD", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Agassi Sports Entertainment Corp. - Common stock", "provable_from": true, "test_issue": "N", "ticker": "AASE", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 4 ETF", "provable_from": false, "test_issue": "N", "ticker": "AAUB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 5 ETF", "provable_from": true, "test_issue": "N", "ticker": "AAUD", "valid_from": "2026-11-20", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "AAUS", "valid_from": "2026-07-28", "valid_to": null}
@@ -560,6 +561,7 @@
 {"category": "G", "etf": "Y", "name": "Avos Global Equities ETF", "provable_from": false, "test_issue": "N", "ticker": "AVOS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "AvePoint, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AVPT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Anteris Technologies Global Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AVR", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Avere Therapeutics, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "AVRX", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Direxion Daily AVGO Bear 1X ETF", "provable_from": false, "test_issue": "N", "ticker": "AVS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Avnet, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AVT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Avalo Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AVTX", "valid_from": "2026-07-28", "valid_to": null}
@@ -629,7 +631,7 @@
 {"category": "Q", "etf": "N", "name": "Barrett Business Services, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BBSI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Bambusa Therapeutics, Inc. - Common stock", "provable_from": true, "test_issue": "N", "ticker": "BBTX", "valid_from": "2026-10-30", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long BB Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "BBUL", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST BABA ETF", "provable_from": false, "test_issue": "N", "ticker": "BBYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST BABA ETF", "provable_from": false, "test_issue": "N", "ticker": "BBYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "BioAtla, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCAB", "valid_from": "2026-07-28", "valid_to": "2026-08-31"}
 {"category": "S", "etf": "N", "name": "California BanCorp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCAL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "D. Boral ARC Acquisition I Corp. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "BCAR", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
@@ -914,6 +916,7 @@
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2033 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2034 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJY", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2036 Municipal Bond ETF", "provable_from": true, "test_issue": "N", "ticker": "BSMA", "valid_from": "2026-09-16", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "BNY Mellon Small Cap ETF", "provable_from": true, "test_issue": "N", "ticker": "BSML", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMQ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2027 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2028 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMS", "valid_from": "2026-07-28", "valid_to": null}
@@ -1433,7 +1436,7 @@
 {"category": "G", "etf": "Y", "name": "CWP Premium Dividend ETF", "provable_from": true, "test_issue": "N", "ticker": "CWPD", "valid_from": "2026-11-17", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "CWP Premium Growth ETF", "provable_from": true, "test_issue": "N", "ticker": "CWPG", "valid_from": "2026-11-17", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Casella Waste Systems, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CWST", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST CRWV ETF", "provable_from": false, "test_issue": "N", "ticker": "CWY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST CRWV ETF", "provable_from": false, "test_issue": "N", "ticker": "CWY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "CXApp Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CXAI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "CXApp Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "CXAIW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Crexendo, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CXDO", "valid_from": "2026-07-28", "valid_to": null}
@@ -1579,7 +1582,7 @@
 {"category": "S", "etf": "N", "name": "DarioHealth Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DRIO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Global X Autonomous & Electric Vehicles ETF", "provable_from": false, "test_issue": "N", "ticker": "DRIV", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "DarkHorse Technologies Inc. - Common Shares", "provable_from": true, "test_issue": "N", "ticker": "DRK", "valid_from": "2026-09-17", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Dermata Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DRMA", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Dermata Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DRMA", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "Dermata Therapeutics, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "DRMAW", "valid_from": "2026-07-28", "valid_to": "2026-08-18"}
 {"category": "G", "etf": "Y", "name": "REX Drone ETF", "provable_from": false, "test_issue": "N", "ticker": "DRNZ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Leonardo DRS, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "DRS", "valid_from": "2026-07-28", "valid_to": null}
@@ -1899,15 +1902,17 @@
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long META Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "FBL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "FB Bancorp, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBLA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "FibroBiologics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBLG", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Class A ordinary shares", "provable_from": true, "test_issue": "N", "ticker": "FBLL", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Football Manager SPAC Inc. - Units", "provable_from": true, "test_issue": "N", "ticker": "FBLLU", "valid_from": "2026-12-04", "valid_to": "2026-12-05"}
 {"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Units", "provable_from": true, "test_issue": "N", "ticker": "FBLLU", "valid_from": "2026-12-05", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Warrants", "provable_from": true, "test_issue": "N", "ticker": "FBLLW", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "First Bancorp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBNC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Fidelity Disruptive Automation ETF", "provable_from": false, "test_issue": "N", "ticker": "FBOT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Forte Biosciences, Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBRX", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
 {"category": "G", "etf": "N", "name": "Falcon's Beyond Global, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FBYD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Falcon's Beyond Global, Inc. - 11% Series B Cumulative Convertible Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "FBYDP", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Falcon's Beyond Global, Inc. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "FBYDW", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST META ETF", "provable_from": false, "test_issue": "N", "ticker": "FBYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST META ETF", "provable_from": false, "test_issue": "N", "ticker": "FBYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "Y", "name": "First Trust China AlphaDEX Fund", "provable_from": false, "test_issue": "N", "ticker": "FCA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust California Municipal High income ETF", "provable_from": false, "test_issue": "N", "ticker": "FCAL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "First Capital, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FCAP", "valid_from": "2026-07-28", "valid_to": null}
@@ -2005,7 +2010,7 @@
 {"category": "G", "etf": "Y", "name": "Fidelity Intermediate Municipal Income ETF", "provable_from": false, "test_issue": "N", "ticker": "FIMU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "FinWise Bancorp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FINW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Global X FinTech ETF", "provable_from": false, "test_issue": "N", "ticker": "FINX", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Financials ETF", "provable_from": false, "test_issue": "N", "ticker": "FINY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Financials ETF", "provable_from": false, "test_issue": "N", "ticker": "FINY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "Q", "etf": "N", "name": "FTAI Infrastructure Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FIP", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Financial Institutions, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FISI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Deep Fission, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FISN", "valid_from": "2026-07-28", "valid_to": null}
@@ -2013,7 +2018,7 @@
 {"category": "Q", "etf": "N", "name": "Five Below, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FIVE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Five9, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FIVN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust Smith Opportunistic Fixed Income ETF", "provable_from": false, "test_issue": "N", "ticker": "FIXD", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST 20Y Treasuries ETF", "provable_from": false, "test_issue": "N", "ticker": "FIYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST 20Y Treasuries ETF", "provable_from": false, "test_issue": "N", "ticker": "FIYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "Q", "etf": "N", "name": "National Beverage Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FIZZ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "ARC Group Securities Acquisition I - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "FJDI", "valid_from": "2026-09-24", "valid_to": null}
 {"category": "G", "etf": "N", "name": "ARC Group Securities Acquisition I - Rights", "provable_from": true, "test_issue": "N", "ticker": "FJDIR", "valid_from": "2026-09-24", "valid_to": null}
@@ -2052,6 +2057,7 @@
 {"category": "S", "etf": "N", "name": "Kandal M Venture Limited - Class A ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "FMFC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "First Trust Municipal High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "FMHI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Farmers National Banc Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FMNB", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Formind Group Inc. - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "FMND", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Foremost Clean Energy Ltd. - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "FMST", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Foremost Clean Energy Ltd. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "FMSTW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "MarketDesk Focused U.S. Momentum ETF", "provable_from": false, "test_issue": "N", "ticker": "FMTM", "valid_from": "2026-07-28", "valid_to": null}
@@ -2157,7 +2163,7 @@
 {"category": "G", "etf": "Y", "name": "First Trust Nasdaq Transportation ETF", "provable_from": false, "test_issue": "N", "ticker": "FTXR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "BitFuFu Inc. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "FUFU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "BitFuFu Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "FUFUW", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Fulcrum Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FULC", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Fulcrum Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FULC", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "Q", "etf": "N", "name": "Fulton Financial Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FULT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Fulton Financial Corporation - Depositary Shares Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A", "provable_from": false, "test_issue": "N", "ticker": "FULTP", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "First United Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "FUNC", "valid_from": "2026-07-28", "valid_to": null}
@@ -2529,7 +2535,7 @@
 {"category": "G", "etf": "N", "name": "Helix Acquisition Corp. III - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "HLXC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "HMH Holding Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HMH", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Heidmar Maritime Holdings Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HMR", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost HIMS ETF", "provable_from": false, "test_issue": "N", "ticker": "HMYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost HIMS ETF", "provable_from": false, "test_issue": "N", "ticker": "HMYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "Y", "name": "Strategy Shares Nasdaq 7HANDL Index ETF", "provable_from": false, "test_issue": "N", "ticker": "HNDL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Hennessy Advisors, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HNNA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Hallador Energy Company - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HNRG", "valid_from": "2026-07-28", "valid_to": null}
@@ -2558,7 +2564,7 @@
 {"category": "G", "etf": "N", "name": "HighPeak Energy, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HPK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Horizon Quantum Holdings Ltd. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "HQ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Raub Brock Dividend Growth ETF", "provable_from": true, "test_issue": "N", "ticker": "HQDG", "valid_from": "2026-09-05", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "Hartford US Quality Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "HQGO", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Hartford US Quality Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "HQGO", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "HireQuest, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HQI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Horizon Quantum Holdings Ltd. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "HQWWW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "HealthEquity, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "HQY", "valid_from": "2026-07-28", "valid_to": null}
@@ -3576,7 +3582,7 @@
 {"category": "Q", "etf": "N", "name": "Matrix Service Company - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MTRX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "MACOM Technology Solutions Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MTSI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "MetaVia Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MTVA", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST MSTR ETF", "provable_from": false, "test_issue": "N", "ticker": "MTYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST MSTR ETF", "provable_from": false, "test_issue": "N", "ticker": "MTYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "Q", "etf": "N", "name": "Micron Technology, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Direxion Daily MU Bear 1X ETF", "provable_from": false, "test_issue": "N", "ticker": "MUD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long MU Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "MULL", "valid_from": "2026-07-28", "valid_to": null}
@@ -3887,7 +3893,7 @@
 {"category": "Q", "etf": "N", "name": "Nexstar Media Group, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NXST", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Nextpower Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NXT", "valid_from": "2026-07-28", "valid_to": "2026-08-25"}
 {"category": "Q", "etf": "N", "name": "Nextpower Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "NXT", "valid_from": "2026-08-25", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "NextCure, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NXTC", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "NextCure, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NXTC", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "Y", "name": "First Trust Indxx NextG ETF", "provable_from": false, "test_issue": "N", "ticker": "NXTG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Nexentis Technologies Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NXTS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Next Technology Holding Inc. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "NXTT", "valid_from": "2026-07-28", "valid_to": null}
@@ -4746,7 +4752,7 @@
 {"category": "Q", "etf": "N", "name": "Rackspace Technology, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RXT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "RYAAY", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Ruanyun Edai Technology Inc. - Ordinary shares", "provable_from": false, "test_issue": "N", "ticker": "RYET", "valid_from": "2026-07-28", "valid_to": "2026-12-12"}
-{"category": "S", "etf": "N", "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "RYET", "valid_from": "2026-12-12", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "RYET", "valid_from": "2026-12-12", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "RYTHM, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RYM", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "rYojbaba Co., Ltd. - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "RYOJ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Rhythm Pharmaceuticals, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RYTM", "valid_from": "2026-07-28", "valid_to": null}
@@ -4963,6 +4969,7 @@
 {"category": "Q", "etf": "N", "name": "SLR Investment Corp. - Closed End Fund", "provable_from": false, "test_issue": "N", "ticker": "SLRC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "SELLAS Life Sciences Group, Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SLS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Solesence, Inc. - Common stock", "provable_from": false, "test_issue": "N", "ticker": "SLSN", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Slate Medicines, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "SLTE", "valid_from": "2026-12-15", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "ETRACS Silver Shares Covered Call ETNs due April 21, 2033", "provable_from": false, "test_issue": "N", "ticker": "SLVO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Sprott Silver Miners & Physical Silver ETF", "provable_from": false, "test_issue": "N", "ticker": "SLVR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Silexion Therapeutics Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "SLXN", "valid_from": "2026-07-28", "valid_to": null}
@@ -5275,7 +5282,7 @@
 {"category": "Q", "etf": "N", "name": "Atlassian Corporation  - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TEAM", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Bio-Techne Corp - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TECH", "valid_from": "2026-07-28", "valid_to": "2026-12-03"}
 {"category": "G", "etf": "N", "name": "Tectonic Therapeutic, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TECX", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Technology ETF", "provable_from": false, "test_issue": "N", "ticker": "TECY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Technology ETF", "provable_from": false, "test_issue": "N", "ticker": "TECY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "Y", "name": "State Street Galaxy Transformative Tech Accelerators ETF", "provable_from": false, "test_issue": "N", "ticker": "TEKX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Lazard Next Gen Technologies ETF", "provable_from": false, "test_issue": "N", "ticker": "TEKY", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "TELA Bio, Inc. - Common stock", "provable_from": false, "test_issue": "N", "ticker": "TELA", "valid_from": "2026-07-28", "valid_to": null}
@@ -5356,7 +5363,7 @@
 {"category": "G", "etf": "Y", "name": "T. Rowe Price Short Municipal Income ETF", "provable_from": false, "test_issue": "N", "ticker": "TMNS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Teamshares Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TMS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "T. Rowe Price Multi-Sector Income ETF", "provable_from": false, "test_issue": "N", "ticker": "TMSF", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Teamshares Inc. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "TMSWW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Teamshares Inc. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "TMSWW", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "N", "name": "Spartacus Acquisition Corp. II - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "TMTS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Spartacus Acquisition Corp. II - Unit", "provable_from": false, "test_issue": "N", "ticker": "TMTSU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Spartacus Acquisition Corp. II - Warrants", "provable_from": false, "test_issue": "N", "ticker": "TMTSW", "valid_from": "2026-07-28", "valid_to": null}
@@ -5364,7 +5371,7 @@
 {"category": "G", "etf": "N", "name": "T-Mobile US, Inc. - 5.500% Senior Notes due June 2070", "provable_from": false, "test_issue": "N", "ticker": "TMUSI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "T-Mobile US, Inc. - 6.250% Senior Notes due 2069", "provable_from": false, "test_issue": "N", "ticker": "TMUSL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "T-Mobile US, Inc. - 5.500% Senior Notes due March 2070", "provable_from": false, "test_issue": "N", "ticker": "TMUSZ", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST TSM ETF", "provable_from": false, "test_issue": "N", "ticker": "TMYY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST TSM ETF", "provable_from": false, "test_issue": "N", "ticker": "TMYY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "G", "etf": "N", "name": "Tandem Diabetes Care, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TNDM", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Tango Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TNGX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "TNL Mediagene - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "TNMG", "valid_from": "2026-07-28", "valid_to": null}
@@ -5817,7 +5824,7 @@
 {"category": "G", "etf": "Y", "name": "CoinShares Bitcoin Mining and Digital Power ETF", "provable_from": true, "test_issue": "N", "ticker": "WGMI", "valid_from": "2026-08-19", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "GeneDx Holdings Corp. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "WGS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "WhiteHorse Finance, Inc. - Closed End Fund", "provable_from": false, "test_issue": "N", "ticker": "WHF", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028", "provable_from": false, "test_issue": "N", "ticker": "WHFCL", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028", "provable_from": false, "test_issue": "N", "ticker": "WHFCL", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "Wheeler Real Estate Investment Trust, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "WHLR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Wheeler Real Estate Investment Trust, Inc. - Series D Cumulative Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "WHLRD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Wheeler Real Estate Investment Trust, Inc. - 7.00% Senior Subordinated Convertible Notes Due 2031", "provable_from": false, "test_issue": "N", "ticker": "WHLRL", "valid_from": "2026-07-28", "valid_to": null}
@@ -5921,7 +5928,7 @@
 {"category": "G", "etf": "N", "name": "Xcel Energy Inc. - 6.25% Junior Subordinated Notes, Series due 2085", "provable_from": false, "test_issue": "N", "ticker": "XELLL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Xenon Pharmaceuticals Inc. - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "XENE", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Xeris Biopharma Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XERS", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Ether ETF", "provable_from": false, "test_issue": "N", "ticker": "XEY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST Ether ETF", "provable_from": false, "test_issue": "N", "ticker": "XEY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "X4 Pharmaceuticals, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XFOR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Exagen Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XGN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Reliance Global Group, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "XGPU", "valid_from": "2026-11-10", "valid_to": null}
@@ -5986,8 +5993,8 @@
 {"category": "S", "etf": "N", "name": "Yarrow Bioscience, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "YARW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Yuanbao Inc. - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "YB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Defiance BMNR Option Income ETF", "provable_from": false, "test_issue": "N", "ticker": "YBMN", "valid_from": "2026-07-28", "valid_to": "2026-08-21"}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost Single Stock Universe ETF", "provable_from": false, "test_issue": "N", "ticker": "YBST", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost TopYielders ETF", "provable_from": false, "test_issue": "N", "ticker": "YBTY", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost Single Stock Universe ETF", "provable_from": false, "test_issue": "N", "ticker": "YBST", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
+{"category": "G", "etf": "Y", "name": "GraniteShares YieldBoost TopYielders ETF", "provable_from": false, "test_issue": "N", "ticker": "YBTY", "valid_from": "2026-07-28", "valid_to": "2026-12-15"}
 {"category": "S", "etf": "N", "name": "One and One Green Technologies. INC - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "YDDL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "YD Bio Limited - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "YDES", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "YD Bio Limited - Warrants", "provable_from": false, "test_issue": "N", "ticker": "YDESW", "valid_from": "2026-07-28", "valid_to": null}
