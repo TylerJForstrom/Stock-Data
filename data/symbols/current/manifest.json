@@ -2,14 +2,14 @@
   "failures": [],
   "files": [
     {
-      "bytes": 670372,
+      "bytes": 670486,
       "name": "nasdaqlisted.jsonl",
-      "sha256": "e72dbd6a7ef73aec399e667fc2d492211276b09abae306f74afc9f51549c2351"
+      "sha256": "6592612f8f119958cdd07089c046c3c2c356d8454aa889a70eec90722d6b532f"
     },
     {
-      "bytes": 948942,
+      "bytes": 950092,
       "name": "otherlisted.jsonl",
-      "sha256": "03dafd0dd4d57e4ead926381235b220300165c5781558447ff7c21d2ed6d4807"
+      "sha256": "822c0e87b35f1394240f6ee0d50675376583f42e89e4b194f9c5a5cf47bb1b26"
     },
     {
       "bytes": 730588,
@@ -23,7 +23,7 @@
     }
   ],
   "first_observed": {},
-  "generated_at_utc": "2026-12-16T02:55:52Z",
+  "generated_at_utc": "2026-12-16T17:56:31Z",
   "last_success": {
     "nasdaqlisted": "2026-12-16",
     "otherlisted": "2026-12-16",
