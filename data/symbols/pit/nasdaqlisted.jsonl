@@ -1011,9 +1011,12 @@
 {"category": "S", "etf": "N", "name": "Canaan Inc. - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Tema Oncology ETF", "provable_from": false, "test_issue": "N", "ticker": "CANC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Calamos Nasdaq Equity & Income ETF", "provable_from": false, "test_issue": "N", "ticker": "CANQ", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAPN", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Right", "provable_from": false, "test_issue": "N", "ticker": "CAPNR", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Units", "provable_from": false, "test_issue": "N", "ticker": "CAPNU", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAPN", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "CAPN", "valid_from": "2026-12-16", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Right", "provable_from": false, "test_issue": "N", "ticker": "CAPNR", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Right", "provable_from": true, "test_issue": "N", "ticker": "CAPNR", "valid_from": "2026-12-16", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Units", "provable_from": false, "test_issue": "N", "ticker": "CAPNU", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Units", "provable_from": true, "test_issue": "N", "ticker": "CAPNU", "valid_from": "2026-12-16", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Capricor Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CAPR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Capstone Holding Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CAPS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Cambridge Acquisition Corp. - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CAQ", "valid_from": "2026-07-28", "valid_to": null}
@@ -2668,7 +2671,7 @@
 {"category": "Q", "etf": "N", "name": "International Bancshares Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "IBOC", "valid_from": "2026-07-28", "valid_to": "2026-10-19"}
 {"category": "G", "etf": "Y", "name": "VanEck Robotics ETF", "provable_from": false, "test_issue": "N", "ticker": "IBOT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "ImmunityBio, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "IBRX", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2026 Term Treasury ETF", "provable_from": false, "test_issue": "N", "ticker": "IBTG", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2026 Term Treasury ETF", "provable_from": false, "test_issue": "N", "ticker": "IBTG", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2027 Term Treasury ETF", "provable_from": false, "test_issue": "N", "ticker": "IBTH", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2028 Term Treasury ETF", "provable_from": false, "test_issue": "N", "ticker": "IBTI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2029 Term Treasury ETF", "provable_from": false, "test_issue": "N", "ticker": "IBTJ", "valid_from": "2026-07-28", "valid_to": null}
@@ -3065,9 +3068,9 @@
 {"category": "S", "etf": "N", "name": "Kiora Pharmaceuticals, Inc.  - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KPRX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Karyopharm Therapeutics Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KPTI", "valid_from": "2026-07-28", "valid_to": "2026-11-11"}
 {"category": "G", "etf": "Y", "name": "Kurv Technology Titans Select ETF", "provable_from": false, "test_issue": "N", "ticker": "KQQQ", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "KRAQ", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Unit", "provable_from": false, "test_issue": "N", "ticker": "KRAQU", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Warrants", "provable_from": false, "test_issue": "N", "ticker": "KRAQW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "KRAQ", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Unit", "provable_from": false, "test_issue": "N", "ticker": "KRAQU", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Warrants", "provable_from": false, "test_issue": "N", "ticker": "KRAQW", "valid_from": "2026-07-28", "valid_to": "2026-12-16"}
 {"category": "S", "etf": "N", "name": "36Kr Holdings Inc. - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "KRKR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "KORU Medical Systems, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "KRMD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Kornit Digital Ltd. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "KRNT", "valid_from": "2026-07-28", "valid_to": null}
@@ -3818,6 +3821,9 @@
 {"category": "S", "etf": "N", "name": "Nortech Systems Incorporated - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NSYS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long NTAP Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "NTAL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "NetApp, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NTAP", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "NTAQ", "valid_from": "2026-12-16", "valid_to": null}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Unit", "provable_from": true, "test_issue": "N", "ticker": "NTAQU", "valid_from": "2026-12-16", "valid_to": null}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Warrants", "provable_from": true, "test_issue": "N", "ticker": "NTAQW", "valid_from": "2026-12-16", "valid_to": null}
 {"category": "S", "etf": "N", "name": "NETCLASS TECHNOLOGY INC - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "NTCL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Nuveen Technology & Infrastructure Credit ETF", "provable_from": true, "test_issue": "N", "ticker": "NTCR", "valid_from": "2026-11-17", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "NetScout Systems, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NTCT", "valid_from": "2026-07-28", "valid_to": null}
@@ -5854,6 +5860,7 @@
 {"category": "Q", "etf": "N", "name": "Warner Music Group Corp. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "WMG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Walmart Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "WMT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Western New England Bancorp, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "WNEB", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Winton Managed Futures ETF", "provable_from": true, "test_issue": "N", "ticker": "WNTN", "valid_from": "2026-12-16", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Meiwu Technology Company Limited - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "WNW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "WORK Medical Technology Group LTD - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "WOK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Global Timber & Forestry ETF", "provable_from": false, "test_issue": "N", "ticker": "WOOD", "valid_from": "2026-07-28", "valid_to": null}

@@ -1740,6 +1740,7 @@
 {"etf": "N", "exchange": "N", "name": "DHT Holdings, Inc.", "test_issue": "N", "ticker": "DHT"}
 {"etf": "N", "exchange": "N", "name": "DHI Group, Inc. Common Stock", "test_issue": "N", "ticker": "DHX"}
 {"etf": "N", "exchange": "A", "name": "UBS Asset Management High Yield Credit Fund Common Stock", "test_issue": "N", "ticker": "DHY"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 500 Dividend ETF", "test_issue": "N", "ticker": "DI"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Dow Jones Industrial Average ETF Trust", "test_issue": "N", "ticker": "DIA"}
 {"etf": "Y", "exchange": "P", "name": "Columbia Diversified Fixed Income Allocation ETF", "test_issue": "N", "ticker": "DIAL"}
 {"etf": "Y", "exchange": "Z", "name": "Tema Trading & Prediction Markets ETF", "test_issue": "N", "ticker": "DICE"}
@@ -2160,6 +2161,7 @@
 {"etf": "N", "exchange": "N", "name": "Equus Total Return, Inc. Common Stock", "test_issue": "N", "ticker": "EQS"}
 {"etf": "N", "exchange": "N", "name": "EQT Corporation Common Stock", "test_issue": "N", "ticker": "EQT"}
 {"etf": "Y", "exchange": "P", "name": "Kovitz Core Equity ETF", "test_issue": "N", "ticker": "EQTY"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 500 Equal Weight ETF", "test_issue": "N", "ticker": "EQW"}
 {"etf": "Y", "exchange": "P", "name": "Invesco S&P 100 Equal Weight ETF", "test_issue": "N", "ticker": "EQWL"}
 {"etf": "N", "exchange": "A", "name": "Equinox Gold Corp. Common Shares", "test_issue": "N", "ticker": "EQX"}
 {"etf": "N", "exchange": "A", "name": "Allspring Multi-Sector Income Fund Common Stock", "test_issue": "N", "ticker": "ERC"}
@@ -2467,7 +2469,10 @@
 {"etf": "N", "exchange": "N", "name": "Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series M", "test_issue": "N", "ticker": "FITB$M"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P Kensho Future Security ETF", "test_issue": "N", "ticker": "FITE"}
 {"etf": "Y", "exchange": "P", "name": "Fitz-Gerald Must Have Portfolio ETF", "test_issue": "N", "ticker": "FITZ"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 500 ETF", "test_issue": "N", "ticker": "FIV"}
 {"etf": "Y", "exchange": "P", "name": "Fidelity International Value Factor ETF", "test_issue": "N", "ticker": "FIVA"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 500 Growth ETF", "test_issue": "N", "ticker": "FIVG"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 500 Value ETF", "test_issue": "N", "ticker": "FIVV"}
 {"etf": "Y", "exchange": "P", "name": "First Trust Water ETF", "test_issue": "N", "ticker": "FIW"}
 {"etf": "N", "exchange": "N", "name": "Comfort Systems USA, Inc. Common Stock", "test_issue": "N", "ticker": "FIX"}
 {"etf": "Y", "exchange": "P", "name": "FolioBeyond Enhanced Fixed Income Premium ETF", "test_issue": "N", "ticker": "FIXP"}
@@ -3291,7 +3296,6 @@
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2035 Term Corporate ETF", "test_issue": "N", "ticker": "IBCA"}
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2036 Term Corporate ETF", "test_issue": "N", "ticker": "IBCB"}
 {"etf": "Y", "exchange": "P", "name": "Inspire Corporate Bond ETF", "test_issue": "N", "ticker": "IBD"}
-{"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2026 Term Corporate ETF", "test_issue": "N", "ticker": "IBDR"}
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2027 Term Corporate ETF", "test_issue": "N", "ticker": "IBDS"}
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2028 Term Corporate ETF", "test_issue": "N", "ticker": "IBDT"}
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2029 Term Corporate ETF", "test_issue": "N", "ticker": "IBDU"}
@@ -3301,7 +3305,6 @@
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2033 Term Corporate ETF", "test_issue": "N", "ticker": "IBDY"}
 {"etf": "Y", "exchange": "P", "name": "iShares iBonds Dec 2034 Term Corporate ETF", "test_issue": "N", "ticker": "IBDZ"}
 {"etf": "Y", "exchange": "P", "name": "Innovator International Developed Managed 10 Buffer ETF", "test_issue": "N", "ticker": "IBFR"}
-{"etf": "Y", "exchange": "Z", "name": "iShares iBonds 2026 Term High Yield and Income ETF", "test_issue": "N", "ticker": "IBHF"}
 {"etf": "Y", "exchange": "Z", "name": "iShares iBonds 2027 Term High Yield and Income ETF", "test_issue": "N", "ticker": "IBHG"}
 {"etf": "Y", "exchange": "Z", "name": "iShares iBonds 2028 Term High Yield and Income ETF", "test_issue": "N", "ticker": "IBHH"}
 {"etf": "Y", "exchange": "Z", "name": "iShares iBonds 2029 Term High Yield and Income ETF", "test_issue": "N", "ticker": "IBHI"}
@@ -3554,6 +3557,7 @@
 {"etf": "Y", "exchange": "P", "name": "iShares Morningstar Small-Cap Growth ETF", "test_issue": "N", "ticker": "ISCG"}
 {"etf": "Y", "exchange": "P", "name": "iShares Morningstar Small-Cap Value ETF", "test_issue": "N", "ticker": "ISCV"}
 {"etf": "N", "exchange": "N", "name": "PGIM High Yield Bond Fund, Inc.", "test_issue": "N", "ticker": "ISD"}
+{"etf": "Y", "exchange": "Z", "name": "IncomeQ Semiconductor Premium Income ETF", "test_issue": "N", "ticker": "ISEM"}
 {"etf": "Y", "exchange": "P", "name": "Innovator International Developed Power Buffer ETF  September", "test_issue": "N", "ticker": "ISEP"}
 {"etf": "Y", "exchange": "P", "name": "Inspire Small/Mid Cap ETF", "test_issue": "N", "ticker": "ISMD"}
 {"etf": "Y", "exchange": "Z", "name": "iShares Managed Futures Active ETF", "test_issue": "N", "ticker": "ISMF"}
@@ -3673,7 +3677,7 @@
 {"etf": "N", "exchange": "N", "name": "Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I", "test_issue": "N", "ticker": "JBK"}
 {"etf": "N", "exchange": "N", "name": "Jabil Inc. Common Stock", "test_issue": "N", "ticker": "JBL"}
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long JBL Daily ETF", "test_issue": "N", "ticker": "JBLG"}
-{"etf": "Y", "exchange": "N", "name": "JPMorgan Active Bond ETF", "test_issue": "N", "ticker": "JBND"}
+{"etf": "Y", "exchange": "P", "name": "JPMorgan Active Bond ETF", "test_issue": "N", "ticker": "JBND"}
 {"etf": "N", "exchange": "N", "name": "JBS N.V. Class A Common Shares", "test_issue": "N", "ticker": "JBS"}
 {"etf": "N", "exchange": "N", "name": "JBT Marel Corporation Common Stock", "test_issue": "N", "ticker": "JBTM"}
 {"etf": "Y", "exchange": "P", "name": "JPMorgan California Tax Free Bond ETF", "test_issue": "N", "ticker": "JCAL"}
@@ -3853,6 +3857,7 @@
 {"etf": "Y", "exchange": "P", "name": "PLUS Korea Defense Industry Index ETF", "test_issue": "N", "ticker": "KDEF"}
 {"etf": "Y", "exchange": "P", "name": "Kingsbarn Tactical Bond ETF", "test_issue": "N", "ticker": "KDRN"}
 {"etf": "Y", "exchange": "P", "name": "Keeley Dividend ETF", "test_issue": "N", "ticker": "KDVD"}
+{"etf": "Y", "exchange": "P", "name": "Kayne Energy Equity ETF", "test_issue": "N", "ticker": "KEI"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares Public-Private Emerging Markets Internet and Technology ETF", "test_issue": "N", "ticker": "KEMQ"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares MSCI Emerging Markets ex China Index ETF", "test_issue": "N", "ticker": "KEMX"}
 {"etf": "N", "exchange": "N", "name": "Kenon Holdings Ltd. Ordinary Shares", "test_issue": "N", "ticker": "KEN"}
@@ -3872,6 +3877,7 @@
 {"etf": "N", "exchange": "N", "name": "Korn Ferry Common Stock", "test_issue": "N", "ticker": "KFY"}
 {"etf": "N", "exchange": "N", "name": "Kinross Gold Corporation Common Stock", "test_issue": "N", "ticker": "KGC"}
 {"etf": "Y", "exchange": "Z", "name": "Kurv Gold Enhanced Income ETF", "test_issue": "N", "ticker": "KGLD"}
+{"etf": "Y", "exchange": "P", "name": "Kayne Power Equity ETF", "test_issue": "N", "ticker": "KGRD"}
 {"etf": "Y", "exchange": "P", "name": "KraneShares MSCI China Clean Technology Index ETF", "test_issue": "N", "ticker": "KGRN"}
 {"etf": "N", "exchange": "N", "name": "Kodiak Gas Services, Inc. Common Stock", "test_issue": "N", "ticker": "KGS"}
 {"etf": "N", "exchange": "N", "name": "The Kraft Heinz Company Common Stock", "test_issue": "N", "ticker": "KHC"}
@@ -4085,6 +4091,7 @@
 {"etf": "Y", "exchange": "P", "name": "Global X U.S. Natural Gas ETF", "test_issue": "N", "ticker": "LNGX"}
 {"etf": "N", "exchange": "N", "name": "Lindsay Corporation Common Stock", "test_issue": "N", "ticker": "LNN"}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long NOK ETF", "test_issue": "N", "ticker": "LNOK"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. Low Volatility ETF", "test_issue": "N", "ticker": "LO"}
 {"etf": "N", "exchange": "N", "name": "Loar Holdings Inc. Common Stock", "test_issue": "N", "ticker": "LOAR"}
 {"etf": "N", "exchange": "N", "name": "Live Oak Bancshares, Inc. Common Stock", "test_issue": "N", "ticker": "LOB"}
 {"etf": "N", "exchange": "N", "name": "Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock", "test_issue": "N", "ticker": "LOB$A"}
@@ -4228,6 +4235,7 @@
 {"etf": "Y", "exchange": "P", "name": "Regan Floating Rate MBS ETF", "test_issue": "N", "ticker": "MBSF"}
 {"etf": "Y", "exchange": "F", "name": "Regan Fixed Rate MBS ETF", "test_issue": "N", "ticker": "MBSX"}
 {"etf": "N", "exchange": "N", "name": "Moelis & Company Class A Common Stock", "test_issue": "N", "ticker": "MC"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. Mid Cap ETF", "test_issue": "N", "ticker": "MCA"}
 {"etf": "N", "exchange": "N", "name": "Metropolitan Bank Holding Corp. Common Stock", "test_issue": "N", "ticker": "MCB"}
 {"etf": "N", "exchange": "N", "name": "McDonald's Corporation Common Stock", "test_issue": "N", "ticker": "MCD"}
 {"etf": "Y", "exchange": "P", "name": "Matthews China Active ETF", "test_issue": "N", "ticker": "MCH"}
@@ -4419,6 +4427,7 @@
 {"etf": "N", "exchange": "N", "name": "Moog Inc. Class B Common Stock", "test_issue": "N", "ticker": "MOG.B"}
 {"etf": "N", "exchange": "N", "name": "MOGU Inc. American Depositary Shares (each  representing 25 Class A Ordinary Shares)", "test_issue": "N", "ticker": "MOGU"}
 {"etf": "N", "exchange": "N", "name": "Molina Healthcare Inc Common Stock", "test_issue": "N", "ticker": "MOH"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. Momentum ETF", "test_issue": "N", "ticker": "MOME"}
 {"etf": "Y", "exchange": "P", "name": "VanEck Agribusiness ETF", "test_issue": "N", "ticker": "MOO"}
 {"etf": "Y", "exchange": "P", "name": "VanEck Mortgage REIT Income ETF", "test_issue": "N", "ticker": "MORT"}
 {"etf": "N", "exchange": "N", "name": "Mosaic Company (The) Common Stock", "test_issue": "N", "ticker": "MOS"}
@@ -4540,6 +4549,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long MU Daily ETF", "test_issue": "N", "ticker": "MUG"}
 {"etf": "Y", "exchange": "Z", "name": "Direxion MU Defined Income Boost ETF", "test_issue": "N", "ticker": "MUIB"}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock", "test_issue": "N", "ticker": "MUJ"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. Multifactor ETF", "test_issue": "N", "ticker": "MUL"}
 {"etf": "Y", "exchange": "P", "name": "Northern Trust 2030 Tax-Exempt Distributing Ladder ETF", "test_issue": "N", "ticker": "MUNA"}
 {"etf": "Y", "exchange": "P", "name": "Northern Trust 2035 Tax-Exempt Distributing Ladder ETF", "test_issue": "N", "ticker": "MUNB"}
 {"etf": "Y", "exchange": "P", "name": "Northern Trust 2045 Tax-Exempt Distributing Ladder ETF", "test_issue": "N", "ticker": "MUNC"}
@@ -4972,6 +4982,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi ONTO 2x Daily ETF", "test_issue": "N", "ticker": "ONTX"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long ON Daily ETF", "test_issue": "N", "ticker": "ONX"}
 {"etf": "N", "exchange": "N", "name": "Ooma, Inc. Common Stock", "test_issue": "N", "ticker": "OOMA"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 3000 ETF", "test_issue": "N", "ticker": "OOOO"}
 {"etf": "Y", "exchange": "P", "name": "Obra Opportunistic Structured Products ETF", "test_issue": "N", "ticker": "OOSP"}
 {"etf": "Y", "exchange": "P", "name": "ETF ClearShares Ultra-Short Maturity ETF", "test_issue": "N", "ticker": "OPER"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long OPEN Daily ETF", "test_issue": "N", "ticker": "OPEX"}
@@ -5555,6 +5566,7 @@
 {"etf": "Y", "exchange": "P", "name": "North Square RCIM Tax-Advantaged Preferred and Income Securities ETF", "test_issue": "N", "ticker": "QTPI"}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Long Pure Quantum ETF", "test_issue": "N", "ticker": "QTUP"}
 {"etf": "N", "exchange": "N", "name": "Q2 Holdings, Inc. Common Stock", "test_issue": "N", "ticker": "QTWO"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. Quality ETF", "test_issue": "N", "ticker": "QU"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi QBTS 2x Daily ETF", "test_issue": "N", "ticker": "QUA"}
 {"etf": "N", "exchange": "N", "name": "Quad Graphics, Inc Class A Common Stock", "test_issue": "N", "ticker": "QUAD"}
 {"etf": "Y", "exchange": "Z", "name": "iShares MSCI USA Quality Factor ETF", "test_issue": "N", "ticker": "QUAL"}
@@ -6047,6 +6059,7 @@
 {"etf": "Y", "exchange": "P", "name": "Sprott Gold Miners ETF", "test_issue": "N", "ticker": "SGDM"}
 {"etf": "N", "exchange": "N", "name": "Super Group (SGHC) Limited Ordinary Shares", "test_issue": "N", "ticker": "SGHC"}
 {"etf": "N", "exchange": "N", "name": "Somnigroup International Inc. Common Stock", "test_issue": "N", "ticker": "SGI"}
+{"etf": "Y", "exchange": "Z", "name": "Significance Capital Enhanced Alpha ETF", "test_issue": "N", "ticker": "SGIV"}
 {"etf": "Y", "exchange": "P", "name": "SGI U.S. Large Cap Core ETF", "test_issue": "N", "ticker": "SGLC"}
 {"etf": "Y", "exchange": "P", "name": "abrdn Physical Gold Shares ETF", "test_issue": "N", "ticker": "SGOL"}
 {"etf": "Y", "exchange": "N", "name": "iShares 0-3 Month Treasury Bond ETF", "test_issue": "N", "ticker": "SGOV"}
@@ -6709,6 +6722,7 @@
 {"etf": "N", "exchange": "A", "name": "Graf Global Corp. Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant", "test_issue": "N", "ticker": "TONT.U"}
 {"etf": "N", "exchange": "A", "name": "Graf Global Corp. Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share", "test_issue": "N", "ticker": "TONT.W"}
 {"etf": "N", "exchange": "A", "name": "Kartoon Studios, Inc. Common Stock", "test_issue": "N", "ticker": "TOON"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg 2000 ETF", "test_issue": "N", "ticker": "TOOO"}
 {"etf": "Y", "exchange": "P", "name": "iShares S&P 500 3% Capped ETF", "test_issue": "N", "ticker": "TOPC"}
 {"etf": "N", "exchange": "A", "name": "Toppoint Holdings Inc. Common Stock", "test_issue": "N", "ticker": "TOPP"}
 {"etf": "N", "exchange": "A", "name": "TOP Ships, Inc. Common Stock", "test_issue": "N", "ticker": "TOPS"}
@@ -7379,6 +7393,7 @@
 {"etf": "N", "exchange": "N", "name": "Western Union Company (The) Common Stock", "test_issue": "N", "ticker": "WU"}
 {"etf": "Y", "exchange": "Z", "name": "AXS Esoterica NextG Economy ETF", "test_issue": "N", "ticker": "WUGI"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long WULF Daily ETF", "test_issue": "N", "ticker": "WULX"}
+{"etf": "Y", "exchange": "Z", "name": "Corgi Bloomberg U.S. 100 ETF", "test_issue": "N", "ticker": "WUN"}
 {"etf": "Y", "exchange": "P", "name": "Inspire International ETF", "test_issue": "N", "ticker": "WWJD"}
 {"etf": "N", "exchange": "A", "name": "Westwater Resources, Inc. Common Stock", "test_issue": "N", "ticker": "WWR"}
 {"etf": "N", "exchange": "N", "name": "Wolverine World Wide, Inc. Common Stock", "test_issue": "N", "ticker": "WWW"}

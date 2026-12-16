@@ -2,14 +2,14 @@
   "failures": [],
   "files": [
     {
-      "bytes": 670387,
+      "bytes": 670372,
       "name": "nasdaqlisted.jsonl",
-      "sha256": "a656964ce7bac5bed90efbf794b9498f89cd77dd624b877191a70814d2b16208"
+      "sha256": "e72dbd6a7ef73aec399e667fc2d492211276b09abae306f74afc9f51549c2351"
     },
     {
-      "bytes": 947339,
+      "bytes": 948942,
       "name": "otherlisted.jsonl",
-      "sha256": "484ce09097aaa13e5f62f1475e24b195aed1c1f05690a8df8c58ba40b76ad5f7"
+      "sha256": "03dafd0dd4d57e4ead926381235b220300165c5781558447ff7c21d2ed6d4807"
     },
     {
       "bytes": 730588,
@@ -23,16 +23,16 @@
     }
   ],
   "first_observed": {},
-  "generated_at_utc": "2026-12-15T03:33:36Z",
+  "generated_at_utc": "2026-12-16T02:55:52Z",
   "last_success": {
-    "nasdaqlisted": "2026-12-15",
-    "otherlisted": "2026-12-15",
-    "sec_company_tickers": "2026-12-15",
-    "sec_company_tickers_exchange": "2026-12-15"
+    "nasdaqlisted": "2026-12-16",
+    "otherlisted": "2026-12-16",
+    "sec_company_tickers": "2026-12-16",
+    "sec_company_tickers_exchange": "2026-12-16"
   },
   "license_note": "US-government public-domain source data (17 USC 105); derived work, freely redistributable.",
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-16",
   "source_urls": [
     "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
     "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",

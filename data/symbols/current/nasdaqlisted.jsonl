@@ -927,9 +927,9 @@
 {"category": "S", "etf": "N", "name": "Canaan Inc. - American Depositary Shares", "test_issue": "N", "ticker": "CAN"}
 {"category": "G", "etf": "Y", "name": "Tema Oncology ETF", "test_issue": "N", "ticker": "CANC"}
 {"category": "G", "etf": "Y", "name": "Calamos Nasdaq Equity & Income ETF", "test_issue": "N", "ticker": "CANQ"}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Ordinary Shares", "test_issue": "N", "ticker": "CAPN"}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Right", "test_issue": "N", "ticker": "CAPNR"}
-{"category": "G", "etf": "N", "name": "Cayson Acquisition Corp - Units", "test_issue": "N", "ticker": "CAPNU"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Ordinary Shares", "test_issue": "N", "ticker": "CAPN"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Right", "test_issue": "N", "ticker": "CAPNR"}
+{"category": "S", "etf": "N", "name": "Cayson Acquisition Corp - Units", "test_issue": "N", "ticker": "CAPNU"}
 {"category": "Q", "etf": "N", "name": "Capricor Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "CAPR"}
 {"category": "S", "etf": "N", "name": "Capstone Holding Corp. - Common Stock", "test_issue": "N", "ticker": "CAPS"}
 {"category": "G", "etf": "N", "name": "Cambridge Acquisition Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "CAQ"}
@@ -2457,7 +2457,6 @@
 {"category": "Q", "etf": "N", "name": "Interactive Brokers Group, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "IBKR"}
 {"category": "G", "etf": "Y", "name": "VanEck Robotics ETF", "test_issue": "N", "ticker": "IBOT"}
 {"category": "Q", "etf": "N", "name": "ImmunityBio, Inc. - Common Stock", "test_issue": "N", "ticker": "IBRX"}
-{"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2026 Term Treasury ETF", "test_issue": "N", "ticker": "IBTG"}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2027 Term Treasury ETF", "test_issue": "N", "ticker": "IBTH"}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2028 Term Treasury ETF", "test_issue": "N", "ticker": "IBTI"}
 {"category": "G", "etf": "Y", "name": "iShares iBonds Dec 2029 Term Treasury ETF", "test_issue": "N", "ticker": "IBTJ"}
@@ -2806,9 +2805,6 @@
 {"category": "G", "etf": "N", "name": "Katapult Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "KPLT"}
 {"category": "S", "etf": "N", "name": "Kiora Pharmaceuticals, Inc.  - Common Stock", "test_issue": "N", "ticker": "KPRX"}
 {"category": "G", "etf": "Y", "name": "Kurv Technology Titans Select ETF", "test_issue": "N", "ticker": "KQQQ"}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Class A Ordinary Shares", "test_issue": "N", "ticker": "KRAQ"}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Unit", "test_issue": "N", "ticker": "KRAQU"}
-{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Warrants", "test_issue": "N", "ticker": "KRAQW"}
 {"category": "S", "etf": "N", "name": "36Kr Holdings Inc. - American Depositary Shares", "test_issue": "N", "ticker": "KRKR"}
 {"category": "S", "etf": "N", "name": "KORU Medical Systems, Inc. - Common Stock", "test_issue": "N", "ticker": "KRMD"}
 {"category": "Q", "etf": "N", "name": "Kornit Digital Ltd. - Ordinary Shares", "test_issue": "N", "ticker": "KRNT"}
@@ -3495,6 +3491,9 @@
 {"category": "S", "etf": "N", "name": "Nortech Systems Incorporated - Common Stock", "test_issue": "N", "ticker": "NSYS"}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long NTAP Daily ETF", "test_issue": "N", "ticker": "NTAL"}
 {"category": "Q", "etf": "N", "name": "NetApp, Inc. - Common Stock", "test_issue": "N", "ticker": "NTAP"}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Class A Ordinary Shares", "test_issue": "N", "ticker": "NTAQ"}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Unit", "test_issue": "N", "ticker": "NTAQU"}
+{"category": "G", "etf": "N", "name": "KRAKacquisition Corp - Warrants", "test_issue": "N", "ticker": "NTAQW"}
 {"category": "S", "etf": "N", "name": "NETCLASS TECHNOLOGY INC - Class A Ordinary Shares", "test_issue": "N", "ticker": "NTCL"}
 {"category": "G", "etf": "Y", "name": "Nuveen Technology & Infrastructure Credit ETF", "test_issue": "N", "ticker": "NTCR"}
 {"category": "Q", "etf": "N", "name": "NetScout Systems, Inc. - Common Stock", "test_issue": "N", "ticker": "NTCT"}
@@ -5382,6 +5381,7 @@
 {"category": "Q", "etf": "N", "name": "Warner Music Group Corp. - Class A Common Stock", "test_issue": "N", "ticker": "WMG"}
 {"category": "Q", "etf": "N", "name": "Walmart Inc. - Common Stock", "test_issue": "N", "ticker": "WMT"}
 {"category": "Q", "etf": "N", "name": "Western New England Bancorp, Inc. - Common Stock", "test_issue": "N", "ticker": "WNEB"}
+{"category": "G", "etf": "Y", "name": "Winton Managed Futures ETF", "test_issue": "N", "ticker": "WNTN"}
 {"category": "S", "etf": "N", "name": "Meiwu Technology Company Limited - Ordinary Shares", "test_issue": "N", "ticker": "WNW"}
 {"category": "S", "etf": "N", "name": "WORK Medical Technology Group LTD - Class A Ordinary Shares", "test_issue": "N", "ticker": "WOK"}
 {"category": "G", "etf": "Y", "name": "iShares Global Timber & Forestry ETF", "test_issue": "N", "ticker": "WOOD"}
