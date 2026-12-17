@@ -891,7 +891,7 @@
 {"category": "S", "etf": "N", "name": "BEST SPAC I Acquisition Corp. - Unit", "provable_from": false, "test_issue": "N", "ticker": "BSAAU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Bogota Financial Corp. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BSBK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2036 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCA", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCQ", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCQ", "valid_from": "2026-07-28", "valid_to": "2026-12-17"}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2027 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2028 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2029 Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSCT", "valid_from": "2026-07-28", "valid_to": null}
@@ -906,7 +906,7 @@
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2027 Treasury Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSGR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2029 Treasury Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSGT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Big Sky Industrial Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BSIN", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJQ", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJQ", "valid_from": "2026-07-28", "valid_to": "2026-12-17"}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2028 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2029 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJT", "valid_from": "2026-07-28", "valid_to": null}
@@ -917,7 +917,7 @@
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2034 High Yield Corporate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSJY", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2036 Municipal Bond ETF", "provable_from": true, "test_issue": "N", "ticker": "BSMA", "valid_from": "2026-09-16", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "BNY Mellon Small Cap ETF", "provable_from": true, "test_issue": "N", "ticker": "BSML", "valid_from": "2026-12-15", "valid_to": null}
-{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMQ", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "Invesco BulletShares 2026 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMQ", "valid_from": "2026-07-28", "valid_to": "2026-12-17"}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2027 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2028 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMS", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Invesco BulletShares 2029 Municipal Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "BSMT", "valid_from": "2026-07-28", "valid_to": null}
@@ -2980,6 +2980,7 @@
 {"category": "G", "etf": "Y", "name": "JPMorgan U.S. Tech Leaders ETF", "provable_from": false, "test_issue": "N", "ticker": "JTEK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "JATT III Acquisition Corp - Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "JTTT", "valid_from": "2026-08-27", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Jupiter Neurosciences, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JUNS", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "JPMorgan U.S. Analyst ETF", "provable_from": true, "test_issue": "N", "ticker": "JUSE", "valid_from": "2026-12-17", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Coffee Holding Co., Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JVA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Jowell Global Ltd. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "JWEL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "JX Luxventure Group Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "JXG", "valid_from": "2026-07-28", "valid_to": null}
@@ -4744,7 +4745,7 @@
 {"category": "Q", "etf": "N", "name": "Rush Enterprises, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RUSHA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Rush Enterprises, Inc. - Class B Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RUSHB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Revolution Medicines, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RVMD", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "Revolution Medicines, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "RVMDW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Revolution Medicines, Inc. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "RVMDW", "valid_from": "2026-07-28", "valid_to": "2026-12-17"}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long RIVN Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "RVNL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Riverview Bancorp Inc - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "RVSB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Rail Vision Ltd. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "RVSN", "valid_from": "2026-07-28", "valid_to": null}
