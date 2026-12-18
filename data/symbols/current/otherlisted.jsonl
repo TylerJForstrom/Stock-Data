@@ -369,7 +369,7 @@
 {"etf": "N", "exchange": "N", "name": "Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1, 2079", "test_issue": "N", "ticker": "AQNB"}
 {"etf": "N", "exchange": "N", "name": "Antero Resources Corporation Common Stock", "test_issue": "N", "ticker": "AR"}
 {"etf": "Y", "exchange": "P", "name": "AltShares Merger Arbitrage ETF", "test_issue": "N", "ticker": "ARB"}
-{"etf": "Y", "exchange": "Z", "name": "Arrow Reserve Capital Management ETF", "test_issue": "N", "ticker": "ARCM"}
+{"etf": "Y", "exchange": "F", "name": "Arrow Reserve Capital Management ETF", "test_issue": "N", "ticker": "ARCM"}
 {"etf": "N", "exchange": "N", "name": "Arcos Dorados Holdings Inc. Class A Shares", "test_issue": "N", "ticker": "ARCO"}
 {"etf": "Y", "exchange": "P", "name": "Aristotle Core Plus Income ETF", "test_issue": "N", "ticker": "ARCP"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long ACHR Daily ETF", "test_issue": "N", "ticker": "ARCX"}
@@ -670,8 +670,6 @@
 {"etf": "Y", "exchange": "P", "name": "Russell Investments Core Plus Bond ETF", "test_issue": "N", "ticker": "BD"}
 {"etf": "Y", "exchange": "P", "name": "Bluemonte Core Bond ETF", "test_issue": "N", "ticker": "BDBT"}
 {"etf": "N", "exchange": "N", "name": "Belden Inc Common Stock", "test_issue": "N", "ticker": "BDC"}
-{"etf": "Y", "exchange": "P", "name": "ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050", "test_issue": "N", "ticker": "BDCX"}
-{"etf": "N", "exchange": "P", "name": "ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041", "test_issue": "N", "ticker": "BDCZ"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Buffer ETF - December", "test_issue": "N", "ticker": "BDEC"}
 {"etf": "Y", "exchange": "P", "name": "AAM Brentview Dividend Growth ETF", "test_issue": "N", "ticker": "BDIV"}
 {"etf": "N", "exchange": "N", "name": "Blackrock Enhanced Equity Dividend Trust", "test_issue": "N", "ticker": "BDJ"}
@@ -934,7 +932,7 @@
 {"etf": "N", "exchange": "N", "name": "Brown & Brown, Inc. Common Stock", "test_issue": "N", "ticker": "BRO"}
 {"etf": "Y", "exchange": "N", "name": "Baron Risk Optimized Large Cap ETF", "test_issue": "N", "ticker": "BROL"}
 {"etf": "N", "exchange": "N", "name": "Dutch Bros Inc. Class A Common Stock", "test_issue": "N", "ticker": "BROS"}
-{"etf": "N", "exchange": "N", "name": "Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares", "test_issue": "N", "ticker": "BRSL"}
+{"etf": "N", "exchange": "N", "name": "Brightstar Lottery PLC ", "test_issue": "N", "ticker": "BRSL"}
 {"etf": "Y", "exchange": "P", "name": "MFS Blended Research Small-Mid Cap ETF", "test_issue": "N", "ticker": "BRSM"}
 {"etf": "N", "exchange": "N", "name": "BrightSpire Capital, Inc. Class A Common Stock", "test_issue": "N", "ticker": "BRSP"}
 {"etf": "Y", "exchange": "Z", "name": "EA Bridgeway Select Small-Cap Value ETF", "test_issue": "N", "ticker": "BRSV"}
@@ -1149,7 +1147,6 @@
 {"etf": "N", "exchange": "F", "name": "CECO Environmental Corp. Common Stock", "test_issue": "N", "ticker": "CECO"}
 {"etf": "N", "exchange": "N", "name": "The Central and Eastern Europe Fund, Inc. (The) Common Stock", "test_issue": "N", "ticker": "CEE"}
 {"etf": "Y", "exchange": "P", "name": "Sprott Physical Gold and Silver Trust Units", "test_issue": "N", "ticker": "CEF"}
-{"etf": "Y", "exchange": "P", "name": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN", "test_issue": "N", "ticker": "CEFD"}
 {"etf": "Y", "exchange": "Z", "name": "Saba Opportunistically Hedged Closed-End Funds ETF", "test_issue": "N", "ticker": "CEFS"}
 {"etf": "Y", "exchange": "Z", "name": "RiverNorth Active Income ETF", "test_issue": "N", "ticker": "CEFZ"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long CEG Daily ETF", "test_issue": "N", "ticker": "CEGX"}
@@ -3389,7 +3386,6 @@
 {"etf": "N", "exchange": "N", "name": "IDEX Corporation Common Stock", "test_issue": "N", "ticker": "IEX"}
 {"etf": "Y", "exchange": "P", "name": "iShares U.S. Oil Equipment & Services ETF", "test_issue": "N", "ticker": "IEZ"}
 {"etf": "Y", "exchange": "P", "name": "Innovator International Developed Power Buffer ETF  February", "test_issue": "N", "ticker": "IFEB"}
-{"etf": "Y", "exchange": "P", "name": "ETRACS IFED Invest with the Fed TR Index ETN", "test_issue": "N", "ticker": "IFED"}
 {"etf": "N", "exchange": "N", "name": "International Flavors & Fragrances, Inc. Common Stock", "test_issue": "N", "ticker": "IFF"}
 {"etf": "Y", "exchange": "P", "name": "Invesco Bloomberg Enhanced Fallen Angels ETF", "test_issue": "N", "ticker": "IFLN"}
 {"etf": "Y", "exchange": "P", "name": "Innovator International Developed Managed Floor ETF", "test_issue": "N", "ticker": "IFLR"}
@@ -4011,7 +4007,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Touchstone US Large Cap Focused ETF", "test_issue": "N", "ticker": "LCF"}
 {"etf": "N", "exchange": "N", "name": "LCI Industries", "test_issue": "N", "ticker": "LCII"}
 {"etf": "Y", "exchange": "N", "name": "Logan Capital International ETF", "test_issue": "N", "ticker": "LCIV"}
-{"etf": "Y", "exchange": "P", "name": "Logan Capital Large Cap Growth ETF", "test_issue": "N", "ticker": "LCLG"}
+{"etf": "Y", "exchange": "N", "name": "Logan Capital Large Cap Growth ETF", "test_issue": "N", "ticker": "LCLG"}
 {"etf": "N", "exchange": "N", "name": "Lincoln International, Inc. Class A Common Stock", "test_issue": "N", "ticker": "LCLN"}
 {"etf": "Y", "exchange": "P", "name": "LOGIQ Contrarian Opportunities ETF", "test_issue": "N", "ticker": "LCO"}
 {"etf": "Y", "exchange": "Z", "name": "Pacer S&P 500 Quality FCF Aristocrats ETF", "test_issue": "N", "ticker": "LCOW"}
@@ -4382,7 +4378,6 @@
 {"etf": "N", "exchange": "P", "name": "ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040", "test_issue": "N", "ticker": "MLPB"}
 {"etf": "Y", "exchange": "P", "name": "Global X MLP & Energy Infrastructure Covered Call ETF", "test_issue": "N", "ticker": "MLPD"}
 {"etf": "Y", "exchange": "Z", "name": "NEOS MLP & Energy Infrastructure High Income ETF", "test_issue": "N", "ticker": "MLPI"}
-{"etf": "Y", "exchange": "P", "name": "ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN", "test_issue": "N", "ticker": "MLPR"}
 {"etf": "Y", "exchange": "P", "name": "Global X MLP & Energy Infrastructure ETF", "test_issue": "N", "ticker": "MLPX"}
 {"etf": "N", "exchange": "N", "name": "Miller Industries, Inc. Common Stock", "test_issue": "N", "ticker": "MLR"}
 {"etf": "Y", "exchange": "P", "name": "iShares MSCI USA ETF", "test_issue": "N", "ticker": "MLRG"}
@@ -4575,7 +4570,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Monarch Volume Factor Global Unconstrained Index ETF", "test_issue": "N", "ticker": "MVFG"}
 {"etf": "Y", "exchange": "N", "name": "Miller Value Partners Appreciation ETF", "test_issue": "N", "ticker": "MVPA"}
 {"etf": "Y", "exchange": "P", "name": "Miller Value Partners Leverage ETF", "test_issue": "N", "ticker": "MVPL"}
-{"etf": "Y", "exchange": "P", "name": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN", "test_issue": "N", "ticker": "MVRL"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra MidCap400", "test_issue": "N", "ticker": "MVV"}
 {"etf": "N", "exchange": "N", "name": "MUELLER WATER PRODUCTS Common Stock", "test_issue": "N", "ticker": "MWA"}
 {"etf": "N", "exchange": "A", "name": "Multi Ways Holdings Limited Class A Ordinary Shares", "test_issue": "N", "ticker": "MWG"}
@@ -5010,7 +5004,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Short ORCL Daily ETF", "test_issue": "N", "ticker": "ORCZ"}
 {"etf": "N", "exchange": "N", "name": "Old Republic International Corporation Common Stock", "test_issue": "N", "ticker": "ORI"}
 {"etf": "N", "exchange": "N", "name": "Orion Group Holdings, Inc. Common", "test_issue": "N", "ticker": "ORN"}
-{"etf": "Y", "exchange": "Z", "name": "Arrow Valtoro ETF", "test_issue": "N", "ticker": "ORO"}
+{"etf": "Y", "exchange": "F", "name": "Arrow Valtoro ETF", "test_issue": "N", "ticker": "ORO"}
 {"etf": "N", "exchange": "N", "name": "Oscar Health, Inc. Class A Common Stock", "test_issue": "N", "ticker": "OSCR"}
 {"etf": "Y", "exchange": "Z", "name": "Opus Small Cap Value ETF", "test_issue": "N", "ticker": "OSCV"}
 {"etf": "Y", "exchange": "P", "name": "Harbor International Compounders ETF", "test_issue": "N", "ticker": "OSEA"}
@@ -5833,7 +5827,6 @@
 {"etf": "N", "exchange": "A", "name": "Retractable Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "RVP"}
 {"etf": "N", "exchange": "N", "name": "Royce Small-Cap Trust, Inc. Common Stock", "test_issue": "N", "ticker": "RVT"}
 {"etf": "N", "exchange": "N", "name": "Revvity, Inc. Common Stock", "test_issue": "N", "ticker": "RVTY"}
-{"etf": "Y", "exchange": "P", "name": "Rainwater Equity ETF", "test_issue": "N", "ticker": "RW"}
 {"etf": "Y", "exchange": "P", "name": "Rayliant Wilshire NxtGen Emerging Markets Equity ETF", "test_issue": "N", "ticker": "RWEM"}
 {"etf": "Y", "exchange": "P", "name": "Invesco S&P SmallCap 600 Revenue ETF", "test_issue": "N", "ticker": "RWJ"}
 {"etf": "Y", "exchange": "P", "name": "Invesco S&P MidCap 400 Revenue ETF", "test_issue": "N", "ticker": "RWK"}
@@ -6898,7 +6891,6 @@
 {"etf": "N", "exchange": "N", "name": "United Community Banks, Inc. Common Stock", "test_issue": "N", "ticker": "UCB"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF", "test_issue": "N", "ticker": "UCBG"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Consumer Discretionary", "test_issue": "N", "ticker": "UCC"}
-{"etf": "N", "exchange": "P", "name": "ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038", "test_issue": "N", "ticker": "UCIB"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Bloomberg Crude Oil", "test_issue": "N", "ticker": "UCO"}
 {"etf": "Y", "exchange": "P", "name": "First Trust Smith Unconstrained Bond ETF", "test_issue": "N", "ticker": "UCON"}
 {"etf": "Y", "exchange": "P", "name": "ProShares Ultra Copper K-1 Free ETF", "test_issue": "N", "ticker": "UCOP"}
