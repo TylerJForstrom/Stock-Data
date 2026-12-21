@@ -1209,9 +1209,6 @@
 {"etf": "N", "exchange": "N", "name": "Chegg, Inc. Common Stock", "test_issue": "N", "ticker": "CHGG"}
 {"etf": "N", "exchange": "N", "name": "Choice Hotels International, Inc. Common Stock", "test_issue": "N", "ticker": "CHH"}
 {"etf": "Y", "exchange": "P", "name": "Global X MSCI China Consumer Discretionary ETF", "test_issue": "N", "ticker": "CHIQ"}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation Common Stock", "test_issue": "N", "ticker": "CHMI"}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "CHMI$A"}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "CHMI$B"}
 {"etf": "Y", "exchange": "Z", "name": "Chainlink ETF", "test_issue": "N", "ticker": "CHNL"}
 {"etf": "Y", "exchange": "Z", "name": "2x Chainlink ETF", "test_issue": "N", "ticker": "CHNU"}
 {"etf": "N", "exchange": "A", "name": "ChowChow Cloud International Holdings Limited Ordinary Shares", "test_issue": "N", "ticker": "CHOW"}
@@ -1767,7 +1764,7 @@
 {"etf": "Y", "exchange": "P", "name": "Cullen Enhanced Equity Income ETF", "test_issue": "N", "ticker": "DIVP"}
 {"etf": "Y", "exchange": "P", "name": "Guinness Atkinson Dividend Builder ETF", "test_issue": "N", "ticker": "DIVS"}
 {"etf": "Y", "exchange": "N", "name": "Sound Equity Dividend Income ETF", "test_issue": "N", "ticker": "DIVY"}
-{"etf": "Y", "exchange": "P", "name": "Polen Dividend Income ETF", "test_issue": "N", "ticker": "DIVZ"}
+{"etf": "Y", "exchange": "P", "name": "Pathfinder Quality Dividend ETF", "test_issue": "N", "ticker": "DIVZ"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Deep Buffer ETF - January", "test_issue": "N", "ticker": "DJAN"}
 {"etf": "Y", "exchange": "P", "name": "Invesco Dow Jones Industrial Average Dividend ETF", "test_issue": "N", "ticker": "DJD"}
 {"etf": "Y", "exchange": "P", "name": "Global X Dow 30 Covered Call ETF", "test_issue": "N", "ticker": "DJIA"}
@@ -1830,6 +1827,7 @@
 {"etf": "Y", "exchange": "P", "name": "Virtus Duff & Phelps Real Estate Income ETF", "test_issue": "N", "ticker": "DPRE"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily Regional Banks Bull 3X ETF", "test_issue": "N", "ticker": "DPST"}
 {"etf": "N", "exchange": "N", "name": "DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares", "test_issue": "N", "ticker": "DQ"}
+{"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December", "test_issue": "N", "ticker": "DQDE"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - June", "test_issue": "N", "ticker": "DQJN"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - September", "test_issue": "N", "ticker": "DQSE"}
 {"etf": "Y", "exchange": "P", "name": "Draco Evolution AI ETF", "test_issue": "N", "ticker": "DRAI"}
@@ -3373,7 +3371,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Aptus International Enhanced Yield ETF", "test_issue": "N", "ticker": "IDUB"}
 {"etf": "Y", "exchange": "Z", "name": "iShares International Select Dividend ETF", "test_issue": "N", "ticker": "IDV"}
 {"etf": "Y", "exchange": "P", "name": "Amplify CWP International Enhanced Dividend Income ETF", "test_issue": "N", "ticker": "IDVO"}
-{"etf": "Y", "exchange": "Z", "name": "Polen International Dividend Income Fund", "test_issue": "N", "ticker": "IDVZ"}
+{"etf": "Y", "exchange": "Z", "name": "Pathfinder International Quality Dividend ETF", "test_issue": "N", "ticker": "IDVZ"}
 {"etf": "Y", "exchange": "P", "name": "VanEck Indonesia Index ETF", "test_issue": "N", "ticker": "IDX"}
 {"etf": "Y", "exchange": "P", "name": "iShares International Equity Factor Rotation Active ETF", "test_issue": "N", "ticker": "IDYN"}
 {"etf": "N", "exchange": "A", "name": "Ivanhoe Electric Inc. Common Stock", "test_issue": "N", "ticker": "IE"}
@@ -4358,6 +4356,8 @@
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "MITT$A"}
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "MITT$B"}
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share", "test_issue": "N", "ticker": "MITT$C"}
+{"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "MITT$D"}
+{"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "MITT$E"}
 {"etf": "Y", "exchange": "P", "name": "MFS Active International Value ETF", "test_issue": "N", "ticker": "MIVL"}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock", "test_issue": "N", "ticker": "MIY"}
 {"etf": "Y", "exchange": "P", "name": "Amplify Alternative Harvest ETF", "test_issue": "N", "ticker": "MJ"}
@@ -4802,6 +4802,7 @@
 {"etf": "Y", "exchange": "P", "name": "WisdomTree International Efficient Core Fund", "test_issue": "N", "ticker": "NTSI"}
 {"etf": "N", "exchange": "N", "name": "NetSTREIT Corp. Common Stock", "test_issue": "N", "ticker": "NTST"}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree U.S. Efficient Core Fund", "test_issue": "N", "ticker": "NTSX"}
+{"etf": "N", "exchange": "N", "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)", "test_issue": "N", "ticker": "NTZ"}
 {"etf": "N", "exchange": "N", "name": "Nu Holdings Ltd. Class A Ordinary Shares", "test_issue": "N", "ticker": "NU"}
 {"etf": "Y", "exchange": "P", "name": "Nuveen Enhanced Yield U.S. Aggregate Bond ETF", "test_issue": "N", "ticker": "NUAG"}
 {"etf": "Y", "exchange": "P", "name": "Nuveen ESG U.S. Aggregate Bond ETF", "test_issue": "N", "ticker": "NUBD"}
@@ -6024,6 +6025,7 @@
 {"etf": "Y", "exchange": "P", "name": "Shelton Equity Premium Income ETF", "test_issue": "N", "ticker": "SEPI"}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Max Buffer ETF - September", "test_issue": "N", "ticker": "SEPM"}
 {"etf": "Y", "exchange": "Z", "name": "PGIM S&P 500 Buffer 12 ETF - September", "test_issue": "N", "ticker": "SEPP"}
+{"etf": "Y", "exchange": "P", "name": "Shelton Tactical Growth & Income ETF", "test_issue": "N", "ticker": "SEPQ"}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer10 Sep ETF", "test_issue": "N", "ticker": "SEPT"}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF", "test_issue": "N", "ticker": "SEPU"}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer20 Sep ETF", "test_issue": "N", "ticker": "SEPW"}
@@ -6377,7 +6379,7 @@
 {"etf": "Y", "exchange": "P", "name": "State Street Blackstone Senior Loan ETF", "test_issue": "N", "ticker": "SRLN"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Real Estate", "test_issue": "N", "ticker": "SRS"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraPro Short Russell2000", "test_issue": "N", "ticker": "SRTY"}
-{"etf": "N", "exchange": "N", "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "SRV"}
+{"etf": "N", "exchange": "N", "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "SRV"}
 {"etf": "Y", "exchange": "P", "name": "Pacer Data & Infrastructure Real Estate ETF", "test_issue": "N", "ticker": "SRVR"}
 {"etf": "N", "exchange": "A", "name": "SRX Global Inc. Common Stock", "test_issue": "N", "ticker": "SRXH"}
 {"etf": "N", "exchange": "N", "name": "SouthState Bank Corporation Common Stock", "test_issue": "N", "ticker": "SSB"}

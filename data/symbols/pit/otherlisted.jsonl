@@ -1293,9 +1293,9 @@
 {"etf": "N", "exchange": "N", "name": "Chegg, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CHGG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Choice Hotels International, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CHH", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Global X MSCI China Consumer Discretionary ETF", "provable_from": false, "test_issue": "N", "ticker": "CHIQ", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI$A", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI$B", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
+{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI$A", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
+{"etf": "N", "exchange": "N", "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "CHMI$B", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
 {"etf": "Y", "exchange": "Z", "name": "Chainlink ETF", "provable_from": false, "test_issue": "N", "ticker": "CHNL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "2x Chainlink ETF", "provable_from": false, "test_issue": "N", "ticker": "CHNU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "ChowChow Cloud International Holdings Limited Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CHOW", "valid_from": "2026-07-28", "valid_to": null}
@@ -1889,7 +1889,8 @@
 {"etf": "Y", "exchange": "P", "name": "Cullen Enhanced Equity Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DIVP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Guinness Atkinson Dividend Builder ETF", "provable_from": false, "test_issue": "N", "ticker": "DIVS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "N", "name": "Sound Equity Dividend Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DIVY", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "Y", "exchange": "P", "name": "Polen Dividend Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DIVZ", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Polen Dividend Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DIVZ", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
+{"etf": "Y", "exchange": "P", "name": "Pathfinder Quality Dividend ETF", "provable_from": true, "test_issue": "N", "ticker": "DIVZ", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Deep Buffer ETF - January", "provable_from": false, "test_issue": "N", "ticker": "DJAN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Invesco Dow Jones Industrial Average Dividend ETF", "provable_from": false, "test_issue": "N", "ticker": "DJD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Global X Dow 30 Covered Call ETF", "provable_from": false, "test_issue": "N", "ticker": "DJIA", "valid_from": "2026-07-28", "valid_to": null}
@@ -1952,6 +1953,7 @@
 {"etf": "Y", "exchange": "P", "name": "Virtus Duff & Phelps Real Estate Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DPRE", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily Regional Banks Bull 3X ETF", "provable_from": false, "test_issue": "N", "ticker": "DPST", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares", "provable_from": false, "test_issue": "N", "ticker": "DQ", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December", "provable_from": true, "test_issue": "N", "ticker": "DQDE", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - June", "provable_from": false, "test_issue": "N", "ticker": "DQJN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - September", "provable_from": true, "test_issue": "N", "ticker": "DQSE", "valid_from": "2026-09-21", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Draco Evolution AI ETF", "provable_from": false, "test_issue": "N", "ticker": "DRAI", "valid_from": "2026-07-28", "valid_to": null}
@@ -3585,7 +3587,8 @@
 {"etf": "Y", "exchange": "Z", "name": "Aptus International Enhanced Yield ETF", "provable_from": false, "test_issue": "N", "ticker": "IDUB", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "iShares International Select Dividend ETF", "provable_from": false, "test_issue": "N", "ticker": "IDV", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Amplify CWP International Enhanced Dividend Income ETF", "provable_from": false, "test_issue": "N", "ticker": "IDVO", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "Y", "exchange": "Z", "name": "Polen International Dividend Income Fund", "provable_from": false, "test_issue": "N", "ticker": "IDVZ", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "Z", "name": "Polen International Dividend Income Fund", "provable_from": false, "test_issue": "N", "ticker": "IDVZ", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
+{"etf": "Y", "exchange": "Z", "name": "Pathfinder International Quality Dividend ETF", "provable_from": true, "test_issue": "N", "ticker": "IDVZ", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "VanEck Indonesia Index ETF", "provable_from": false, "test_issue": "N", "ticker": "IDX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "iShares International Equity Factor Rotation Active ETF", "provable_from": false, "test_issue": "N", "ticker": "IDYN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Ivanhoe Electric Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "IE", "valid_from": "2026-07-28", "valid_to": null}
@@ -4659,6 +4662,8 @@
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "MITT$A", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "MITT$B", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share", "provable_from": false, "test_issue": "N", "ticker": "MITT$C", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock", "provable_from": true, "test_issue": "N", "ticker": "MITT$D", "valid_from": "2026-12-21", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock", "provable_from": true, "test_issue": "N", "ticker": "MITT$E", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "MFS Active International Value ETF", "provable_from": false, "test_issue": "N", "ticker": "MIVL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "MIY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Amplify Alternative Harvest ETF", "provable_from": false, "test_issue": "N", "ticker": "MJ", "valid_from": "2026-07-28", "valid_to": null}
@@ -5146,6 +5151,7 @@
 {"etf": "N", "exchange": "N", "name": "NetSTREIT Corp. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "NTST", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "WisdomTree U.S. Efficient Core Fund", "provable_from": false, "test_issue": "N", "ticker": "NTSX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Natuzzi, S.p.A.", "provable_from": false, "test_issue": "N", "ticker": "NTZ", "valid_from": "2026-07-28", "valid_to": "2026-08-27"}
+{"etf": "N", "exchange": "N", "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)", "provable_from": true, "test_issue": "N", "ticker": "NTZ", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Nu Holdings Ltd. Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "NU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Nuveen Enhanced Yield U.S. Aggregate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "NUAG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Nuveen ESG U.S. Aggregate Bond ETF", "provable_from": false, "test_issue": "N", "ticker": "NUBD", "valid_from": "2026-07-28", "valid_to": null}
@@ -6434,6 +6440,7 @@
 {"etf": "Y", "exchange": "P", "name": "Shelton Equity Premium Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SEPI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "FT Vest U.S. Equity Max Buffer ETF - September", "provable_from": false, "test_issue": "N", "ticker": "SEPM", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "PGIM S&P 500 Buffer 12 ETF - September", "provable_from": false, "test_issue": "N", "ticker": "SEPP", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Shelton Tactical Growth & Income ETF", "provable_from": true, "test_issue": "N", "ticker": "SEPQ", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer10 Sep ETF", "provable_from": false, "test_issue": "N", "ticker": "SEPT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF", "provable_from": false, "test_issue": "N", "ticker": "SEPU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer20 Sep ETF", "provable_from": false, "test_issue": "N", "ticker": "SEPW", "valid_from": "2026-07-28", "valid_to": null}
@@ -6815,7 +6822,8 @@
 {"etf": "Y", "exchange": "P", "name": "Calamos Antetokounmpo Global Sustainable Equities ETF", "provable_from": false, "test_issue": "N", "ticker": "SROI", "valid_from": "2026-07-28", "valid_to": "2026-11-23"}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraShort Real Estate", "provable_from": false, "test_issue": "N", "ticker": "SRS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares UltraPro Short Russell2000", "provable_from": false, "test_issue": "N", "ticker": "SRTY", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "SRV", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "SRV", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
+{"etf": "N", "exchange": "N", "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "SRV", "valid_from": "2026-12-21", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Pacer Data & Infrastructure Real Estate ETF", "provable_from": false, "test_issue": "N", "ticker": "SRVR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "SRX Global Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SRXH", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "SouthState Bank Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "SSB", "valid_from": "2026-07-28", "valid_to": null}
