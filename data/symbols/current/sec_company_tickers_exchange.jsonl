@@ -438,6 +438,7 @@
 {"cik": 74303, "exchange": "NYSE", "ticker": "OLN", "title": "OLIN Corp"}
 {"cik": 74818, "exchange": "OTC", "ticker": "ORBT", "title": "ORBIT INTERNATIONAL CORP"}
 {"cik": 75252, "exchange": "OTC", "ticker": "ACCH", "title": "ACCENDRA HEALTH INC/VA/"}
+{"cik": 75252, "exchange": "OTC", "ticker": "ACCHD", "title": "ACCENDRA HEALTH INC/VA/"}
 {"cik": 75288, "exchange": "NYSE", "ticker": "OXM", "title": "OXFORD INDUSTRIES INC"}
 {"cik": 75362, "exchange": "Nasdaq", "ticker": "PCAR", "title": "PACCAR INC"}
 {"cik": 75398, "exchange": "NYSE", "ticker": "PAI", "title": "Western Asset Investment Grade Income Fund Inc."}
@@ -863,7 +864,6 @@
 {"cik": 719245, "exchange": "OTC", "ticker": "WEBNF", "title": "WESTPAC BANKING CORP"}
 {"cik": 719402, "exchange": "Nasdaq", "ticker": "FXNC", "title": "FIRST NATIONAL CORP /VA/"}
 {"cik": 719413, "exchange": "NYSE", "ticker": "HL", "title": "HECLA MINING CO/DE/"}
-{"cik": 719413, "exchange": "NYSE", "ticker": "HL-PB", "title": "HECLA MINING CO/DE/"}
 {"cik": 719733, "exchange": "Nasdaq", "ticker": "KTCC", "title": "KEY TRONIC CORP"}
 {"cik": 719955, "exchange": "NYSE", "ticker": "WSM", "title": "WILLIAMS SONOMA INC"}
 {"cik": 720005, "exchange": "NYSE", "ticker": "RJF", "title": "RAYMOND JAMES FINANCIAL INC"}
@@ -1113,8 +1113,7 @@
 {"cik": 798287, "exchange": "Nasdaq", "ticker": "PAMT", "title": "PAMT CORP"}
 {"cik": 798354, "exchange": "Nasdaq", "ticker": "FISV", "title": "FISERV INC"}
 {"cik": 798359, "exchange": "NYSE", "ticker": "CSR", "title": "CENTERSPACE"}
-{"cik": 798528, "exchange": "Nasdaq", "ticker": "AOMC", "title": "ODYSSEY MARINE EXPLORATION INC"}
-{"cik": 798528, "exchange": "Nasdaq", "ticker": "OMEX", "title": "ODYSSEY MARINE EXPLORATION INC"}
+{"cik": 798528, "exchange": "Nasdaq", "ticker": "AOMC", "title": "American Ocean Minerals Corp"}
 {"cik": 798783, "exchange": "NYSE", "ticker": "UHT", "title": "UNIVERSAL HEALTH REALTY INCOME TRUST"}
 {"cik": 798941, "exchange": "Nasdaq", "ticker": "FCNCA", "title": "FIRST CITIZENS BANCSHARES INC /DE/"}
 {"cik": 798941, "exchange": "OTC", "ticker": "FCNCB", "title": "FIRST CITIZENS BANCSHARES INC /DE/"}
@@ -1566,6 +1565,7 @@
 {"cik": 888295, "exchange": "OTC", "ticker": "CREAY", "title": "CREATIVE TECHNOLOGY LTD"}
 {"cik": 888491, "exchange": "NYSE", "ticker": "OHI", "title": "OMEGA HEALTHCARE INVESTORS INC"}
 {"cik": 888721, "exchange": "Nasdaq", "ticker": "TRIB", "title": "TRINITY BIOTECH PLC"}
+{"cik": 888721, "exchange": "OTC", "ticker": "TRIBY", "title": "TRINITY BIOTECH PLC"}
 {"cik": 888746, "exchange": "NYSE", "ticker": "CCU", "title": "UNITED BREWERIES CO INC"}
 {"cik": 888981, "exchange": "OTC", "ticker": "NNUP", "title": "NOCOPI TECHNOLOGIES INC/MD/"}
 {"cik": 889132, "exchange": "NYSE", "ticker": "PKX", "title": "POSCO HOLDINGS INC."}
@@ -1683,7 +1683,7 @@
 {"cik": 899751, "exchange": "NYSE", "ticker": "TWI", "title": "TITAN INTERNATIONAL INC"}
 {"cik": 899923, "exchange": "Nasdaq", "ticker": "MYGN", "title": "MYRIAD GENETICS INC"}
 {"cik": 900075, "exchange": "Nasdaq", "ticker": "CPRT", "title": "COPART INC"}
-{"cik": 900391, "exchange": null, "ticker": "NTZ", "title": "NATUZZI S P A"}
+{"cik": 900391, "exchange": "NYSE", "ticker": "NTZ", "title": "NATUZZI S P A"}
 {"cik": 900422, "exchange": "NYSE", "ticker": "PMO", "title": "FRANKLIN MUNICIPAL OPPORTUNITIES TRUST"}
 {"cik": 901243, "exchange": "NYSE", "ticker": "MUA", "title": "BLACKROCK MUNIASSETS FUND, INC."}
 {"cik": 901491, "exchange": "Nasdaq", "ticker": "PZZA", "title": "PAPA JOHNS INTERNATIONAL INC"}
@@ -2154,7 +2154,7 @@
 {"cik": 1018963, "exchange": "NYSE", "ticker": "ATI", "title": "ATI INC"}
 {"cik": 1018979, "exchange": "Nasdaq", "ticker": "AMSF", "title": "AMERISAFE INC"}
 {"cik": 1019034, "exchange": "Nasdaq", "ticker": "BKYI", "title": "BIO KEY INTERNATIONAL INC"}
-{"cik": 1019742, "exchange": "OTC", "ticker": "BRKCF", "title": "BARKSDALE RESOURCES CORP."}
+{"cik": 1019742, "exchange": "OTC", "ticker": "BRKCD", "title": "BARKSDALE RESOURCES CORP."}
 {"cik": 1019849, "exchange": "NYSE", "ticker": "PAG", "title": "PENSKE AUTOMOTIVE GROUP, INC."}
 {"cik": 1020214, "exchange": "Nasdaq", "ticker": "CERS", "title": "CERUS CORP"}
 {"cik": 1020569, "exchange": "NYSE", "ticker": "IRM", "title": "IRON MOUNTAIN INC"}
@@ -2580,7 +2580,6 @@
 {"cik": 1086888, "exchange": "OTC", "ticker": "MNLCF", "title": "MANULIFE FINANCIAL CORP"}
 {"cik": 1086888, "exchange": "OTC", "ticker": "MNQFF", "title": "MANULIFE FINANCIAL CORP"}
 {"cik": 1086888, "exchange": "OTC", "ticker": "MNUFF", "title": "MANULIFE FINANCIAL CORP"}
-{"cik": 1086888, "exchange": "OTC", "ticker": "MNUPF", "title": "MANULIFE FINANCIAL CORP"}
 {"cik": 1087294, "exchange": "Nasdaq", "ticker": "CPIX", "title": "CUMBERLAND PHARMACEUTICALS INC"}
 {"cik": 1087456, "exchange": "OTC", "ticker": "UBOH", "title": "UNITED BANCSHARES INC/OH"}
 {"cik": 1087711, "exchange": "OTC", "ticker": "SNTUF", "title": "Santander UK plc"}
@@ -2643,7 +2642,7 @@
 {"cik": 1098151, "exchange": "Nasdaq", "ticker": "FDBC", "title": "FIDELITY D & D BANCORP INC"}
 {"cik": 1098462, "exchange": "OTC", "ticker": "MTLK", "title": "METALINK LTD"}
 {"cik": 1098482, "exchange": "OTC", "ticker": "INNI", "title": "Innovaro, Inc."}
-{"cik": 1098482, "exchange": "OTC", "ticker": "INNID", "title": "Innovaro, Inc."}
+{"cik": 1098482, "exchange": null, "ticker": "INNID", "title": "Innovaro, Inc."}
 {"cik": 1098972, "exchange": "Nasdaq", "ticker": "AGEN", "title": "AGENUS INC"}
 {"cik": 1099160, "exchange": "Nasdaq", "ticker": "BBGI", "title": "BEASLEY BROADCAST GROUP INC"}
 {"cik": 1099219, "exchange": "NYSE", "ticker": "MET", "title": "METLIFE INC"}
@@ -2715,14 +2714,7 @@
 {"cik": 1113423, "exchange": "OTC", "ticker": "CSCIF", "title": "COSCIENS Biopharma Inc."}
 {"cik": 1113809, "exchange": "NYSE", "ticker": "BBW", "title": "BUILD-A-BEAR WORKSHOP INC"}
 {"cik": 1114446, "exchange": "NYSE", "ticker": "AMUB", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "BDCX", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "BDCZ", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "CEFD", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "IFED", "title": "UBS AG"}
 {"cik": 1114446, "exchange": "NYSE", "ticker": "MLPB", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "MLPR", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "MVRL", "title": "UBS AG"}
-{"cik": 1114446, "exchange": "NYSE", "ticker": "UCIB", "title": "UBS AG"}
 {"cik": 1114448, "exchange": "NYSE", "ticker": "NVS", "title": "NOVARTIS AG"}
 {"cik": 1114448, "exchange": "OTC", "ticker": "NVSEF", "title": "NOVARTIS AG"}
 {"cik": 1114700, "exchange": "Nasdaq", "ticker": "GGAL", "title": "GRUPO FINANCIERO GALICIA SA"}
@@ -2842,6 +2834,7 @@
 {"cik": 1138476, "exchange": "OTC", "ticker": "PFHO", "title": "PACIFIC HEALTH CARE ORGANIZATION INC"}
 {"cik": 1138586, "exchange": "OTC", "ticker": "XCRT", "title": "Xcelerate, Inc."}
 {"cik": 1138723, "exchange": "Nasdaq", "ticker": "ARAY", "title": "ACCURAY INC"}
+{"cik": 1138724, "exchange": "OTC", "ticker": "GAHC", "title": "Global Arena Holding, Inc."}
 {"cik": 1139685, "exchange": "Nasdaq", "ticker": "AIDX", "title": "20/20 Biolabs, Inc."}
 {"cik": 1140022, "exchange": "OTC", "ticker": "AIVAF", "title": "AVIVA PLC"}
 {"cik": 1140022, "exchange": "OTC", "ticker": "AVVIY", "title": "AVIVA PLC"}
@@ -2922,7 +2915,6 @@
 {"cik": 1161728, "exchange": "Nasdaq", "ticker": "MGEE", "title": "MGE ENERGY INC"}
 {"cik": 1161814, "exchange": "OTC", "ticker": "KIQSF", "title": "KELSO TECHNOLOGIES INC"}
 {"cik": 1162027, "exchange": "NYSE", "ticker": "AFB", "title": "ALLIANCEBERNSTEIN NATIONAL MUNICIPAL INCOME FUND"}
-{"cik": 1162194, "exchange": "Nasdaq", "ticker": "LAB", "title": "TREELINE BIOSCIENCES, INC."}
 {"cik": 1162194, "exchange": "Nasdaq", "ticker": "TRLN", "title": "TREELINE BIOSCIENCES, INC."}
 {"cik": 1162896, "exchange": "Nasdaq", "ticker": "PROP", "title": "Prairie Operating Co."}
 {"cik": 1163165, "exchange": "NYSE", "ticker": "COP", "title": "CONOCOPHILLIPS"}
@@ -3706,7 +3698,6 @@
 {"cik": 1379400, "exchange": "NYSE", "ticker": "AOD", "title": "abrdn Total Dynamic Dividend Fund"}
 {"cik": 1379438, "exchange": "NYSE", "ticker": "EXG", "title": "Eaton Vance Tax-Managed Global Diversified Equity Income Fund"}
 {"cik": 1379785, "exchange": "NYSE", "ticker": "BBDC", "title": "Barings BDC, Inc."}
-{"cik": 1380106, "exchange": "Nasdaq", "ticker": "RPID", "title": "RAPID MICRO BIOSYSTEMS, INC."}
 {"cik": 1380936, "exchange": "NYSE", "ticker": "GOF", "title": "GUGGENHEIM STRATEGIC OPPORTUNITIES FUND"}
 {"cik": 1381074, "exchange": "OTC", "ticker": "RTCJF", "title": "Baijiayun Group Ltd"}
 {"cik": 1381197, "exchange": "Nasdaq", "ticker": "IBKR", "title": "Interactive Brokers Group, Inc."}
@@ -3802,6 +3793,7 @@
 {"cik": 1394638, "exchange": "OTC", "ticker": "DWAY", "title": "Driveitaway Holdings, Inc."}
 {"cik": 1394832, "exchange": "NYSE", "ticker": "ATS", "title": "ATS Corp /ATS"}
 {"cik": 1395005, "exchange": "OTC", "ticker": "BFCH", "title": "UNLOCKD, Inc."}
+{"cik": 1395005, "exchange": "OTC", "ticker": "BFCHD", "title": "UNLOCKD, Inc."}
 {"cik": 1395064, "exchange": "NYSE", "ticker": "TAK", "title": "TAKEDA PHARMACEUTICAL CO LTD"}
 {"cik": 1395064, "exchange": "OTC", "ticker": "TKPHF", "title": "TAKEDA PHARMACEUTICAL CO LTD"}
 {"cik": 1395213, "exchange": "NYSE", "ticker": "EDN", "title": "EDENOR"}
@@ -3834,7 +3826,7 @@
 {"cik": 1400891, "exchange": "OTC", "ticker": "IHETW", "title": "iHeartMedia, Inc."}
 {"cik": 1400891, "exchange": "Nasdaq", "ticker": "IHRT", "title": "iHeartMedia, Inc."}
 {"cik": 1400891, "exchange": "OTC", "ticker": "IHRTB", "title": "iHeartMedia, Inc."}
-{"cik": 1400897, "exchange": "NYSE", "ticker": "SRV", "title": "NXG Cushing Midstream Energy Fund"}
+{"cik": 1400897, "exchange": "NYSE", "ticker": "SRV", "title": "NXG Cushing Energy Infrastructure Fund"}
 {"cik": 1401040, "exchange": "Nasdaq", "ticker": "DMAC", "title": "DiaMedica Therapeutics Inc."}
 {"cik": 1401257, "exchange": "NYSE", "ticker": "FET", "title": "FORUM ENERGY TECHNOLOGIES, INC."}
 {"cik": 1401521, "exchange": "Nasdaq", "ticker": "ACIC", "title": "AMERICAN COASTAL INSURANCE Corp"}
@@ -4010,6 +4002,7 @@
 {"cik": 1423902, "exchange": "NYSE", "ticker": "WES", "title": "Western Midstream Partners, LP"}
 {"cik": 1424182, "exchange": "NYSE", "ticker": "BNL", "title": "Broadstone Net Lease, Inc."}
 {"cik": 1424657, "exchange": "OTC", "ticker": "CUEN", "title": "Cuentas Inc."}
+{"cik": 1424657, "exchange": "OTC", "ticker": "CUENW", "title": "Cuentas Inc."}
 {"cik": 1424768, "exchange": "OTC", "ticker": "VYCO", "title": "VYCOR MEDICAL INC"}
 {"cik": 1424864, "exchange": "OTC", "ticker": "RYES", "title": "Rise Gold Corp."}
 {"cik": 1424929, "exchange": "Nasdaq", "ticker": "FOXF", "title": "FOX FACTORY HOLDING CORP"}
@@ -4091,7 +4084,6 @@
 {"cik": 1437424, "exchange": "Nasdaq", "ticker": "POET", "title": "POET TECHNOLOGIES INC."}
 {"cik": 1437441, "exchange": "OTC", "ticker": "PIRBF", "title": "Piraeus Bank S.A."}
 {"cik": 1437462, "exchange": "OTC", "ticker": "GRKZF", "title": "Greek Organisation of Football Prognostics S.A."}
-{"cik": 1437476, "exchange": "OTC", "ticker": "GSFI", "title": "Green Stream Holdings Inc."}
 {"cik": 1437479, "exchange": "OTC", "ticker": "ENBP", "title": "ENB Financial Corp"}
 {"cik": 1437517, "exchange": "OTC", "ticker": "CLOQ", "title": "CYBERLOQ TECHNOLOGIES, INC."}
 {"cik": 1437578, "exchange": "NYSE", "ticker": "BFAM", "title": "BRIGHT HORIZONS FAMILY SOLUTIONS INC."}
@@ -4539,7 +4531,6 @@
 {"cik": 1503812, "exchange": "OTC", "ticker": "PRBRY", "title": "PREMIUM BRANDS HOLDINGS Corp"}
 {"cik": 1503812, "exchange": "OTC", "ticker": "PRBZF", "title": "PREMIUM BRANDS HOLDINGS Corp"}
 {"cik": 1504008, "exchange": "NYSE", "ticker": "BKU", "title": "BankUnited, Inc."}
-{"cik": 1504122, "exchange": "OTC", "ticker": "PBNNF", "title": "PT Bank Negara Indonesia (Persero) Tbk/ADR"}
 {"cik": 1504234, "exchange": "NYSE", "ticker": "BGX", "title": "Blackstone Long-Short Credit Income Fund"}
 {"cik": 1504379, "exchange": "Nasdaq", "ticker": "CSTE", "title": "Caesarstone Ltd."}
 {"cik": 1504461, "exchange": "NYSE", "ticker": "NGL", "title": "NGL Energy Partners LP"}
@@ -4618,6 +4609,8 @@
 {"cik": 1514281, "exchange": "NYSE", "ticker": "MITT-PA", "title": "TPG Mortgage Investment Trust, Inc."}
 {"cik": 1514281, "exchange": "NYSE", "ticker": "MITT-PB", "title": "TPG Mortgage Investment Trust, Inc."}
 {"cik": 1514281, "exchange": "NYSE", "ticker": "MITT-PC", "title": "TPG Mortgage Investment Trust, Inc."}
+{"cik": 1514281, "exchange": "NYSE", "ticker": "MITT-PD", "title": "TPG Mortgage Investment Trust, Inc."}
+{"cik": 1514281, "exchange": "NYSE", "ticker": "MITT-PE", "title": "TPG Mortgage Investment Trust, Inc."}
 {"cik": 1514416, "exchange": "Nasdaq", "ticker": "BAND", "title": "Bandwidth Inc."}
 {"cik": 1514490, "exchange": "NYSE", "ticker": "RGT", "title": "ROYCE GLOBAL TRUST, INC."}
 {"cik": 1514597, "exchange": "NYSE", "ticker": "FURY", "title": "FURY GOLD MINES LTD"}
@@ -4663,7 +4656,7 @@
 {"cik": 1518419, "exchange": "OTC", "ticker": "QTRHF", "title": "Quarterhill Inc."}
 {"cik": 1518461, "exchange": "Nasdaq", "ticker": "AMPG", "title": "AmpliTech Group, Inc."}
 {"cik": 1518557, "exchange": "NYSE", "ticker": "MMD", "title": "NYLIM MacKay DefinedTerm Muni Opportunities Fund"}
-{"cik": 1518561, "exchange": "OTC", "ticker": "EWGFF", "title": "Agrion International Ltd"}
+{"cik": 1518561, "exchange": "OTC", "ticker": "AGRNF", "title": "Agrion International Ltd"}
 {"cik": 1518621, "exchange": "NYSE", "ticker": "ORC", "title": "Orchid Island Capital, Inc."}
 {"cik": 1518715, "exchange": "Nasdaq", "ticker": "MCHB", "title": "Mechanics Bancorp"}
 {"cik": 1519061, "exchange": "OTC", "ticker": "TSEOQ", "title": "Trinseo PLC"}
@@ -5029,6 +5022,7 @@
 {"cik": 1569345, "exchange": "NYSE", "ticker": "CXM", "title": "Sprinklr, Inc."}
 {"cik": 1569650, "exchange": "Nasdaq", "ticker": "OZK", "title": "Bank OZK"}
 {"cik": 1569650, "exchange": "Nasdaq", "ticker": "OZKAP", "title": "Bank OZK"}
+{"cik": 1569744, "exchange": null, "ticker": "CNDR", "title": "ConsumerDirect, Inc"}
 {"cik": 1569963, "exchange": "OTC", "ticker": "LTGHF", "title": "Life Healthcare Group Holdings Limited/ADR"}
 {"cik": 1569963, "exchange": "OTC", "ticker": "LTGHY", "title": "Life Healthcare Group Holdings Limited/ADR"}
 {"cik": 1569964, "exchange": "OTC", "ticker": "PINXF", "title": "People's Insurance Co (Group) of China Limited/ADR"}
@@ -5259,7 +5253,7 @@
 {"cik": 1601712, "exchange": "NYSE", "ticker": "SYF-PB", "title": "Synchrony Financial"}
 {"cik": 1601830, "exchange": "Nasdaq", "ticker": "RXRX", "title": "RECURSION PHARMACEUTICALS, INC."}
 {"cik": 1601936, "exchange": "OTC", "ticker": "CYTOD", "title": "Altamira Therapeutics Ltd."}
-{"cik": 1601936, "exchange": "OTC", "ticker": "CYTOF", "title": "Altamira Therapeutics Ltd."}
+{"cik": 1601936, "exchange": null, "ticker": "CYTOF", "title": "Altamira Therapeutics Ltd."}
 {"cik": 1601992, "exchange": "OTC", "ticker": "SNPTF", "title": "Sunny Optical Technology (Group) Co Limited/ADR"}
 {"cik": 1601992, "exchange": "OTC", "ticker": "SOTGY", "title": "Sunny Optical Technology (Group) Co Limited/ADR"}
 {"cik": 1602409, "exchange": "OTC", "ticker": "BFLR", "title": "BLUEFLARE, INC."}
@@ -5835,6 +5829,7 @@
 {"cik": 1688126, "exchange": "OTC", "ticker": "CRCW", "title": "Crypto Co"}
 {"cik": 1688568, "exchange": "NYSE", "ticker": "DXC", "title": "DXC Technology Co"}
 {"cik": 1688757, "exchange": "Nasdaq", "ticker": "ESTA", "title": "ESTABLISHMENT LABS HOLDINGS INC."}
+{"cik": 1689084, "exchange": "OTC", "ticker": "QRON", "title": "Qrons Inc."}
 {"cik": 1689375, "exchange": "Nasdaq", "ticker": "TRDA", "title": "Entrada Therapeutics, Inc."}
 {"cik": 1689548, "exchange": "Nasdaq", "ticker": "PRAX", "title": "Praxis Precision Medicines, Inc."}
 {"cik": 1689796, "exchange": "NYSE", "ticker": "JBGS", "title": "JBG SMITH Properties"}
@@ -6300,6 +6295,7 @@
 {"cik": 1754226, "exchange": "Nasdaq", "ticker": "OBT", "title": "Orange County Bancorp, Inc. /DE/"}
 {"cik": 1754301, "exchange": "Nasdaq", "ticker": "FOX", "title": "Fox Corp"}
 {"cik": 1754301, "exchange": "Nasdaq", "ticker": "FOXA", "title": "Fox Corp"}
+{"cik": 1754323, "exchange": "OTC", "ticker": "XTKGD", "title": "X3 Holdings Co., Ltd."}
 {"cik": 1754323, "exchange": "OTC", "ticker": "XTKGF", "title": "X3 Holdings Co., Ltd."}
 {"cik": 1754581, "exchange": "Nasdaq", "ticker": "FUTU", "title": "Futu Holdings Ltd"}
 {"cik": 1754836, "exchange": "NYSE", "ticker": "EIC", "title": "Eagle Point Income Co"}
@@ -6335,7 +6331,7 @@
 {"cik": 1758530, "exchange": "Nasdaq", "ticker": "SY", "title": "So-Young International Inc."}
 {"cik": 1758699, "exchange": "OTC", "ticker": "TRSO", "title": "TRANSUITE.ORG INC."}
 {"cik": 1758730, "exchange": "Nasdaq", "ticker": "TW", "title": "Tradeweb Markets Inc."}
-{"cik": 1758766, "exchange": "NYSE", "ticker": "STEM", "title": "STEM, INC."}
+{"cik": 1758766, "exchange": "OTC", "ticker": "STEM", "title": "STEM, INC."}
 {"cik": 1759124, "exchange": "NYSE", "ticker": "IAUM", "title": "iShares Gold Trust Micro"}
 {"cik": 1759136, "exchange": "OTC", "ticker": "BHATF", "title": "Blue Hat Interactive Entertainment Technology"}
 {"cik": 1759138, "exchange": "Nasdaq", "ticker": "CABA", "title": "Cabaletta Bio, Inc."}
@@ -6692,7 +6688,6 @@
 {"cik": 1805526, "exchange": "OTC", "ticker": "DFUKF", "title": "DeFi Development Corp."}
 {"cik": 1805594, "exchange": "Nasdaq", "ticker": "JWEL", "title": "Jowell Global Ltd."}
 {"cik": 1805651, "exchange": "Nasdaq", "ticker": "MKTW", "title": "MARKETWISE, INC."}
-{"cik": 1805833, "exchange": null, "ticker": "SST", "title": "System1, Inc."}
 {"cik": 1805833, "exchange": "OTC", "ticker": "SSTO", "title": "System1, Inc."}
 {"cik": 1805833, "exchange": "OTC", "ticker": "SSTPW", "title": "System1, Inc."}
 {"cik": 1806310, "exchange": "Nasdaq", "ticker": "TSHA", "title": "Taysha Gene Therapies, Inc."}
@@ -6754,7 +6749,6 @@
 {"cik": 1811931, "exchange": "OTC", "ticker": "APGOF", "title": "Apollo Silver Corp"}
 {"cik": 1811935, "exchange": "Nasdaq", "ticker": "PTRN", "title": "Pattern Group Inc."}
 {"cik": 1811999, "exchange": "OTC", "ticker": "FMHS", "title": "FARMHOUSE, INC. /NV"}
-{"cik": 1812173, "exchange": null, "ticker": "RBOT", "title": "Vicarious Surgical Inc."}
 {"cik": 1812286, "exchange": null, "ticker": "VCRDX", "title": "Harrison Street Infrastructure Income Fund"}
 {"cik": 1812360, "exchange": "OTC", "ticker": "FOXO", "title": "FOXO TECHNOLOGIES INC."}
 {"cik": 1812360, "exchange": "OTC", "ticker": "FOXOW", "title": "FOXO TECHNOLOGIES INC."}
@@ -7475,12 +7469,12 @@
 {"cik": 1867102, "exchange": "OTC", "ticker": "EVAWF", "title": "Vertical Aerospace Ltd."}
 {"cik": 1867102, "exchange": "OTC", "ticker": "EVBWF", "title": "Vertical Aerospace Ltd."}
 {"cik": 1867102, "exchange": "NYSE", "ticker": "EVTL", "title": "Vertical Aerospace Ltd."}
-{"cik": 1867102, "exchange": "OTC", "ticker": "EVTWF", "title": "Vertical Aerospace Ltd."}
 {"cik": 1867729, "exchange": "Nasdaq", "ticker": "WRD", "title": "WeRide Inc."}
 {"cik": 1867729, "exchange": "OTC", "ticker": "WRDIF", "title": "WeRide Inc."}
 {"cik": 1867834, "exchange": "Nasdaq", "ticker": "BRAG", "title": "Bragg Gaming Group Inc."}
 {"cik": 1867949, "exchange": "Nasdaq", "ticker": "REFI", "title": "Chicago Atlantic Real Estate Finance, Inc."}
 {"cik": 1868050, "exchange": "OTC", "ticker": "CPCPD", "title": "CopperCorp Resources Inc."}
+{"cik": 1868050, "exchange": "OTC", "ticker": "CPCPF", "title": "CopperCorp Resources Inc."}
 {"cik": 1868159, "exchange": "Nasdaq", "ticker": "LINE", "title": "Lineage, Inc."}
 {"cik": 1868275, "exchange": "Nasdaq", "ticker": "CEG", "title": "Constellation Energy Corp"}
 {"cik": 1868279, "exchange": "Nasdaq", "ticker": "AVBP", "title": "ArriVent BioPharma, Inc."}
@@ -7498,7 +7492,6 @@
 {"cik": 1869467, "exchange": "Nasdaq", "ticker": "SVRN", "title": "SVRN, Inc."}
 {"cik": 1869666, "exchange": "OTC", "ticker": "HAPVY", "title": "Hapvida Participacoes e Investimentos S.A./ADR"}
 {"cik": 1869699, "exchange": "CBOE", "ticker": "TBIT", "title": "21Shares Bitcoin ETF"}
-{"cik": 1869974, "exchange": "OTC", "ticker": "OCEA", "title": "Ocean Biomedical, Inc."}
 {"cik": 1870144, "exchange": "Nasdaq", "ticker": "CDIO", "title": "Cardio Diagnostics Holdings, Inc."}
 {"cik": 1870144, "exchange": "Nasdaq", "ticker": "CDIOW", "title": "Cardio Diagnostics Holdings, Inc."}
 {"cik": 1870404, "exchange": "OTC", "ticker": "CERO", "title": "CERO THERAPEUTICS HOLDINGS, INC."}
@@ -7670,10 +7663,7 @@
 {"cik": 1890126, "exchange": "OTC", "ticker": "UNVGY", "title": "Universal Music Group N.V./ADR"}
 {"cik": 1890361, "exchange": "OTC", "ticker": "APCRF", "title": "ASPAC III Acquisition Corp."}
 {"cik": 1890361, "exchange": "OTC", "ticker": "APCUF", "title": "ASPAC III Acquisition Corp."}
-{"cik": 1890361, "exchange": "Nasdaq", "ticker": "ASPC", "title": "ASPAC III Acquisition Corp."}
 {"cik": 1890361, "exchange": "OTC", "ticker": "ASPCF", "title": "ASPAC III Acquisition Corp."}
-{"cik": 1890361, "exchange": "Nasdaq", "ticker": "ASPCR", "title": "ASPAC III Acquisition Corp."}
-{"cik": 1890361, "exchange": "Nasdaq", "ticker": "ASPCU", "title": "ASPAC III Acquisition Corp."}
 {"cik": 1891027, "exchange": "NYSE", "ticker": "MNTN", "title": "MNTN, Inc."}
 {"cik": 1891101, "exchange": "NYSE", "ticker": "BRCC", "title": "BRC Inc."}
 {"cik": 1891856, "exchange": "Nasdaq", "ticker": "GENK", "title": "GEN Restaurant Group, Inc."}
@@ -7977,7 +7967,6 @@
 {"cik": 1944712, "exchange": "Nasdaq", "ticker": "BIYA", "title": "Baiya International Group Inc."}
 {"cik": 1944885, "exchange": "Nasdaq", "ticker": "APLM", "title": "Apollomics Inc."}
 {"cik": 1944885, "exchange": "Nasdaq", "ticker": "APLMW", "title": "Apollomics Inc."}
-{"cik": 1944902, "exchange": "Nasdaq", "ticker": "OMH", "title": "Ohmyswift Ltd"}
 {"cik": 1944902, "exchange": "Nasdaq", "ticker": "OMSW", "title": "Ohmyswift Ltd"}
 {"cik": 1944955, "exchange": "OTC", "ticker": "GSKRF", "title": "FIRST NORDIC METALS CORP."}
 {"cik": 1945166, "exchange": "OTC", "ticker": "MECPF", "title": "MUSTANG ENERGY CORP."}
@@ -8093,7 +8082,6 @@
 {"cik": 1963088, "exchange": "OTC", "ticker": "ATCHW", "title": "AtlasClear Holdings, Inc."}
 {"cik": 1963439, "exchange": "Nasdaq", "ticker": "TURB", "title": "Turbo Energy, S.A."}
 {"cik": 1963685, "exchange": "Nasdaq", "ticker": "RR", "title": "RICHTECH ROBOTICS INC."}
-{"cik": 1964314, "exchange": "Nasdaq", "ticker": "JBDI", "title": "JBDI Holdings Ltd"}
 {"cik": 1964314, "exchange": "Nasdaq", "ticker": "ZYMX", "title": "JBDI Holdings Ltd"}
 {"cik": 1964333, "exchange": "Nasdaq", "ticker": "BHRB", "title": "Burke & Herbert Financial Services Corp."}
 {"cik": 1964504, "exchange": "NYSE", "ticker": "ARIS", "title": "Aris Mining Corp"}
@@ -8185,7 +8173,6 @@
 {"cik": 1976908, "exchange": "Nasdaq", "ticker": "JDZG", "title": "JIADE Ltd"}
 {"cik": 1976923, "exchange": "OTC", "ticker": "YQAI", "title": "YOUNEEQAI TECHNICAL SERVICES, INC."}
 {"cik": 1977102, "exchange": "NYSE", "ticker": "BIRK", "title": "Birkenstock Holding plc"}
-{"cik": 1977251, "exchange": null, "ticker": "SKUB", "title": "Skubbs Holdings Ltd"}
 {"cik": 1977837, "exchange": "OTC", "ticker": "USDW", "title": "MADE IN USA INC."}
 {"cik": 1977971, "exchange": "OTC", "ticker": "ALTUF", "title": "Altura Energy Corp."}
 {"cik": 1978057, "exchange": "Nasdaq", "ticker": "TWG", "title": "Top Wealth Group Holding Ltd"}
@@ -8198,7 +8185,6 @@
 {"cik": 1978528, "exchange": "OTC", "ticker": "QETAU", "title": "Quetta Acquisition Corp"}
 {"cik": 1978811, "exchange": "OTC", "ticker": "GOVB", "title": "Gouverneur Bancorp, Inc./MD/"}
 {"cik": 1978954, "exchange": "NYSE", "ticker": "TBBB", "title": "BBB FOODS INC"}
-{"cik": 1979005, "exchange": "Nasdaq", "ticker": "AFJK", "title": "Aimei Health Technology Co., Ltd."}
 {"cik": 1979005, "exchange": "OTC", "ticker": "AFJKF", "title": "Aimei Health Technology Co., Ltd."}
 {"cik": 1979005, "exchange": "OTC", "ticker": "AFJRF", "title": "Aimei Health Technology Co., Ltd."}
 {"cik": 1979005, "exchange": "OTC", "ticker": "AFJUF", "title": "Aimei Health Technology Co., Ltd."}
@@ -8533,7 +8519,6 @@
 {"cik": 2023730, "exchange": "Nasdaq", "ticker": "HDRN", "title": "Hadron Energy, Inc."}
 {"cik": 2023730, "exchange": "Nasdaq", "ticker": "HDRNW", "title": "Hadron Energy, Inc."}
 {"cik": 2023796, "exchange": "Nasdaq", "ticker": "FCHL", "title": "Fitness Champs Holdings Ltd"}
-{"cik": 2024114, "exchange": "Nasdaq", "ticker": "TGHL", "title": "GrowHub Ltd"}
 {"cik": 2024114, "exchange": "OTC", "ticker": "TGHLF", "title": "GrowHub Ltd"}
 {"cik": 2024203, "exchange": "Nasdaq", "ticker": "CAPN", "title": "Cayson Acquisition Corp"}
 {"cik": 2024203, "exchange": "Nasdaq", "ticker": "CAPNR", "title": "Cayson Acquisition Corp"}
@@ -8573,8 +8558,6 @@
 {"cik": 2026514, "exchange": "Nasdaq", "ticker": "NAMM", "title": "Namib Minerals"}
 {"cik": 2026514, "exchange": "Nasdaq", "ticker": "NAMMW", "title": "Namib Minerals"}
 {"cik": 2026767, "exchange": "Nasdaq", "ticker": "ALIS", "title": "Goodvision AI Holding Ltd"}
-{"cik": 2026767, "exchange": "Nasdaq", "ticker": "ALISR", "title": "Goodvision AI Holding Ltd"}
-{"cik": 2026767, "exchange": "Nasdaq", "ticker": "ALISU", "title": "Goodvision AI Holding Ltd"}
 {"cik": 2026767, "exchange": "Nasdaq", "ticker": "GVAI", "title": "Goodvision AI Holding Ltd"}
 {"cik": 2027037, "exchange": "OTC", "ticker": "GDGIF", "title": "Gemdale Gold, Inc"}
 {"cik": 2027160, "exchange": "NYSE", "ticker": "VNTG", "title": "Vantage Corp (Singapore)"}
@@ -9545,7 +9528,6 @@
 {"cik": 2088827, "exchange": "OTC", "ticker": "HRBAY", "title": "Horiba, Ltd./ADR"}
 {"cik": 2088827, "exchange": "OTC", "ticker": "HRIBF", "title": "Horiba, Ltd./ADR"}
 {"cik": 2088896, "exchange": "Nasdaq", "ticker": "XE", "title": "X-Energy, Inc."}
-{"cik": 2089160, "exchange": null, "ticker": "STNF", "title": "Santa Ana Global Enterprises, S.A."}
 {"cik": 2089271, "exchange": "Nasdaq", "ticker": "HONA", "title": "Honeywell Aerospace Inc."}
 {"cik": 2089283, "exchange": "Nasdaq", "ticker": "NUCL", "title": "Eagle Nuclear Energy Corp."}
 {"cik": 2089283, "exchange": "Nasdaq", "ticker": "NUCLW", "title": "Eagle Nuclear Energy Corp."}
@@ -9924,7 +9906,6 @@
 {"cik": 2111838, "exchange": "NYSE", "ticker": "HYAC-WT", "title": "Haymaker Acquisition Corp V"}
 {"cik": 2111846, "exchange": "Nasdaq", "ticker": "GYGY", "title": "Game Your Game Inc."}
 {"cik": 2111860, "exchange": "NYSE", "ticker": "XTND", "title": "Xtend AI Robotics, Inc."}
-{"cik": 2112446, "exchange": "Nasdaq", "ticker": "JATT", "title": "JATT II Acquisition Corp."}
 {"cik": 2112457, "exchange": "Nasdaq", "ticker": "AMAN", "title": "Amanat Acquisition Corp."}
 {"cik": 2112466, "exchange": null, "ticker": "SIAI", "title": "Silentium Ltd."}
 {"cik": 2113060, "exchange": "Nasdaq", "ticker": "IQMX", "title": "IQM Quantum Computers Oyj"}
@@ -10324,8 +10305,10 @@
 {"cik": 2164826, "exchange": "OTC", "ticker": "UBTRY", "title": "UBTECH ROBOTICS CORP LTD./ADR"}
 {"cik": 2166020, "exchange": "OTC", "ticker": "SZHOY", "title": "Suzhou Dongshan Precision Manufacturing Co., Ltd./ADR"}
 {"cik": 2166480, "exchange": null, "ticker": "FFRY", "title": "FrenchFry Holdings, Inc."}
+{"cik": 2166599, "exchange": "OTC", "ticker": "SEIKY", "title": "Seiko Group Corporation/ADR"}
 {"cik": 2167500, "exchange": "OTC", "ticker": "AREHY", "title": "ARE Holdings, Inc./ADR"}
 {"cik": 2168002, "exchange": "OTC", "ticker": "SNXTY", "title": "Socionext Inc./ADR"}
 {"cik": 2168002, "exchange": "OTC", "ticker": "SOCNF", "title": "Socionext Inc./ADR"}
+{"cik": 2168192, "exchange": "OTC", "ticker": "BPGLF", "title": "Black Pearl Group Ltd"}
 {"cik": 2168710, "exchange": "OTC", "ticker": "ATOHY", "title": "AUTOSTORE HOLDINGS LIMITED/ADR"}
 {"cik": 2168710, "exchange": "OTC", "ticker": "AUTSF", "title": "AUTOSTORE HOLDINGS LIMITED/ADR"}

@@ -27,6 +27,7 @@
 {"category": "G", "etf": "Y", "name": "Direxion Daily AAPL Bull 2X ETF", "provable_from": false, "test_issue": "N", "ticker": "AAPU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Aardvark Therapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AARD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Agassi Sports Entertainment Corp. - Common stock", "provable_from": true, "test_issue": "N", "ticker": "AASE", "valid_from": "2026-12-15", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Serapha Bio, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "AATD", "valid_from": "2026-12-22", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 4 ETF", "provable_from": false, "test_issue": "N", "ticker": "AAUB", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 5 ETF", "provable_from": true, "test_issue": "N", "ticker": "AAUD", "valid_from": "2026-11-20", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "AAUS", "valid_from": "2026-07-28", "valid_to": null}
@@ -121,7 +122,7 @@
 {"category": "Q", "etf": "N", "name": "Adaptive Biotechnologies Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ADPT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "ADARx Pharmaceuticals, Inc. - Common stock", "provable_from": true, "test_issue": "N", "ticker": "ADRX", "valid_from": "2026-09-26", "valid_to": null}
 {"category": "S", "etf": "N", "name": "ADS-TEC ENERGY PLC - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "ADSE", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "ADS-TEC ENERGY PLC - Warrant", "provable_from": false, "test_issue": "N", "ticker": "ADSEW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "ADS-TEC ENERGY PLC - Warrant", "provable_from": false, "test_issue": "N", "ticker": "ADSEW", "valid_from": "2026-07-28", "valid_to": "2026-12-22"}
 {"category": "Q", "etf": "N", "name": "Autodesk, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ADSK", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "ADTRAN Holdings, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ADTN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Aduro Clean Technologies Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ADUR", "valid_from": "2026-07-28", "valid_to": null}
@@ -832,7 +833,7 @@
 {"category": "S", "etf": "N", "name": "BranchOut Food Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BOF", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "BOK Financial Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BOKF", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Boundless Bio, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BOLD", "valid_from": "2026-07-28", "valid_to": "2026-12-21"}
-{"category": "Q", "etf": "N", "name": "Serapha Bio, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BOLD", "valid_from": "2026-12-21", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Serapha Bio, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "BOLD", "valid_from": "2026-12-21", "valid_to": "2026-12-22"}
 {"category": "S", "etf": "N", "name": "Bolt Biotherapeutics, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BOLT", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Bon Natural Life Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "BON", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "DMC Global Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BOOM", "valid_from": "2026-07-28", "valid_to": null}
@@ -1354,7 +1355,7 @@
 {"category": "S", "etf": "N", "name": "Creative Realities, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CREX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Freightos Limited - Ordinary shares", "provable_from": false, "test_issue": "N", "ticker": "CRGO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Freightos Limited - Warrants", "provable_from": false, "test_issue": "N", "ticker": "CRGOW", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Curis, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CRIS", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Curis, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CRIS", "valid_from": "2026-07-28", "valid_to": "2026-12-22"}
 {"category": "G", "etf": "N", "name": "CorMedix Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CRMD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long CRM Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "CRMG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Critical Metals Corp. - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "CRML", "valid_from": "2026-07-28", "valid_to": null}
@@ -1714,6 +1715,7 @@
 {"category": "S", "etf": "N", "name": "eGain Corporation - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EGAN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Eagle Bancorp, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "EGBN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "NestYield Visionary ETF", "provable_from": false, "test_issue": "N", "ticker": "EGGQ", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "G", "etf": "Y", "name": "NestYield Active Treasury Income ETF", "provable_from": true, "test_issue": "N", "ticker": "EGGZ", "valid_from": "2026-12-22", "valid_to": null}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - Class A ordinary shares", "provable_from": false, "test_issue": "N", "ticker": "EGHA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - rights", "provable_from": false, "test_issue": "N", "ticker": "EGHAR", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - Unit", "provable_from": false, "test_issue": "N", "ticker": "EGHAU", "valid_from": "2026-07-28", "valid_to": null}
@@ -1767,6 +1769,7 @@
 {"category": "S", "etf": "N", "name": "enGene Therapeutics Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "ENGN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "enGene Therapeutics Inc. - Warrants", "provable_from": false, "test_issue": "N", "ticker": "ENGNW", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Energys Group Limited - Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "ENGS", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "ENGY", "valid_from": "2026-12-22", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced Emerging Markets Active ETF", "provable_from": true, "test_issue": "N", "ticker": "ENHE", "valid_from": "2026-09-30", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced International Active ETF", "provable_from": false, "test_issue": "N", "ticker": "ENHI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced Large Cap Core Active ETF", "provable_from": false, "test_issue": "N", "ticker": "ENHU", "valid_from": "2026-07-28", "valid_to": null}
@@ -5973,7 +5976,7 @@
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long XPEV Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "XPEG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "XPEL, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XPEL", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Expion360 Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XPON", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
-{"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "XPON", "valid_from": "2026-08-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "XPON", "valid_from": "2026-08-28", "valid_to": "2026-12-22"}
 {"category": "G", "etf": "Y", "name": "KICK CPU Index ETF", "provable_from": true, "test_issue": "N", "ticker": "XPU", "valid_from": "2026-12-04", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "NEOS Boosted Nasdaq-100 High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "XQQI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "DENTSPLY SIRONA Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "XRAY", "valid_from": "2026-07-28", "valid_to": null}

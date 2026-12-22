@@ -24,6 +24,7 @@
 {"category": "G", "etf": "Y", "name": "Direxion Daily AAPL Bull 2X ETF", "test_issue": "N", "ticker": "AAPU"}
 {"category": "Q", "etf": "N", "name": "Aardvark Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "AARD"}
 {"category": "S", "etf": "N", "name": "Agassi Sports Entertainment Corp. - Common stock", "test_issue": "N", "ticker": "AASE"}
+{"category": "S", "etf": "N", "name": "Serapha Bio, Inc. - Common Stock", "test_issue": "N", "ticker": "AATD"}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 4 ETF", "test_issue": "N", "ticker": "AAUB"}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity 5 ETF", "test_issue": "N", "ticker": "AAUD"}
 {"category": "G", "etf": "Y", "name": "Alpha Architect US Equity ETF", "test_issue": "N", "ticker": "AAUS"}
@@ -114,7 +115,6 @@
 {"category": "Q", "etf": "N", "name": "Adaptive Biotechnologies Corporation - Common Stock", "test_issue": "N", "ticker": "ADPT"}
 {"category": "Q", "etf": "N", "name": "ADARx Pharmaceuticals, Inc. - Common stock", "test_issue": "N", "ticker": "ADRX"}
 {"category": "S", "etf": "N", "name": "ADS-TEC ENERGY PLC - Ordinary Shares", "test_issue": "N", "ticker": "ADSE"}
-{"category": "S", "etf": "N", "name": "ADS-TEC ENERGY PLC - Warrant", "test_issue": "N", "ticker": "ADSEW"}
 {"category": "Q", "etf": "N", "name": "Autodesk, Inc. - Common Stock", "test_issue": "N", "ticker": "ADSK"}
 {"category": "Q", "etf": "N", "name": "ADTRAN Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "ADTN"}
 {"category": "S", "etf": "N", "name": "Aduro Clean Technologies Inc. - Common Stock", "test_issue": "N", "ticker": "ADUR"}
@@ -756,7 +756,6 @@
 {"category": "G", "etf": "Y", "name": "Direxion Daily BA Bull 2X ETF", "test_issue": "N", "ticker": "BOEU"}
 {"category": "S", "etf": "N", "name": "BranchOut Food Inc. - Common Stock", "test_issue": "N", "ticker": "BOF"}
 {"category": "Q", "etf": "N", "name": "BOK Financial Corporation - Common Stock", "test_issue": "N", "ticker": "BOKF"}
-{"category": "Q", "etf": "N", "name": "Serapha Bio, Inc. - Common Stock", "test_issue": "N", "ticker": "BOLD"}
 {"category": "S", "etf": "N", "name": "Bolt Biotherapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "BOLT"}
 {"category": "S", "etf": "N", "name": "Bon Natural Life Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "BON"}
 {"category": "Q", "etf": "N", "name": "DMC Global Inc. - Common Stock", "test_issue": "N", "ticker": "BOOM"}
@@ -1244,7 +1243,6 @@
 {"category": "S", "etf": "N", "name": "Creative Realities, Inc. - Common Stock", "test_issue": "N", "ticker": "CREX"}
 {"category": "S", "etf": "N", "name": "Freightos Limited - Ordinary shares", "test_issue": "N", "ticker": "CRGO"}
 {"category": "S", "etf": "N", "name": "Freightos Limited - Warrants", "test_issue": "N", "ticker": "CRGOW"}
-{"category": "S", "etf": "N", "name": "Curis, Inc. - Common Stock", "test_issue": "N", "ticker": "CRIS"}
 {"category": "G", "etf": "N", "name": "CorMedix Inc. - Common Stock", "test_issue": "N", "ticker": "CRMD"}
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long CRM Daily ETF", "test_issue": "N", "ticker": "CRMG"}
 {"category": "G", "etf": "N", "name": "Critical Metals Corp. - Ordinary Shares", "test_issue": "N", "ticker": "CRML"}
@@ -1562,6 +1560,7 @@
 {"category": "S", "etf": "N", "name": "eGain Corporation - Common Stock", "test_issue": "N", "ticker": "EGAN"}
 {"category": "S", "etf": "N", "name": "Eagle Bancorp, Inc. - Common Stock", "test_issue": "N", "ticker": "EGBN"}
 {"category": "G", "etf": "Y", "name": "NestYield Visionary ETF", "test_issue": "N", "ticker": "EGGQ"}
+{"category": "G", "etf": "Y", "name": "NestYield Active Treasury Income ETF", "test_issue": "N", "ticker": "EGGZ"}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - Class A ordinary shares", "test_issue": "N", "ticker": "EGHA"}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - rights", "test_issue": "N", "ticker": "EGHAR"}
 {"category": "G", "etf": "N", "name": "EGH Acquisition Corp. - Unit", "test_issue": "N", "ticker": "EGHAU"}
@@ -1611,6 +1610,7 @@
 {"category": "S", "etf": "N", "name": "enGene Therapeutics Inc. - Common Stock", "test_issue": "N", "ticker": "ENGN"}
 {"category": "S", "etf": "N", "name": "enGene Therapeutics Inc. - Warrants", "test_issue": "N", "ticker": "ENGNW"}
 {"category": "S", "etf": "N", "name": "Energys Group Limited - Ordinary Shares", "test_issue": "N", "ticker": "ENGS"}
+{"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "test_issue": "N", "ticker": "ENGY"}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced Emerging Markets Active ETF", "test_issue": "N", "ticker": "ENHE"}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced International Active ETF", "test_issue": "N", "ticker": "ENHI"}
 {"category": "G", "etf": "Y", "name": "iShares Enhanced Large Cap Core Active ETF", "test_issue": "N", "ticker": "ENHU"}
@@ -5471,7 +5471,6 @@
 {"category": "Q", "etf": "N", "name": "XP Inc. - Class A Common Stock", "test_issue": "N", "ticker": "XP"}
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long XPEV Daily ETF", "test_issue": "N", "ticker": "XPEG"}
 {"category": "S", "etf": "N", "name": "XPEL, Inc. - Common Stock", "test_issue": "N", "ticker": "XPEL"}
-{"category": "S", "etf": "N", "name": "Expion Energy, Inc. - Common Stock", "test_issue": "N", "ticker": "XPON"}
 {"category": "G", "etf": "Y", "name": "KICK CPU Index ETF", "test_issue": "N", "ticker": "XPU"}
 {"category": "G", "etf": "Y", "name": "NEOS Boosted Nasdaq-100 High Income ETF", "test_issue": "N", "ticker": "XQQI"}
 {"category": "Q", "etf": "N", "name": "DENTSPLY SIRONA Inc. - Common Stock", "test_issue": "N", "ticker": "XRAY"}
