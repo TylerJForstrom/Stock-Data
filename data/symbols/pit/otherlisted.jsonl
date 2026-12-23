@@ -1350,7 +1350,7 @@
 {"etf": "N", "exchange": "N", "name": "Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "CLDT$A", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Cleveland-Cliffs Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CLF", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Clean Harbors, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CLH", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "Y", "exchange": "P", "name": "Climate Global - Climate Resilient REIT Index ETF", "provable_from": false, "test_issue": "N", "ticker": "CLIM", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Climate Global - Climate Resilient REIT Index ETF", "provable_from": false, "test_issue": "N", "ticker": "CLIM", "valid_from": "2026-07-28", "valid_to": "2026-12-23"}
 {"etf": "Y", "exchange": "P", "name": "Global X 1-3 Month T-Bill ETF", "provable_from": false, "test_issue": "N", "ticker": "CLIP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "ProShares Long Online/Short Stores ETF", "provable_from": false, "test_issue": "N", "ticker": "CLIX", "valid_from": "2026-07-28", "valid_to": "2026-10-13"}
 {"etf": "N", "exchange": "A", "name": "Cornerstone Strategic Investment Fund, Inc. Common Shares", "provable_from": false, "test_issue": "N", "ticker": "CLM", "valid_from": "2026-07-28", "valid_to": null}
@@ -2079,7 +2079,7 @@
 {"etf": "N", "exchange": "N", "name": "BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "ECAT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company Common Share of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "ECC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 6.75% Series D Preferred Stock", "provable_from": false, "test_issue": "N", "ticker": "ECC$D", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031", "provable_from": false, "test_issue": "N", "ticker": "ECCC", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031", "provable_from": false, "test_issue": "N", "ticker": "ECCC", "valid_from": "2026-07-28", "valid_to": "2026-12-23"}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 7.75% Notes due 2030", "provable_from": false, "test_issue": "N", "ticker": "ECCU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 5.375% Notes due 2029", "provable_from": false, "test_issue": "N", "ticker": "ECCV", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Ellsworth Growth and Income Fund Ltd.", "provable_from": false, "test_issue": "N", "ticker": "ECF", "valid_from": "2026-07-28", "valid_to": null}
@@ -5686,6 +5686,7 @@
 {"etf": "N", "exchange": "A", "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "POAS", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Power Buffer ETF - October", "provable_from": false, "test_issue": "N", "ticker": "POCT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long POET ETF", "provable_from": false, "test_issue": "N", "ticker": "POEL", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Quantify Quiver Political Capital ETF", "provable_from": true, "test_issue": "N", "ticker": "POLS", "valid_from": "2026-12-23", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "PRIMECAP Odyssey Discovery ETF", "provable_from": true, "test_issue": "N", "ticker": "POMG", "valid_from": "2026-10-21", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long PONY Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "PONX", "valid_from": "2026-07-28", "valid_to": "2026-10-21"}
 {"etf": "N", "exchange": "N", "name": "Portland General Electric Co Common Stock", "provable_from": false, "test_issue": "N", "ticker": "POR", "valid_from": "2026-07-28", "valid_to": null}
@@ -6791,12 +6792,14 @@
 {"etf": "N", "exchange": "N", "name": "Nuveen S&P 500 Dynamic Overwrite Fund", "provable_from": false, "test_issue": "N", "ticker": "SPXX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P 500 ETF Trust", "provable_from": false, "test_issue": "N", "ticker": "SPY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "Twin Oak Endure ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYA", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "State Street S&P 500 Laddered 10% Buffer ETF", "provable_from": true, "test_issue": "N", "ticker": "SPYB", "valid_from": "2026-12-23", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Simplify US Equity PLUS Convexity ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYC", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 High Dividend ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYD", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYG", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "NEOS S&P 500 Hedged Equity Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYH", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "NEOS S&P 500 High Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYM", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "State Street US Equity Premium Yield ETF", "provable_from": true, "test_issue": "N", "ticker": "SPYP", "valid_from": "2026-12-23", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Defiance S&P 500 Target Income ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYT", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "MAX S&P 500 4X Leveraged ETNs due October 30, 2043", "provable_from": false, "test_issue": "N", "ticker": "SPYU", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 Value ETF", "provable_from": false, "test_issue": "N", "ticker": "SPYV", "valid_from": "2026-07-28", "valid_to": null}
@@ -7176,10 +7179,12 @@
 {"etf": "Y", "exchange": "Z", "name": "Motley Fool Next Index ETF", "provable_from": false, "test_issue": "N", "ticker": "TMFX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "Z", "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF", "provable_from": false, "test_issue": "N", "ticker": "TMGN", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Toyota Motor Corporation ADRhedged", "provable_from": false, "test_issue": "N", "ticker": "TMH", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "TIME Korea Active ETF", "provable_from": true, "test_issue": "N", "ticker": "TMKR", "valid_from": "2026-12-23", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Tortoise MLP ETF", "provable_from": false, "test_issue": "N", "ticker": "TMLP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Thermo Fisher Scientific Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TMO", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Tompkins Financial Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TMP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Trilogy Metals Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "TMQ", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "TIME Nasdaq Active ETF", "provable_from": true, "test_issue": "N", "ticker": "TMQQ", "valid_from": "2026-12-23", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Thornburg Short Municipal Income ETF", "provable_from": true, "test_issue": "N", "ticker": "TMSD", "valid_from": "2026-12-22", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "T. Rowe Price Small-Mid Cap ETF", "provable_from": false, "test_issue": "N", "ticker": "TMSL", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Thornburg Municipal Income ETF", "provable_from": true, "test_issue": "N", "ticker": "TMUN", "valid_from": "2026-12-22", "valid_to": null}

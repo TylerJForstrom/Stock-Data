@@ -1262,7 +1262,6 @@
 {"etf": "N", "exchange": "N", "name": "Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest", "test_issue": "N", "ticker": "CLDT$A"}
 {"etf": "N", "exchange": "N", "name": "Cleveland-Cliffs Inc. Common Stock", "test_issue": "N", "ticker": "CLF"}
 {"etf": "N", "exchange": "N", "name": "Clean Harbors, Inc. Common Stock", "test_issue": "N", "ticker": "CLH"}
-{"etf": "Y", "exchange": "P", "name": "Climate Global - Climate Resilient REIT Index ETF", "test_issue": "N", "ticker": "CLIM"}
 {"etf": "Y", "exchange": "P", "name": "Global X 1-3 Month T-Bill ETF", "test_issue": "N", "ticker": "CLIP"}
 {"etf": "N", "exchange": "A", "name": "Cornerstone Strategic Investment Fund, Inc. Common Shares", "test_issue": "N", "ticker": "CLM"}
 {"etf": "Y", "exchange": "P", "name": "Common Shares of Beneficial Interest of Bitwise Chainlink ETF", "test_issue": "N", "ticker": "CLNK"}
@@ -1942,7 +1941,6 @@
 {"etf": "N", "exchange": "N", "name": "BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "ECAT"}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company Common Share of Beneficial Interest", "test_issue": "N", "ticker": "ECC"}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 6.75% Series D Preferred Stock", "test_issue": "N", "ticker": "ECC$D"}
-{"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031", "test_issue": "N", "ticker": "ECCC"}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 7.75% Notes due 2030", "test_issue": "N", "ticker": "ECCU"}
 {"etf": "N", "exchange": "N", "name": "Eagle Point Credit Company 5.375% Notes due 2029", "test_issue": "N", "ticker": "ECCV"}
 {"etf": "N", "exchange": "A", "name": "Ellsworth Growth and Income Fund Ltd.", "test_issue": "N", "ticker": "ECF"}
@@ -5306,6 +5304,7 @@
 {"etf": "N", "exchange": "A", "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares", "test_issue": "N", "ticker": "POAS"}
 {"etf": "Y", "exchange": "Z", "name": "Innovator U.S. Equity Power Buffer ETF - October", "test_issue": "N", "ticker": "POCT"}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long POET ETF", "test_issue": "N", "ticker": "POEL"}
+{"etf": "Y", "exchange": "P", "name": "Quantify Quiver Political Capital ETF", "test_issue": "N", "ticker": "POLS"}
 {"etf": "Y", "exchange": "P", "name": "PRIMECAP Odyssey Discovery ETF", "test_issue": "N", "ticker": "POMG"}
 {"etf": "N", "exchange": "N", "name": "Portland General Electric Co Common Stock", "test_issue": "N", "ticker": "POR"}
 {"etf": "N", "exchange": "N", "name": "Southport Acquisition Corp. II Class A Ordinary Shares", "test_issue": "N", "ticker": "PORT"}
@@ -6347,12 +6346,14 @@
 {"etf": "N", "exchange": "N", "name": "Nuveen S&P 500 Dynamic Overwrite Fund", "test_issue": "N", "ticker": "SPXX"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P 500 ETF Trust", "test_issue": "N", "ticker": "SPY"}
 {"etf": "Y", "exchange": "Z", "name": "Twin Oak Endure ETF", "test_issue": "N", "ticker": "SPYA"}
+{"etf": "Y", "exchange": "P", "name": "State Street S&P 500 Laddered 10% Buffer ETF", "test_issue": "N", "ticker": "SPYB"}
 {"etf": "Y", "exchange": "P", "name": "Simplify US Equity PLUS Convexity ETF", "test_issue": "N", "ticker": "SPYC"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 High Dividend ETF", "test_issue": "N", "ticker": "SPYD"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 Growth ETF", "test_issue": "N", "ticker": "SPYG"}
 {"etf": "Y", "exchange": "Z", "name": "NEOS S&P 500 Hedged Equity Income ETF", "test_issue": "N", "ticker": "SPYH"}
 {"etf": "Y", "exchange": "Z", "name": "NEOS S&P 500 High Income ETF", "test_issue": "N", "ticker": "SPYI"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 ETF", "test_issue": "N", "ticker": "SPYM"}
+{"etf": "Y", "exchange": "P", "name": "State Street US Equity Premium Yield ETF", "test_issue": "N", "ticker": "SPYP"}
 {"etf": "Y", "exchange": "P", "name": "Defiance S&P 500 Target Income ETF", "test_issue": "N", "ticker": "SPYT"}
 {"etf": "Y", "exchange": "P", "name": "MAX S&P 500 4X Leveraged ETNs due October 30, 2043", "test_issue": "N", "ticker": "SPYU"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Portfolio S&P 500 Value ETF", "test_issue": "N", "ticker": "SPYV"}
@@ -6688,10 +6689,12 @@
 {"etf": "Y", "exchange": "Z", "name": "Motley Fool Next Index ETF", "test_issue": "N", "ticker": "TMFX"}
 {"etf": "Y", "exchange": "Z", "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF", "test_issue": "N", "ticker": "TMGN"}
 {"etf": "Y", "exchange": "P", "name": "Toyota Motor Corporation ADRhedged", "test_issue": "N", "ticker": "TMH"}
+{"etf": "Y", "exchange": "P", "name": "TIME Korea Active ETF", "test_issue": "N", "ticker": "TMKR"}
 {"etf": "Y", "exchange": "P", "name": "Tortoise MLP ETF", "test_issue": "N", "ticker": "TMLP"}
 {"etf": "N", "exchange": "N", "name": "Thermo Fisher Scientific Inc Common Stock", "test_issue": "N", "ticker": "TMO"}
 {"etf": "N", "exchange": "A", "name": "Tompkins Financial Corporation Common Stock", "test_issue": "N", "ticker": "TMP"}
 {"etf": "N", "exchange": "A", "name": "Trilogy Metals Inc. Common Stock", "test_issue": "N", "ticker": "TMQ"}
+{"etf": "Y", "exchange": "P", "name": "TIME Nasdaq Active ETF", "test_issue": "N", "ticker": "TMQQ"}
 {"etf": "Y", "exchange": "P", "name": "Thornburg Short Municipal Income ETF", "test_issue": "N", "ticker": "TMSD"}
 {"etf": "Y", "exchange": "P", "name": "T. Rowe Price Small-Mid Cap ETF", "test_issue": "N", "ticker": "TMSL"}
 {"etf": "Y", "exchange": "P", "name": "Thornburg Municipal Income ETF", "test_issue": "N", "ticker": "TMUN"}
