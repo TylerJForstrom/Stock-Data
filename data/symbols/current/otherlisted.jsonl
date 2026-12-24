@@ -197,7 +197,7 @@
 {"etf": "N", "exchange": "N", "name": "AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share", "test_issue": "N", "ticker": "AIIA.R"}
 {"etf": "N", "exchange": "N", "name": "AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right", "test_issue": "N", "ticker": "AIIA.U"}
 {"etf": "N", "exchange": "A", "name": "AIM ImmunoTech Inc. Common Stock", "test_issue": "N", "ticker": "AIM"}
-{"etf": "N", "exchange": "N", "name": "Albany International Corporation Common Stock", "test_issue": "N", "ticker": "AIN"}
+{"etf": "N", "exchange": "N", "name": "Albany Innovative Materials, Inc. Class A Common Stock", "test_issue": "N", "ticker": "AIN"}
 {"etf": "Y", "exchange": "P", "name": "Allspring Income Plus ETF", "test_issue": "N", "ticker": "AINP"}
 {"etf": "Y", "exchange": "P", "name": "FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF", "test_issue": "N", "ticker": "AINT"}
 {"etf": "N", "exchange": "N", "name": "Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "AIO"}
@@ -274,13 +274,11 @@
 {"etf": "Y", "exchange": "P", "name": "American Beacon Aberdeen Municipal High Income ETF", "test_issue": "N", "ticker": "AMHI"}
 {"etf": "Y", "exchange": "Z", "name": "Direxion AMZN Defined Income Boost ETF", "test_issue": "N", "ticker": "AMIB"}
 {"etf": "Y", "exchange": "P", "name": "Alerian MLP Index ETN", "test_issue": "N", "ticker": "AMJB"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long AMKR ETF", "test_issue": "N", "ticker": "AMKL"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi AMKR 2x Daily ETF", "test_issue": "N", "ticker": "AMKX"}
 {"etf": "Y", "exchange": "P", "name": "Alerian MLP ETF", "test_issue": "N", "ticker": "AMLP"}
 {"etf": "Y", "exchange": "P", "name": "VistaShares Defense Supercycle ETF", "test_issue": "N", "ticker": "AMMO"}
 {"etf": "N", "exchange": "N", "name": "AMN Healthcare Services Inc", "test_issue": "N", "ticker": "AMN"}
 {"etf": "N", "exchange": "N", "name": "Ameriprise Financial, Inc. Common Stock", "test_issue": "N", "ticker": "AMP"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long AMPX ETF", "test_issue": "N", "ticker": "AMPU"}
 {"etf": "N", "exchange": "N", "name": "Amprius Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "AMPX"}
 {"etf": "N", "exchange": "N", "name": "Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share", "test_issue": "N", "ticker": "AMPX.W"}
 {"etf": "N", "exchange": "N", "name": "Amplify Energy Corp. Common Stock", "test_issue": "N", "ticker": "AMPY"}
@@ -441,7 +439,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long ASTS Daily ETF", "test_issue": "N", "ticker": "ASTG"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi ASTS 2x Daily ETF", "test_issue": "N", "ticker": "ASTT"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long ASTS Daily ETF", "test_issue": "N", "ticker": "ASTX"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long ASTS ETF", "test_issue": "N", "ticker": "ASTY"}
 {"etf": "N", "exchange": "N", "name": "ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ", "test_issue": "N", "ticker": "ASX"}
 {"etf": "Y", "exchange": "Z", "name": "Defiance Robotics Actuators ETF", "test_issue": "N", "ticker": "AT"}
 {"etf": "Y", "exchange": "P", "name": "REX Autocallable Income ETF", "test_issue": "N", "ticker": "ATCL"}
@@ -689,9 +686,8 @@
 {"etf": "Y", "exchange": "Z", "name": "BNY Mellon Emerging Markets Debt ETF", "test_issue": "N", "ticker": "BEMD"}
 {"etf": "N", "exchange": "N", "name": "Franklin Templeton, Inc. Common Stock", "test_issue": "N", "ticker": "BEN"}
 {"etf": "Y", "exchange": "P", "name": "Horizon Landmark ETF", "test_issue": "N", "ticker": "BENJ"}
-{"etf": "N", "exchange": "N", "name": "Brookfield Renewable Partners L.P. Limited Partnership Units", "test_issue": "N", "ticker": "BEP"}
-{"etf": "N", "exchange": "N", "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17", "test_issue": "N", "ticker": "BEP$A"}
-{"etf": "N", "exchange": "N", "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares", "test_issue": "N", "ticker": "BEPC"}
+{"etf": "N", "exchange": "N", "name": "Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares", "test_issue": "N", "ticker": "BEP"}
+{"etf": "N", "exchange": "N", "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17", "test_issue": "N", "ticker": "BEPF$A"}
 {"etf": "N", "exchange": "N", "name": "Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes", "test_issue": "N", "ticker": "BEPH"}
 {"etf": "N", "exchange": "N", "name": "Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes", "test_issue": "N", "ticker": "BEPI"}
 {"etf": "N", "exchange": "N", "name": "Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes", "test_issue": "N", "ticker": "BEPJ"}
@@ -1045,7 +1041,6 @@
 {"etf": "N", "exchange": "N", "name": "Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II", "test_issue": "N", "ticker": "C$R"}
 {"etf": "Y", "exchange": "P", "name": "First Trust AAA CMBS ETF", "test_issue": "N", "ticker": "CAAA"}
 {"etf": "N", "exchange": "N", "name": "Corporacion America Airports SA Common Shares", "test_issue": "N", "ticker": "CAAP"}
-{"etf": "N", "exchange": "N", "name": "Cable One, Inc. Common Stock", "test_issue": "N", "ticker": "CABO"}
 {"etf": "N", "exchange": "N", "name": "CACI International, Inc. Class A Common Stock", "test_issue": "N", "ticker": "CACI"}
 {"etf": "N", "exchange": "N", "name": "Morgan Stanley China A Share Fund Inc. Common Stock", "test_issue": "N", "ticker": "CAF"}
 {"etf": "Y", "exchange": "P", "name": "Congress Intermediate Bond ETF", "test_issue": "N", "ticker": "CAFX"}
@@ -4158,7 +4153,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Franklin International Low Volatility High Dividend Index ETF", "test_issue": "N", "ticker": "LVHI"}
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR S&P Leveraged Loan ETF", "test_issue": "N", "ticker": "LVLN"}
 {"etf": "N", "exchange": "N", "name": "Las Vegas Sands Corp. Common Stock", "test_issue": "N", "ticker": "LVS"}
-{"etf": "N", "exchange": "N", "name": "LiveWire Group, Inc. Common Stock", "test_issue": "N", "ticker": "LVWR"}
 {"etf": "N", "exchange": "N", "name": "Lamb Weston Holdings, Inc. Common Stock ", "test_issue": "N", "ticker": "LW"}
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long LWLG Daily ETF", "test_issue": "N", "ticker": "LWLX"}
 {"etf": "N", "exchange": "N", "name": "LSB Industries, Inc. Common Stock", "test_issue": "N", "ticker": "LXU"}
@@ -5008,7 +5002,6 @@
 {"etf": "Y", "exchange": "P", "name": "Harbor International Compounders ETF", "test_issue": "N", "ticker": "OSEA"}
 {"etf": "N", "exchange": "N", "name": "Octave Specialty Group, Inc. Common Stock", "test_issue": "N", "ticker": "OSG"}
 {"etf": "N", "exchange": "N", "name": "Oshkosh Corporation (Holding Company)Common Stock", "test_issue": "N", "ticker": "OSK"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long OSS ETF", "test_issue": "N", "ticker": "OSSL"}
 {"etf": "N", "exchange": "A", "name": "OS Therapies Incorporated Common Stock", "test_issue": "N", "ticker": "OSTX"}
 {"etf": "N", "exchange": "N", "name": "Starlink AI Acquisition Corporation Ordinary Shares", "test_issue": "N", "ticker": "OTAI"}
 {"etf": "N", "exchange": "N", "name": "Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share", "test_issue": "N", "ticker": "OTAI.R"}
@@ -5835,6 +5828,7 @@
 {"etf": "Y", "exchange": "P", "name": "State Street SPDR Dow Jones REIT ETF", "test_issue": "N", "ticker": "RWR"}
 {"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. Common Stock", "test_issue": "N", "ticker": "RWT"}
 {"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "RWT$A"}
+{"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "RWT$B"}
 {"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. 9.125% Senior Notes Due 2029", "test_issue": "N", "ticker": "RWTN"}
 {"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. 9.00% Senior Notes Due 2029", "test_issue": "N", "ticker": "RWTO"}
 {"etf": "N", "exchange": "N", "name": "Redwood Trust, Inc. 9.125% Senior Notes Due 2030", "test_issue": "N", "ticker": "RWTP"}
@@ -7087,7 +7081,6 @@
 {"etf": "Y", "exchange": "Z", "name": "US Vegan Climate ETF", "test_issue": "N", "ticker": "VEGN"}
 {"etf": "Y", "exchange": "Z", "name": "International Vegan Climate ETF", "test_issue": "N", "ticker": "VEGX"}
 {"etf": "N", "exchange": "N", "name": "Velocity Financial, Inc. Common Stock", "test_issue": "N", "ticker": "VEL"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long VELO ETF", "test_issue": "N", "ticker": "VELL"}
 {"etf": "Y", "exchange": "P", "name": "Virtus Emerging Markets Dividend ETF", "test_issue": "N", "ticker": "VEM"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Emerging Markets Bond Active ETF", "test_issue": "N", "ticker": "VEMB"}
 {"etf": "Y", "exchange": "P", "name": "Virtus Stone Harbor Emerging Markets High Yield Bond ETF", "test_issue": "N", "ticker": "VEMY"}
@@ -7393,7 +7386,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Corgi All World 2x Daily ETF", "test_issue": "N", "ticker": "WX"}
 {"etf": "Y", "exchange": "P", "name": "Teucrium 2x Daily Wheat ETF", "test_issue": "N", "ticker": "WXET"}
 {"etf": "N", "exchange": "N", "name": "Weyerhaeuser Company Common Stock", "test_issue": "N", "ticker": "WY"}
-{"etf": "Y", "exchange": "Z", "name": "Defiance Daily Target 2X Long WYFI ETF", "test_issue": "N", "ticker": "WYFL"}
 {"etf": "N", "exchange": "A", "name": "WidePoint Corporation Common Stock", "test_issue": "N", "ticker": "WYY"}
 {"etf": "Y", "exchange": "Z", "name": "Corgi AI Cybersecurity ETF", "test_issue": "N", "ticker": "XA"}
 {"etf": "Y", "exchange": "P", "name": "Eaton Vance Income Opportunities ETF", "test_issue": "N", "ticker": "XAGG"}

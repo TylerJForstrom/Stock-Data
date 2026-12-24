@@ -584,9 +584,6 @@
 {"category": "S", "etf": "N", "name": "California BanCorp - Common Stock", "test_issue": "N", "ticker": "BCAL"}
 {"category": "G", "etf": "N", "name": "Bicara Therapeutics Inc. - Common Stock", "test_issue": "N", "ticker": "BCAX"}
 {"category": "G", "etf": "N", "name": "BCB Bancorp, Inc. (NJ) - Common Stock", "test_issue": "N", "ticker": "BCBP"}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares", "test_issue": "N", "ticker": "BCCQ"}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Units", "test_issue": "N", "ticker": "BCCQU"}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Warrant", "test_issue": "N", "ticker": "BCCQW"}
 {"category": "S", "etf": "N", "name": "BioCardia, Inc. - Common Stock", "test_issue": "N", "ticker": "BCDA"}
 {"category": "G", "etf": "Y", "name": "Baron Financials ETF", "test_issue": "N", "ticker": "BCFN"}
 {"category": "G", "etf": "N", "name": "Binah Capital Group, Inc. - Common Stock", "test_issue": "N", "ticker": "BCG"}
@@ -775,7 +772,6 @@
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3", "test_issue": "N", "ticker": "BPYPN"}
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2", "test_issue": "N", "ticker": "BPYPO"}
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units", "test_issue": "N", "ticker": "BPYPP"}
-{"category": "Q", "etf": "N", "name": "Bragg Gaming Group Inc. - Common Shares", "test_issue": "N", "ticker": "BRAG"}
 {"category": "G", "etf": "N", "name": "Braiin Limited - Common Stock", "test_issue": "N", "ticker": "BRAI"}
 {"category": "S", "etf": "N", "name": "BRBI BR Partners S.A. - ADSs", "test_issue": "N", "ticker": "BRBI"}
 {"category": "G", "etf": "N", "name": "Black Rock Coffee Bar, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "BRCB"}
@@ -2619,6 +2615,9 @@
 {"category": "S", "etf": "N", "name": "iPower Inc. - Common Stock", "test_issue": "N", "ticker": "IPW"}
 {"category": "S", "etf": "N", "name": "Ideal Power Inc. - Common Stock", "test_issue": "N", "ticker": "IPWR"}
 {"category": "S", "etf": "N", "name": "IperionX Limited - American Depositary Share", "test_issue": "N", "ticker": "IPX"}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares", "test_issue": "N", "ticker": "IPXX"}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Units", "test_issue": "N", "ticker": "IPXXU"}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Warrant", "test_issue": "N", "ticker": "IPXXW"}
 {"category": "Q", "etf": "N", "name": "iQIYI, Inc. - American Depositary Shares", "test_issue": "N", "ticker": "IQ"}
 {"category": "G", "etf": "Y", "name": "Astoria International Quality Growth Kings ETF", "test_issue": "N", "ticker": "IQGR"}
 {"category": "Q", "etf": "N", "name": "IQM Quantum Computers Oyj - American Depositary Shares", "test_issue": "N", "ticker": "IQMX"}
@@ -3570,6 +3569,7 @@
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share", "test_issue": "N", "ticker": "OACC"}
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Unit", "test_issue": "N", "ticker": "OACCU"}
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Warrant", "test_issue": "N", "ticker": "OACCW"}
+{"category": "S", "etf": "N", "name": "Oak Hill Bio Inc. - Common Stock", "test_issue": "N", "ticker": "OAKH"}
 {"category": "G", "etf": "N", "name": "Oxley Bridge Acquisition Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "OBA"}
 {"category": "G", "etf": "N", "name": "Our Bond, Inc. - Common Stock", "test_issue": "N", "ticker": "OBAI"}
 {"category": "G", "etf": "N", "name": "Oxley Bridge Acquisition Limited - Unit", "test_issue": "N", "ticker": "OBAWU"}
@@ -4151,7 +4151,6 @@
 {"category": "G", "etf": "Y", "name": "Global X NASDAQ 100 Covered Call ETF", "test_issue": "N", "ticker": "QYLD"}
 {"category": "G", "etf": "Y", "name": "Global X Nasdaq 100 Covered Call & Growth ETF", "test_issue": "N", "ticker": "QYLG"}
 {"category": "G", "etf": "Y", "name": "SMI 3Fourteen REAL Asset Allocation ETF", "test_issue": "N", "ticker": "RAA"}
-{"category": "S", "etf": "N", "name": "Research Alliance Corporation III - Class A Ordinary Shares", "test_issue": "N", "ticker": "RACC"}
 {"category": "S", "etf": "N", "name": "Research Alliance Corporation IV - Class A Ordinary Shares", "test_issue": "N", "ticker": "RACD"}
 {"category": "S", "etf": "N", "name": "Research Alliance Corporation V - Ordinary Shares", "test_issue": "N", "ticker": "RACV"}
 {"category": "G", "etf": "Y", "name": "AB US Research Advanced ETF", "test_issue": "N", "ticker": "RADD"}

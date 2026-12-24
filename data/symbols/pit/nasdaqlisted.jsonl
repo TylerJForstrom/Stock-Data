@@ -642,9 +642,9 @@
 {"category": "G", "etf": "N", "name": "D. Boral ARC Acquisition I Corp. - Warrant", "provable_from": false, "test_issue": "N", "ticker": "BCARW", "valid_from": "2026-07-28", "valid_to": "2026-08-28"}
 {"category": "G", "etf": "N", "name": "Bicara Therapeutics Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCAX", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "BCB Bancorp, Inc. (NJ) - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCBP", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "BCCQ", "valid_from": "2026-08-04", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Units", "provable_from": false, "test_issue": "N", "ticker": "BCCQU", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Warrant", "provable_from": true, "test_issue": "N", "ticker": "BCCQW", "valid_from": "2026-08-04", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "BCCQ", "valid_from": "2026-08-04", "valid_to": "2026-12-24"}
+{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Units", "provable_from": false, "test_issue": "N", "ticker": "BCCQU", "valid_from": "2026-07-28", "valid_to": "2026-12-24"}
+{"category": "G", "etf": "N", "name": "Bleichroeder Acquisition Corp. III - Warrant", "provable_from": true, "test_issue": "N", "ticker": "BCCQW", "valid_from": "2026-08-04", "valid_to": "2026-12-24"}
 {"category": "S", "etf": "N", "name": "BioCardia, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCDA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Baron Financials ETF", "provable_from": false, "test_issue": "N", "ticker": "BCFN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Binah Capital Group, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BCG", "valid_from": "2026-07-28", "valid_to": null}
@@ -853,7 +853,7 @@
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3", "provable_from": false, "test_issue": "N", "ticker": "BPYPN", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2", "provable_from": false, "test_issue": "N", "ticker": "BPYPO", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units", "provable_from": false, "test_issue": "N", "ticker": "BPYPP", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "Q", "etf": "N", "name": "Bragg Gaming Group Inc. - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "BRAG", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "Q", "etf": "N", "name": "Bragg Gaming Group Inc. - Common Shares", "provable_from": false, "test_issue": "N", "ticker": "BRAG", "valid_from": "2026-07-28", "valid_to": "2026-12-24"}
 {"category": "G", "etf": "N", "name": "Braiin Limited - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BRAI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "BRBI BR Partners S.A. - ADSs", "provable_from": false, "test_issue": "N", "ticker": "BRBI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Black Rock Coffee Bar, Inc. - Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "BRCB", "valid_from": "2026-07-28", "valid_to": null}
@@ -2863,6 +2863,9 @@
 {"category": "G", "etf": "N", "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "IPXG", "valid_from": "2026-08-27", "valid_to": "2026-12-03"}
 {"category": "G", "etf": "N", "name": "Inection Point Acquisition Corp. VII  - Unit", "provable_from": true, "test_issue": "N", "ticker": "IPXGU", "valid_from": "2026-08-27", "valid_to": "2026-12-03"}
 {"category": "G", "etf": "N", "name": "Inection Point Acquisition Corp. VII  - Warrant", "provable_from": true, "test_issue": "N", "ticker": "IPXGW", "valid_from": "2026-08-27", "valid_to": "2026-12-03"}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "IPXX", "valid_from": "2026-12-24", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Units", "provable_from": true, "test_issue": "N", "ticker": "IPXXU", "valid_from": "2026-12-24", "valid_to": null}
+{"category": "G", "etf": "N", "name": "Inflection Point Mach X Bleichroeder Corp - Warrant", "provable_from": true, "test_issue": "N", "ticker": "IPXXW", "valid_from": "2026-12-24", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "iQIYI, Inc. - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "IQ", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Astoria International Quality Growth Kings ETF", "provable_from": true, "test_issue": "N", "ticker": "IQGR", "valid_from": "2026-09-17", "valid_to": null}
 {"category": "Q", "etf": "N", "name": "IQM Quantum Computers Oyj - American Depositary Shares", "provable_from": false, "test_issue": "N", "ticker": "IQMX", "valid_from": "2026-07-28", "valid_to": null}
@@ -3926,6 +3929,7 @@
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share", "provable_from": false, "test_issue": "N", "ticker": "OACC", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Unit", "provable_from": false, "test_issue": "N", "ticker": "OACCU", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Oaktree Acquisition Corp. III Life Sciences - Warrant", "provable_from": false, "test_issue": "N", "ticker": "OACCW", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Oak Hill Bio Inc. - Common Stock", "provable_from": true, "test_issue": "N", "ticker": "OAKH", "valid_from": "2026-12-24", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Oxley Bridge Acquisition Limited - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "OBA", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Our Bond, Inc. - Common Stock", "provable_from": false, "test_issue": "N", "ticker": "OBAI", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "N", "name": "Oxley Bridge Acquisition Limited - Unit", "provable_from": false, "test_issue": "N", "ticker": "OBAWU", "valid_from": "2026-07-28", "valid_to": null}
@@ -4550,7 +4554,7 @@
 {"category": "G", "etf": "Y", "name": "Global X NASDAQ 100 Covered Call ETF", "provable_from": false, "test_issue": "N", "ticker": "QYLD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "Global X Nasdaq 100 Covered Call & Growth ETF", "provable_from": false, "test_issue": "N", "ticker": "QYLG", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "SMI 3Fourteen REAL Asset Allocation ETF", "provable_from": false, "test_issue": "N", "ticker": "RAA", "valid_from": "2026-07-28", "valid_to": null}
-{"category": "S", "etf": "N", "name": "Research Alliance Corporation III - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "RACC", "valid_from": "2026-07-28", "valid_to": null}
+{"category": "S", "etf": "N", "name": "Research Alliance Corporation III - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "RACC", "valid_from": "2026-07-28", "valid_to": "2026-12-24"}
 {"category": "S", "etf": "N", "name": "Research Alliance Corporation IV - Class A Ordinary Shares", "provable_from": false, "test_issue": "N", "ticker": "RACD", "valid_from": "2026-07-28", "valid_to": null}
 {"category": "S", "etf": "N", "name": "Research Alliance Corporation V - Ordinary Shares", "provable_from": true, "test_issue": "N", "ticker": "RACV", "valid_from": "2026-12-03", "valid_to": null}
 {"category": "G", "etf": "Y", "name": "AB US Research Advanced ETF", "provable_from": true, "test_issue": "N", "ticker": "RADD", "valid_from": "2026-10-26", "valid_to": null}
