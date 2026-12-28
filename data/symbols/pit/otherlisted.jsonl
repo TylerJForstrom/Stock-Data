@@ -562,7 +562,8 @@
 {"etf": "N", "exchange": "N", "name": "Alliancebernstein Global High Income Fund", "provable_from": false, "test_issue": "N", "ticker": "AWF", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Armstrong World Industries Inc Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AWI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "American Water Works Company, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AWK", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "abrdn Global Premier Properties Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "AWP", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "abrdn Global Premier Properties Fund Common Shares of Beneficial Interest", "provable_from": false, "test_issue": "N", "ticker": "AWP", "valid_from": "2026-07-28", "valid_to": "2026-12-28"}
+{"etf": "N", "exchange": "N", "name": "Aberdeen World Property Fund Common Shares of Beneficial Interest", "provable_from": true, "test_issue": "N", "ticker": "AWP", "valid_from": "2026-12-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "American States Water Company Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AWR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "A", "name": "Avalon Holdings Corporation Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AWX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Axos Financial, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "AX", "valid_from": "2026-07-28", "valid_to": null}
@@ -1481,7 +1482,7 @@
 {"etf": "Y", "exchange": "Z", "name": "Tradr 2X Long CORZ Daily ETF", "provable_from": false, "test_issue": "N", "ticker": "COZX", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Canadian Pacific Kansas City Limited Common Shares", "provable_from": false, "test_issue": "N", "ticker": "CP", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Copa Holdings, S.A. Class A Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CPA", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "N", "exchange": "N", "name": "Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)", "provable_from": false, "test_issue": "N", "ticker": "CPAC", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "N", "exchange": "N", "name": "Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)", "provable_from": false, "test_issue": "N", "ticker": "CPAC", "valid_from": "2026-07-28", "valid_to": "2026-12-28"}
 {"etf": "Y", "exchange": "N", "name": "Counterpoint Quantitative Equity ETF", "provable_from": false, "test_issue": "N", "ticker": "CPAI", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "N", "exchange": "N", "name": "Corpay, Inc. Common Stock", "provable_from": false, "test_issue": "N", "ticker": "CPAY", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "United States Copper Index Fund ETV", "provable_from": false, "test_issue": "N", "ticker": "CPER", "valid_from": "2026-07-28", "valid_to": null}
@@ -1773,7 +1774,7 @@
 {"etf": "Y", "exchange": "Z", "name": "TrueShares Structured Outcome (December) ETF", "provable_from": false, "test_issue": "N", "ticker": "DECZ", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "First Trust Securitized Plus ETF", "provable_from": false, "test_issue": "N", "ticker": "DEED", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Xtrackers FTSE Developed ex US Multifactor ETF", "provable_from": false, "test_issue": "N", "ticker": "DEEF", "valid_from": "2026-07-28", "valid_to": null}
-{"etf": "Y", "exchange": "P", "name": "Acquirers Small and Micro Deep Value ETF", "provable_from": false, "test_issue": "N", "ticker": "DEEP", "valid_from": "2026-07-28", "valid_to": null}
+{"etf": "Y", "exchange": "P", "name": "Acquirers Small and Micro Deep Value ETF", "provable_from": false, "test_issue": "N", "ticker": "DEEP", "valid_from": "2026-07-28", "valid_to": "2026-12-28"}
 {"etf": "Y", "exchange": "P", "name": "Hashdex Bitcoin ETF", "provable_from": false, "test_issue": "N", "ticker": "DEFI", "valid_from": "2026-07-28", "valid_to": "2026-08-18"}
 {"etf": "Y", "exchange": "Z", "name": "Aptus Deferred Income ETF", "provable_from": false, "test_issue": "N", "ticker": "DEFR", "valid_from": "2026-07-28", "valid_to": null}
 {"etf": "Y", "exchange": "P", "name": "Dimensional Emerging Markets High Profitability ETF", "provable_from": false, "test_issue": "N", "ticker": "DEHP", "valid_from": "2026-07-28", "valid_to": null}
