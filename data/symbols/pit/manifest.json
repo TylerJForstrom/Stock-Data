@@ -3,37 +3,37 @@
   "event_ordering": "events are un-applied newest-first by (date, position in the append-only events.jsonl); two snapshot runs on one UTC day emit two same-date events for one identity key, and the second must be reversed first",
   "files": [
     {
-      "bytes": 1164982,
+      "bytes": 1166204,
       "name": "nasdaqlisted.jsonl",
-      "rows": 6111,
-      "sha256": "d555cde51a6e14227c15e9fda456f1c02fab36c96440c4ea29886f37661cd4ad"
+      "rows": 6117,
+      "sha256": "2ca6613d3abdee08831aa7f04e01681e71b8adb4df793c8b42d6bb1fb042b742"
     },
     {
-      "bytes": 1605278,
+      "bytes": 1606207,
       "name": "otherlisted.jsonl",
-      "rows": 8275,
-      "sha256": "2db39e3f37baec980f4f127789f2fae8425fef9cac60cd39d156ba275f386439"
+      "rows": 8280,
+      "sha256": "9586a41c9a57db40feb132333823082dbd2d5bcbbf244d0d4ca80d6f0bd937e9"
     },
     {
-      "bytes": 1770311,
+      "bytes": 1772991,
       "name": "sec_company_tickers.jsonl",
-      "rows": 12478,
-      "sha256": "b8f5f9d896c9194a490d009d750366320d62eb1b6c5c39b27c6569c15fb80c19"
+      "rows": 12495,
+      "sha256": "8e4250a8abf1d91bdd15d0aac47823fdc5f2b157a6c0220bc94ead93469ca5fc"
     },
     {
-      "bytes": 2103859,
+      "bytes": 2109416,
       "name": "sec_company_tickers_exchange.jsonl",
-      "rows": 12948,
-      "sha256": "3111f3d8a0f0d2c4810923c2abf6adfff924f0f499343ab26b3ad189a747eaae"
+      "rows": 12980,
+      "sha256": "a52bf3ad6a6d73eec6cd9c886dac88faa1844d9ecdad4811effd7e6b6da5034a"
     }
   ],
-  "generated_at_utc": "2026-12-28T17:43:34Z",
+  "generated_at_utc": "2026-12-29T15:45:20Z",
   "input_sha256": {
-    "data/symbols/current/nasdaqlisted.jsonl": "0110980647abb982f07f41015537a74c5b74bf75eb902b7dfcd2214aa724f747",
-    "data/symbols/current/otherlisted.jsonl": "7fe14bc804f6d68403dafd9215b676634f12555955a040421a6f4449610ae87c",
-    "data/symbols/current/sec_company_tickers.jsonl": "13e8a4a79cc204ae83aae08aa2656e7eb943fd4edff975c06d8bf01c34f0fba1",
-    "data/symbols/current/sec_company_tickers_exchange.jsonl": "7a44a32adfa397510df1af77f99318207e0c5e3d90cc832e5a37926ca4c9ef6b",
-    "data/symbols/events/events.jsonl": "41c659be469418d4b89052ca62f7f2209eacd07b9c7b1f1e7bfb6a69f6970892"
+    "data/symbols/current/nasdaqlisted.jsonl": "65f5c2658da641e1d0212eadd5b43950194b6c120dae89713f967dba0dcefa47",
+    "data/symbols/current/otherlisted.jsonl": "7d0ff16b71d5da058c2b5de2d8f30fc7deda18abc3946f01c70318147037ffd4",
+    "data/symbols/current/sec_company_tickers.jsonl": "e3bda11cb044e1f27a4eee73c78a59cb9a80437f801bba83819275f8eb61ac6a",
+    "data/symbols/current/sec_company_tickers_exchange.jsonl": "f7d2492412feed388e6c523743e86aceef2fe98f3a8ea8047a0e8fa16f2faa57",
+    "data/symbols/events/events.jsonl": "c091f6682e3b3513b7cff0f9776a37e3165f46077b513121385c745abf95fe7b"
   },
   "interval_semantics": "half-open: a row is the directory state for its identity key on every date D with valid_from <= D < valid_to; valid_to null means still current. Membership at asof = rows whose interval covers asof.",
   "license_note": "US-government public-domain source data (17 USC 105); derived work, freely redistributable.",

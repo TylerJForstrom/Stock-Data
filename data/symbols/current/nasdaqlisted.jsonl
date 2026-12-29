@@ -285,6 +285,7 @@
 {"category": "Q", "etf": "N", "name": "Applied Materials, Inc. - Common Stock", "test_issue": "N", "ticker": "AMAT"}
 {"category": "Q", "etf": "N", "name": "Ambarella, Inc. - Ordinary Shares", "test_issue": "N", "ticker": "AMBA"}
 {"category": "G", "etf": "N", "name": "Amber International Holding Limited - American Depositary Shares", "test_issue": "N", "ticker": "AMBR"}
+{"category": "Q", "etf": "N", "name": "Ambros Therapeutics, Inc.  - Common Stock", "test_issue": "N", "ticker": "AMBX"}
 {"category": "S", "etf": "N", "name": "AMC Robotics Corporation - Common Stock", "test_issue": "N", "ticker": "AMCI"}
 {"category": "Q", "etf": "N", "name": "AMC Global Media Inc. - Class A Common Stock", "test_issue": "N", "ticker": "AMCX"}
 {"category": "Q", "etf": "N", "name": "Advanced Micro Devices, Inc. - Common Stock", "test_issue": "N", "ticker": "AMD"}
@@ -1566,6 +1567,8 @@
 {"category": "S", "etf": "N", "name": "Euroholdings Ltd. - Common Stock", "test_issue": "N", "ticker": "EHLD"}
 {"category": "G", "etf": "Y", "name": "Even Herd Long Short ETF", "test_issue": "N", "ticker": "EHLS"}
 {"category": "Q", "etf": "N", "name": "eHealth, Inc. - Common Stock", "test_issue": "N", "ticker": "EHTH"}
+{"category": "G", "etf": "N", "name": "EigenQ Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "EIGQ"}
+{"category": "S", "etf": "N", "name": "EigenQ Holdings, Inc. - Warrants", "test_issue": "N", "ticker": "EIGQW"}
 {"category": "Q", "etf": "N", "name": "Eikon Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "EIKN"}
 {"category": "S", "etf": "N", "name": "E-Home Household Service Holdings Limited - Ordinary shares", "test_issue": "N", "ticker": "EJH"}
 {"category": "G", "etf": "Y", "name": "First Trust Nasdaq Lux Digital Health Solutions ETF", "test_issue": "N", "ticker": "EKG"}
@@ -1744,7 +1747,6 @@
 {"category": "Q", "etf": "N", "name": "First Business Financial Services, Inc. - Common Stock", "test_issue": "N", "ticker": "FBIZ"}
 {"category": "G", "etf": "Y", "name": "GraniteShares 2x Long META Daily ETF", "test_issue": "N", "ticker": "FBL"}
 {"category": "S", "etf": "N", "name": "FB Bancorp, Inc. - Common Stock", "test_issue": "N", "ticker": "FBLA"}
-{"category": "S", "etf": "N", "name": "FibroBiologics, Inc. - Common Stock", "test_issue": "N", "ticker": "FBLG"}
 {"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Class A ordinary shares", "test_issue": "N", "ticker": "FBLL"}
 {"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Units", "test_issue": "N", "ticker": "FBLLU"}
 {"category": "S", "etf": "N", "name": "Football Manager SPAC Inc. - Warrants", "test_issue": "N", "ticker": "FBLLW"}
@@ -2124,6 +2126,7 @@
 {"category": "Q", "etf": "N", "name": "Gaming and Leisure Properties, Inc. - Common Stock", "test_issue": "N", "ticker": "GLPI"}
 {"category": "Q", "etf": "N", "name": "Greenlight Reinsurance, Ltd. - Class A Ordinary Shares", "test_issue": "N", "ticker": "GLRE"}
 {"category": "S", "etf": "N", "name": "Greenwich LifeSciences, Inc. - Common stock", "test_issue": "N", "ticker": "GLSI"}
+{"category": "S", "etf": "N", "name": "GlobalTech Corporation - Common Stock", "test_issue": "N", "ticker": "GLTK"}
 {"category": "Q", "etf": "N", "name": "Monte Rosa Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "GLUE"}
 {"category": "G", "etf": "Y", "name": "Leverage Shares 2X Long GLW Daily ETF", "test_issue": "N", "ticker": "GLWG"}
 {"category": "S", "etf": "N", "name": "Galaxy Payroll Group Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "GLXG"}
@@ -2349,7 +2352,6 @@
 {"category": "G", "etf": "N", "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock", "test_issue": "N", "ticker": "HOVNP"}
 {"category": "S", "etf": "N", "name": "New Horizon Aircraft Ltd. - Class A Ordinary Shares", "test_issue": "N", "ticker": "HOVR"}
 {"category": "S", "etf": "N", "name": "New Horizon Aircraft Ltd. - Warrant", "test_issue": "N", "ticker": "HOVRW"}
-{"category": "S", "etf": "N", "name": "Werewolf Therapeutics, Inc. - Common Stock", "test_issue": "N", "ticker": "HOWL"}
 {"category": "G", "etf": "Y", "name": "GraniteShares YieldBOOST HOOD ETF", "test_issue": "N", "ticker": "HOYY"}
 {"category": "S", "etf": "N", "name": "Helport AI Limited - Ordinary Shares", "test_issue": "N", "ticker": "HPAI"}
 {"category": "S", "etf": "N", "name": "Helport AI Limited - Warrants", "test_issue": "N", "ticker": "HPAIW"}
@@ -2371,10 +2373,10 @@
 {"category": "Q", "etf": "N", "name": "Henry Schein, Inc. - Common Stock", "test_issue": "N", "ticker": "HSIC"}
 {"category": "Q", "etf": "N", "name": "Host Hotels & Resorts, Inc. - Common Stock", "test_issue": "N", "ticker": "HST"}
 {"category": "Q", "etf": "N", "name": "HealthStream, Inc. - Common Stock", "test_issue": "N", "ticker": "HSTM"}
-{"category": "S", "etf": "N", "name": "High-Trend International Group - Class A Ordinary Shares", "test_issue": "N", "ticker": "HTCO"}
 {"category": "S", "etf": "N", "name": "Heartcore Enterprises, Inc. - Common Stock", "test_issue": "N", "ticker": "HTCR"}
 {"category": "Q", "etf": "N", "name": "Heartflow, Inc. - Common Stock", "test_issue": "N", "ticker": "HTFL"}
 {"category": "Q", "etf": "N", "name": "H World Group Limited - American Depositary Shares", "test_issue": "N", "ticker": "HTHT"}
+{"category": "S", "etf": "N", "name": "High-Trend International Group - Class A Ordinary Shares", "test_issue": "N", "ticker": "HTI"}
 {"category": "Q", "etf": "N", "name": "Heartland Express, Inc. - Common Stock", "test_issue": "N", "ticker": "HTLD"}
 {"category": "S", "etf": "N", "name": "HomesToLife Ltd - Ordinary Shares", "test_issue": "N", "ticker": "HTLM"}
 {"category": "Q", "etf": "N", "name": "H2O America  - Common Stock", "test_issue": "N", "ticker": "HTO"}
@@ -4349,7 +4351,6 @@
 {"category": "G", "etf": "Y", "name": "Rainwater Equity ETF", "test_issue": "N", "ticker": "RW"}
 {"category": "Q", "etf": "N", "name": "Runway Growth Finance Corp. - Common Stock", "test_issue": "N", "ticker": "RWAY"}
 {"category": "Q", "etf": "N", "name": "Runway Growth Finance Corp. - 7.25% Notes due 2031", "test_issue": "N", "ticker": "RWAYI"}
-{"category": "Q", "etf": "N", "name": "Runway Growth Finance Corp. - 7.50% Notes due 2027", "test_issue": "N", "ticker": "RWAYL"}
 {"category": "Q", "etf": "N", "name": "Runway Growth Finance Corp. - 7.75% Notes Due 2031", "test_issue": "N", "ticker": "RWAYM"}
 {"category": "G", "etf": "Y", "name": "Rayliant NxtGen Multifactor International Equity ETF", "test_issue": "N", "ticker": "RWIN"}
 {"category": "Q", "etf": "N", "name": "Recursion Pharmaceuticals, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "RXRX"}
@@ -4537,7 +4538,7 @@
 {"category": "S", "etf": "N", "name": "SKYX Platforms Corp. - Common Stock", "test_issue": "N", "ticker": "SKYX"}
 {"category": "G", "etf": "Y", "name": "First Trust Cloud Computing ETF", "test_issue": "N", "ticker": "SKYY"}
 {"category": "Q", "etf": "N", "name": "Silicon Laboratories, Inc. - Common Stock", "test_issue": "N", "ticker": "SLAB"}
-{"category": "G", "etf": "N", "name": "SL Science Holding Limited - Ordinary Shares", "test_issue": "N", "ticker": "SLBT"}
+{"category": "G", "etf": "N", "name": "SL Science Holding Limited - Class A Ordinary Shares", "test_issue": "N", "ticker": "SLBT"}
 {"category": "Q", "etf": "N", "name": "Solid Biosciences Inc. - Common Stock", "test_issue": "N", "ticker": "SLDB"}
 {"category": "Q", "etf": "N", "name": "Slide Insurance Holdings, Inc. - Common Stock", "test_issue": "N", "ticker": "SLDE"}
 {"category": "Q", "etf": "N", "name": "Solid Power, Inc. - Class A Common Stock", "test_issue": "N", "ticker": "SLDP"}
@@ -4578,7 +4579,6 @@
 {"category": "S", "etf": "N", "name": "Smith Micro Software, Inc. - Common Stock", "test_issue": "N", "ticker": "SMSI"}
 {"category": "G", "etf": "Y", "name": "Defiance Daily Target 2x Short MSTR ETF", "test_issue": "N", "ticker": "SMST"}
 {"category": "Q", "etf": "N", "name": "Semtech Corporation - Common Stock", "test_issue": "N", "ticker": "SMTC"}
-{"category": "S", "etf": "N", "name": "Sanara MedTech Inc. - Common Stock", "test_issue": "N", "ticker": "SMTI"}
 {"category": "S", "etf": "N", "name": "SmartKem, Inc. - Common Stock", "test_issue": "N", "ticker": "SMTK"}
 {"category": "S", "etf": "N", "name": "SMX (Security Matters) Public Limited Company - Ordinary Shares", "test_issue": "N", "ticker": "SMX"}
 {"category": "S", "etf": "N", "name": "Solarmax Technology Inc. - Common Stock", "test_issue": "N", "ticker": "SMXT"}
@@ -4739,9 +4739,6 @@
 {"category": "G", "etf": "Y", "name": "iShares ESG Aware USD Corporate Bond ETF", "test_issue": "N", "ticker": "SUSC"}
 {"category": "G", "etf": "Y", "name": "iShares ESG MSCI USA Leaders ETF", "test_issue": "N", "ticker": "SUSL"}
 {"category": "Q", "etf": "N", "name": "Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)", "test_issue": "N", "ticker": "SVA"}
-{"category": "G", "etf": "N", "name": "Silicon Valley Acquisition Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "SVAQ"}
-{"category": "G", "etf": "N", "name": "Silicon Valley Acquisition Corp. - Units", "test_issue": "N", "ticker": "SVAQU"}
-{"category": "G", "etf": "N", "name": "Silicon Valley Acquisition Corp. - Warrants", "test_issue": "N", "ticker": "SVAQW"}
 {"category": "Q", "etf": "N", "name": "Service Properties Trust - Common Shares of Beneficial Interest", "test_issue": "N", "ticker": "SVC"}
 {"category": "G", "etf": "N", "name": "Stellar V Capital Corp. - Class A Ordinary Shares", "test_issue": "N", "ticker": "SVCC"}
 {"category": "G", "etf": "N", "name": "Stellar V Capital Corp. - Unit", "test_issue": "N", "ticker": "SVCCU"}
@@ -5270,7 +5267,6 @@
 {"category": "Q", "etf": "N", "name": "Varex Imaging Corporation - Common Stock", "test_issue": "N", "ticker": "VREX"}
 {"category": "G", "etf": "Y", "name": "Invesco Variable Rate Investment Grade ETF", "test_issue": "N", "ticker": "VRIG"}
 {"category": "G", "etf": "N", "name": "Vroom, Inc. - Common Stock", "test_issue": "N", "ticker": "VRM"}
-{"category": "Q", "etf": "N", "name": "Varonis Systems, Inc. - Common Stock", "test_issue": "N", "ticker": "VRNS"}
 {"category": "S", "etf": "N", "name": "Verra Mobility Corporation - Class A Common Stock", "test_issue": "N", "ticker": "VRRM"}
 {"category": "Q", "etf": "N", "name": "Versa Bancorp - Common Stock", "test_issue": "N", "ticker": "VRSA"}
 {"category": "Q", "etf": "N", "name": "Verisk Analytics, Inc. - Common Stock", "test_issue": "N", "ticker": "VRSK"}
