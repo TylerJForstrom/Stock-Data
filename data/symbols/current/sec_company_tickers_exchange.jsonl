@@ -1563,7 +1563,7 @@
 {"cik": 888295, "exchange": "OTC", "ticker": "CREAF", "title": "CREATIVE TECHNOLOGY LTD"}
 {"cik": 888295, "exchange": "OTC", "ticker": "CREAY", "title": "CREATIVE TECHNOLOGY LTD"}
 {"cik": 888491, "exchange": "NYSE", "ticker": "OHI", "title": "OMEGA HEALTHCARE INVESTORS INC"}
-{"cik": 888721, "exchange": "Nasdaq", "ticker": "TRIB", "title": "TRINITY BIOTECH PLC"}
+{"cik": 888721, "exchange": null, "ticker": "TRIB", "title": "TRINITY BIOTECH PLC"}
 {"cik": 888721, "exchange": "OTC", "ticker": "TRIBY", "title": "TRINITY BIOTECH PLC"}
 {"cik": 888746, "exchange": "NYSE", "ticker": "CCU", "title": "UNITED BREWERIES CO INC"}
 {"cik": 888981, "exchange": "OTC", "ticker": "NNUP", "title": "NOCOPI TECHNOLOGIES INC/MD/"}
@@ -1654,7 +1654,7 @@
 {"cik": 897322, "exchange": "Nasdaq", "ticker": "GILT", "title": "GILAT SATELLITE NETWORKS LTD"}
 {"cik": 897419, "exchange": "NYSE", "ticker": "NMT", "title": "NUVEEN MASSACHUSETTS QUALITY MUNICIPAL INCOME FUND"}
 {"cik": 897421, "exchange": "NYSE", "ticker": "NPV", "title": "NUVEEN VIRGINIA QUALITY MUNICIPAL INCOME FUND"}
-{"cik": 897448, "exchange": "Nasdaq", "ticker": "AMRN", "title": "AMARIN CORP PLCUK"}
+{"cik": 897448, "exchange": "Nasdaq", "ticker": "AMRN", "title": "AMARIN CORP PLC\\UK"}
 {"cik": 897723, "exchange": "Nasdaq", "ticker": "SANM", "title": "SANMINA CORP"}
 {"cik": 897802, "exchange": "NYSE", "ticker": "SPE", "title": "SPECIAL OPPORTUNITIES FUND, INC."}
 {"cik": 897802, "exchange": "NYSE", "ticker": "SPE-PC", "title": "SPECIAL OPPORTUNITIES FUND, INC."}
@@ -6508,6 +6508,7 @@
 {"cik": 1785476, "exchange": "OTC", "ticker": "TBXXF", "title": "King Copper Discovery Corp."}
 {"cik": 1785493, "exchange": "OTC", "ticker": "RHNO", "title": "RHINO BITCOIN INC."}
 {"cik": 1785494, "exchange": "OTC", "ticker": "WBQNL", "title": "Woodbridge Liquidation Trust"}
+{"cik": 1785530, "exchange": "Nasdaq", "ticker": "AMBX", "title": "Werewolf Therapeutics, Inc."}
 {"cik": 1785530, "exchange": "Nasdaq", "ticker": "HOWL", "title": "Werewolf Therapeutics, Inc."}
 {"cik": 1785566, "exchange": "Nasdaq", "ticker": "ZCMD", "title": "Zhongchao Inc."}
 {"cik": 1785680, "exchange": "Nasdaq", "ticker": "BVC", "title": "BitVentures Ltd"}
@@ -7923,7 +7924,7 @@
 {"cik": 1938046, "exchange": "Nasdaq", "ticker": "MGRX", "title": "MANGOCEUTICALS, INC."}
 {"cik": 1938109, "exchange": "NYSE", "ticker": "PTIV", "title": "Pineapple Financial Inc."}
 {"cik": 1938186, "exchange": "Nasdaq", "ticker": "JYD", "title": "Jayud Global Logistics Ltd"}
-{"cik": 1938338, "exchange": "OTC", "ticker": "GLTK", "title": "GlobalTech Corp"}
+{"cik": 1938338, "exchange": "Nasdaq", "ticker": "GLTK", "title": "GlobalTech Corp"}
 {"cik": 1938534, "exchange": "Nasdaq", "ticker": "FBGL", "title": "FBS Global Ltd"}
 {"cik": 1938569, "exchange": "OTC", "ticker": "PALX", "title": "Palomino Laboratories Inc."}
 {"cik": 1938571, "exchange": "OTC", "ticker": "APTN", "title": "ADAPTIN BIO, INC."}
@@ -7982,7 +7983,7 @@
 {"cik": 1948099, "exchange": "Nasdaq", "ticker": "MTEN", "title": "Mingteng International Corp Inc."}
 {"cik": 1948294, "exchange": "Nasdaq", "ticker": "NWGL", "title": "CL Workshop Group Ltd"}
 {"cik": 1948436, "exchange": "Nasdaq", "ticker": "JL", "title": "J-Long Group Ltd"}
-{"cik": 1948443, "exchange": "Nasdaq", "ticker": "ATTT", "title": "Atlas Trinity Tech Co., Ltd."}
+{"cik": 1948443, "exchange": "Nasdaq", "ticker": "ATTT", "title": "Atlas Trinity Tech Ltd"}
 {"cik": 1948455, "exchange": "Nasdaq", "ticker": "ISPR", "title": "Ispire Technology Inc."}
 {"cik": 1948697, "exchange": "Nasdaq", "ticker": "SPPL", "title": "SIMPPLE LTD."}
 {"cik": 1948864, "exchange": "NYSE", "ticker": "HOST", "title": "Host Digital Inc."}
@@ -9416,6 +9417,8 @@
 {"cik": 2085485, "exchange": "NYSE", "ticker": "TRAD", "title": "APEX Tech Acquisition Inc."}
 {"cik": 2085485, "exchange": "NYSE", "ticker": "TRAD-RI", "title": "APEX Tech Acquisition Inc."}
 {"cik": 2085485, "exchange": "NYSE", "ticker": "TRAD-UN", "title": "APEX Tech Acquisition Inc."}
+{"cik": 2085659, "exchange": "Nasdaq", "ticker": "EIGQ", "title": "EigenQ Holdings, Inc"}
+{"cik": 2085659, "exchange": "Nasdaq", "ticker": "EIGQW", "title": "EigenQ Holdings, Inc"}
 {"cik": 2085659, "exchange": "Nasdaq", "ticker": "SVAQ", "title": "EigenQ Holdings, Inc"}
 {"cik": 2085659, "exchange": "Nasdaq", "ticker": "SVAQU", "title": "EigenQ Holdings, Inc"}
 {"cik": 2085659, "exchange": "Nasdaq", "ticker": "SVAQW", "title": "EigenQ Holdings, Inc"}

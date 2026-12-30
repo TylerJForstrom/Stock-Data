@@ -5584,6 +5584,7 @@
 {"cik": 1785476, "exchange": "OTC", "provable_from": false, "ticker": "TBXXF", "title": "King Copper Discovery Corp.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1785493, "exchange": "OTC", "provable_from": false, "ticker": "RHNO", "title": "RHINO BITCOIN INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1785494, "exchange": "OTC", "provable_from": false, "ticker": "WBQNL", "title": "Woodbridge Liquidation Trust", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 1785530, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMBX", "title": "Werewolf Therapeutics, Inc.", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 1785530, "exchange": "Nasdaq", "provable_from": false, "ticker": "HOWL", "title": "Werewolf Therapeutics, Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1785566, "exchange": "Nasdaq", "provable_from": false, "ticker": "ZCMD", "title": "Zhongchao Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1785680, "exchange": "Nasdaq", "provable_from": false, "ticker": "BVC", "title": "BitVentures Ltd", "valid_from": "2026-07-28", "valid_to": null}
@@ -7594,7 +7595,8 @@
 {"cik": 1938338, "exchange": "OTC", "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-09-04", "valid_to": "2026-09-06"}
 {"cik": 1938338, "exchange": null, "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-09-06", "valid_to": "2026-09-10"}
 {"cik": 1938338, "exchange": null, "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-09-30", "valid_to": "2026-10-01"}
-{"cik": 1938338, "exchange": "OTC", "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-10-01", "valid_to": null}
+{"cik": 1938338, "exchange": "OTC", "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-10-01", "valid_to": "2026-12-30"}
+{"cik": 1938338, "exchange": "Nasdaq", "provable_from": true, "ticker": "GLTK", "title": "GlobalTech Corp", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 1938338, "exchange": "OTC", "provable_from": true, "ticker": "GLTKD", "title": "GlobalTech Corp", "valid_from": "2026-09-01", "valid_to": "2026-10-10"}
 {"cik": 1938338, "exchange": null, "provable_from": true, "ticker": "GLTKD", "title": "GlobalTech Corp", "valid_from": "2026-10-10", "valid_to": "2026-10-15"}
 {"cik": 1938534, "exchange": "Nasdaq", "provable_from": false, "ticker": "FBGL", "title": "FBS Global Ltd", "valid_from": "2026-07-28", "valid_to": null}
@@ -7672,7 +7674,8 @@
 {"cik": 1948294, "exchange": "Nasdaq", "provable_from": false, "ticker": "NWGL", "title": "CL Workshop Group Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1948436, "exchange": "Nasdaq", "provable_from": false, "ticker": "JL", "title": "J-Long Group Ltd", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1948443, "exchange": "Nasdaq", "provable_from": true, "ticker": "ATTT", "title": "Raytech Holding Ltd", "valid_from": "2026-09-12", "valid_to": "2026-10-21"}
-{"cik": 1948443, "exchange": "Nasdaq", "provable_from": true, "ticker": "ATTT", "title": "Atlas Trinity Tech Co., Ltd.", "valid_from": "2026-10-21", "valid_to": null}
+{"cik": 1948443, "exchange": "Nasdaq", "provable_from": true, "ticker": "ATTT", "title": "Atlas Trinity Tech Co., Ltd.", "valid_from": "2026-10-21", "valid_to": "2026-12-30"}
+{"cik": 1948443, "exchange": "Nasdaq", "provable_from": true, "ticker": "ATTT", "title": "Atlas Trinity Tech Ltd", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 1948443, "exchange": "Nasdaq", "provable_from": false, "ticker": "RAY", "title": "Raytech Holding Ltd", "valid_from": "2026-07-28", "valid_to": "2026-09-22"}
 {"cik": 1948455, "exchange": "Nasdaq", "provable_from": false, "ticker": "ISPR", "title": "Ispire Technology Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 1948697, "exchange": "Nasdaq", "provable_from": false, "ticker": "SPPL", "title": "SIMPPLE LTD.", "valid_from": "2026-07-28", "valid_to": null}
@@ -9544,6 +9547,8 @@
 {"cik": 2085485, "exchange": "NYSE", "provable_from": false, "ticker": "TRAD", "title": "APEX Tech Acquisition Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2085485, "exchange": "NYSE", "provable_from": false, "ticker": "TRAD-RI", "title": "APEX Tech Acquisition Inc.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 2085485, "exchange": "NYSE", "provable_from": false, "ticker": "TRAD-UN", "title": "APEX Tech Acquisition Inc.", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 2085659, "exchange": "Nasdaq", "provable_from": true, "ticker": "EIGQ", "title": "EigenQ Holdings, Inc", "valid_from": "2026-12-30", "valid_to": null}
+{"cik": 2085659, "exchange": "Nasdaq", "provable_from": true, "ticker": "EIGQW", "title": "EigenQ Holdings, Inc", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 2085659, "exchange": "Nasdaq", "provable_from": false, "ticker": "SVAQ", "title": "Silicon Valley Acquisition Corp.", "valid_from": "2026-07-28", "valid_to": "2026-12-29"}
 {"cik": 2085659, "exchange": "Nasdaq", "provable_from": true, "ticker": "SVAQ", "title": "EigenQ Holdings, Inc", "valid_from": "2026-12-29", "valid_to": null}
 {"cik": 2085659, "exchange": "Nasdaq", "provable_from": false, "ticker": "SVAQU", "title": "Silicon Valley Acquisition Corp.", "valid_from": "2026-07-28", "valid_to": "2026-12-29"}
@@ -12391,7 +12396,8 @@
 {"cik": 888295, "exchange": "OTC", "provable_from": true, "ticker": "CREAF", "title": "CREATIVE TECHNOLOGY LTD", "valid_from": "2026-10-10", "valid_to": null}
 {"cik": 888295, "exchange": "OTC", "provable_from": true, "ticker": "CREAY", "title": "CREATIVE TECHNOLOGY LTD", "valid_from": "2026-10-10", "valid_to": null}
 {"cik": 888491, "exchange": "NYSE", "provable_from": false, "ticker": "OHI", "title": "OMEGA HEALTHCARE INVESTORS INC", "valid_from": "2026-07-28", "valid_to": null}
-{"cik": 888721, "exchange": "Nasdaq", "provable_from": false, "ticker": "TRIB", "title": "TRINITY BIOTECH PLC", "valid_from": "2026-07-28", "valid_to": null}
+{"cik": 888721, "exchange": "Nasdaq", "provable_from": false, "ticker": "TRIB", "title": "TRINITY BIOTECH PLC", "valid_from": "2026-07-28", "valid_to": "2026-12-30"}
+{"cik": 888721, "exchange": null, "provable_from": true, "ticker": "TRIB", "title": "TRINITY BIOTECH PLC", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 888721, "exchange": "OTC", "provable_from": true, "ticker": "TRIBY", "title": "TRINITY BIOTECH PLC", "valid_from": "2026-12-22", "valid_to": null}
 {"cik": 888746, "exchange": "NYSE", "provable_from": false, "ticker": "CCU", "title": "UNITED BREWERIES CO INC", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 888981, "exchange": "OTC", "provable_from": false, "ticker": "NNUP", "title": "NOCOPI TECHNOLOGIES INC/MD/", "valid_from": "2026-07-28", "valid_to": null}
@@ -12504,7 +12510,8 @@
 {"cik": 897448, "exchange": "Nasdaq", "provable_from": false, "ticker": "AMRN", "title": "AMARIN CORP PLC\\UK", "valid_from": "2026-07-28", "valid_to": "2026-08-05"}
 {"cik": 897448, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMRN", "title": "AMARIN CORP PLCUK", "valid_from": "2026-08-05", "valid_to": "2026-08-09"}
 {"cik": 897448, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMRN", "title": "AMARIN CORP PLC\\UK", "valid_from": "2026-08-09", "valid_to": "2026-11-01"}
-{"cik": 897448, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMRN", "title": "AMARIN CORP PLCUK", "valid_from": "2026-11-01", "valid_to": null}
+{"cik": 897448, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMRN", "title": "AMARIN CORP PLCUK", "valid_from": "2026-11-01", "valid_to": "2026-12-30"}
+{"cik": 897448, "exchange": "Nasdaq", "provable_from": true, "ticker": "AMRN", "title": "AMARIN CORP PLC\\UK", "valid_from": "2026-12-30", "valid_to": null}
 {"cik": 897723, "exchange": "Nasdaq", "provable_from": false, "ticker": "SANM", "title": "SANMINA CORP", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 897802, "exchange": "NYSE", "provable_from": false, "ticker": "SPE", "title": "SPECIAL OPPORTUNITIES FUND, INC.", "valid_from": "2026-07-28", "valid_to": null}
 {"cik": 897802, "exchange": "NYSE", "provable_from": false, "ticker": "SPE-PC", "title": "SPECIAL OPPORTUNITIES FUND, INC.", "valid_from": "2026-07-28", "valid_to": null}
