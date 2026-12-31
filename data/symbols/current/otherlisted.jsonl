@@ -188,6 +188,7 @@
 {"etf": "Y", "exchange": "P", "name": "iShares Future AI Beneficiaries ETF", "test_issue": "N", "ticker": "AIBF"}
 {"etf": "Y", "exchange": "P", "name": "Defiance AI Infrastructure Bond ETF", "test_issue": "N", "ticker": "AIBN"}
 {"etf": "Y", "exchange": "P", "name": "Direxion Daily AI and Big Data Bull 2X ETF", "test_issue": "N", "ticker": "AIBU"}
+{"etf": "Y", "exchange": "P", "name": "Vident International Equity Strategy ETF", "test_issue": "N", "ticker": "AIDI"}
 {"etf": "Y", "exchange": "P", "name": "Defiance LLM Catalyst Momentum ETF", "test_issue": "N", "ticker": "AIED"}
 {"etf": "Y", "exchange": "P", "name": "Amplify AI Powered Equity ETF", "test_issue": "N", "ticker": "AIEQ"}
 {"etf": "N", "exchange": "N", "name": "American International Group, Inc. New Common Stock", "test_issue": "N", "ticker": "AIG"}
@@ -382,6 +383,7 @@
 {"etf": "Y", "exchange": "Z", "name": "ARK DIET Q3 Buffer ETF", "test_issue": "N", "ticker": "ARKE"}
 {"etf": "Y", "exchange": "Z", "name": "ARK Blockchain & Fintech Innovation ETF", "test_issue": "N", "ticker": "ARKF"}
 {"etf": "Y", "exchange": "Z", "name": "ARK Genomic Revolution ETF", "test_issue": "N", "ticker": "ARKG"}
+{"etf": "Y", "exchange": "Z", "name": "ARK Biotech Innovation ETF", "test_issue": "N", "ticker": "ARKH"}
 {"etf": "Y", "exchange": "Z", "name": "ARK DIET Q2 Buffer ETF", "test_issue": "N", "ticker": "ARKI"}
 {"etf": "Y", "exchange": "Z", "name": "ARK Innovation ETF", "test_issue": "N", "ticker": "ARKK"}
 {"etf": "Y", "exchange": "Z", "name": "ARK Autonomous Technology & Robotics ETF", "test_issue": "N", "ticker": "ARKQ"}
@@ -470,6 +472,8 @@
 {"etf": "Y", "exchange": "Z", "name": "AllianzIM U.S. Large Cap Buffer20 Aug ETF", "test_issue": "N", "ticker": "AUGW"}
 {"etf": "Y", "exchange": "Z", "name": "TrueShares Structured Outcome (August) ETF", "test_issue": "N", "ticker": "AUGZ"}
 {"etf": "N", "exchange": "N", "name": "Auna SA Class A Ordinary Shares", "test_issue": "N", "ticker": "AUNA"}
+{"etf": "Y", "exchange": "P", "name": "Vident U.S. Bond Strategy ETF", "test_issue": "N", "ticker": "AUSB"}
+{"etf": "Y", "exchange": "P", "name": "Vident U.S. Equity Strategy ETF", "test_issue": "N", "ticker": "AUSE"}
 {"etf": "Y", "exchange": "P", "name": "Global X Adaptive U.S. Factor ETF", "test_issue": "N", "ticker": "AUSF"}
 {"etf": "Y", "exchange": "P", "name": "Allspring Ultra Short Municipal ETF", "test_issue": "N", "ticker": "AUSM"}
 {"etf": "N", "exchange": "A", "name": "Austin Gold Corp. Common Shares", "test_issue": "N", "ticker": "AUST"}
@@ -4035,7 +4039,6 @@
 {"etf": "Y", "exchange": "P", "name": "YieldMax Crypto Industry & Tech Portfolio Option Income ETF", "test_issue": "N", "ticker": "LFGY"}
 {"etf": "N", "exchange": "N", "name": "Lument Finance Trust, Inc. Common Stock", "test_issue": "N", "ticker": "LFT"}
 {"etf": "N", "exchange": "N", "name": "Lument Finance Trust, Inc. 7.875% Series A Cumulative Redeemable Preferred Stock", "test_issue": "N", "ticker": "LFT$A"}
-{"etf": "N", "exchange": "A", "name": "Legacy Education Inc. Common Stock", "test_issue": "N", "ticker": "LGCY"}
 {"etf": "Y", "exchange": "P", "name": "Intech S&P Large Cap Diversified Alpha ETF", "test_issue": "N", "ticker": "LGDX"}
 {"etf": "Y", "exchange": "P", "name": "HCM Defender 500 Index ETF", "test_issue": "N", "ticker": "LGH"}
 {"etf": "N", "exchange": "N", "name": "Lazard Global Total Return and Income Fund Common Stock", "test_issue": "N", "ticker": "LGI"}
@@ -4781,7 +4784,6 @@
 {"etf": "N", "exchange": "A", "name": "NorthStar Earth & Space Enterprises, Inc. Common Shares", "test_issue": "N", "ticker": "NSTR"}
 {"etf": "N", "exchange": "A", "name": "NorthStar Earth & Space Enterprises, Inc. Warrants", "test_issue": "N", "ticker": "NSTR.W"}
 {"etf": "N", "exchange": "N", "name": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares", "test_issue": "N", "ticker": "NTB"}
-{"etf": "Y", "exchange": "P", "name": "ALPS N10 Growth Momentum & Profitability ETF", "test_issue": "N", "ticker": "NTEN"}
 {"etf": "N", "exchange": "N", "name": "Nth Cycle Holdings, Inc. Common Stock", "test_issue": "N", "ticker": "NTH"}
 {"etf": "N", "exchange": "N", "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50", "test_issue": "N", "ticker": "NTH.W"}
 {"etf": "N", "exchange": "A", "name": "Network-1 Technologies, Inc. Common Stock", "test_issue": "N", "ticker": "NTIP"}
@@ -7055,7 +7057,6 @@
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Small-Cap ETF", "test_issue": "N", "ticker": "VB"}
 {"etf": "N", "exchange": "N", "name": "Invesco Bond Fund Common Stock", "test_issue": "N", "ticker": "VBF"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Small-Cap Growth ETF", "test_issue": "N", "ticker": "VBK"}
-{"etf": "Y", "exchange": "P", "name": "Vident U.S. Bond Strategy ETF", "test_issue": "N", "ticker": "VBND"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Small-Cap Value ETF", "test_issue": "N", "ticker": "VBR"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard ESG U.S. Corporate Bond ETF", "test_issue": "N", "ticker": "VCEB"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard U.S. High-Yield Corporate Bond Index ETF", "test_issue": "N", "ticker": "VCHY"}
@@ -7115,7 +7116,6 @@
 {"etf": "Y", "exchange": "Z", "name": "Leverage Shares 2X Long VIAV Daily ETF", "test_issue": "N", "ticker": "VIAG"}
 {"etf": "N", "exchange": "N", "name": "VICI Properties Inc. Common Stock", "test_issue": "N", "ticker": "VICI"}
 {"etf": "N", "exchange": "A", "name": "VIDA Global Inc. Class A Common Stock", "test_issue": "N", "ticker": "VIDA"}
-{"etf": "Y", "exchange": "P", "name": "Vident International Equity Strategy ETF", "test_issue": "N", "ticker": "VIDI"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard Div Appreciation ETF", "test_issue": "N", "ticker": "VIG"}
 {"etf": "N", "exchange": "N", "name": "Viking Acquisition Corp. II Class A Ordinary Shares", "test_issue": "N", "ticker": "VII"}
 {"etf": "N", "exchange": "N", "name": "Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one Warrant", "test_issue": "N", "ticker": "VII.U"}
@@ -7216,7 +7216,6 @@
 {"etf": "Y", "exchange": "P", "name": "Vanguard Morningstar Growth ETF", "test_issue": "N", "ticker": "VUG"}
 {"etf": "Y", "exchange": "P", "name": "Virtus US Dividend ETF", "test_issue": "N", "ticker": "VUS"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Ultra-Short Bond ETF", "test_issue": "N", "ticker": "VUSB"}
-{"etf": "Y", "exchange": "P", "name": "Vident U.S. Equity Strategy ETF", "test_issue": "N", "ticker": "VUSE"}
 {"etf": "Y", "exchange": "Z", "name": "Vanguard Wellington U.S. Growth Active ETF", "test_issue": "N", "ticker": "VUSG"}
 {"etf": "Y", "exchange": "P", "name": "Voya Ultra Short Income ETF", "test_issue": "N", "ticker": "VUSI"}
 {"etf": "Y", "exchange": "P", "name": "Vanguard U.S. Small-Mid Cap Active ETF", "test_issue": "N", "ticker": "VUSM"}
