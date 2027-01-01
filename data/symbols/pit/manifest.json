@@ -15,25 +15,25 @@
       "sha256": "79c420db636d808551849b36e3fad8cd3dc27acaccc6c62e68eb15dc3e6a20bb"
     },
     {
-      "bytes": 1776452,
+      "bytes": 1785219,
       "name": "sec_company_tickers.jsonl",
-      "rows": 12519,
-      "sha256": "45e8d953ba569bf699e9a12e79ae2def260d2a8bfeb20ae19f7b6466b0631e5b"
+      "rows": 12528,
+      "sha256": "fb066bba9ddcc24ad1906ed5d679695e19718fab2d11aefbad3d277c92806928"
     },
     {
-      "bytes": 2113677,
+      "bytes": 2123284,
       "name": "sec_company_tickers_exchange.jsonl",
-      "rows": 13006,
-      "sha256": "b400ac3860aaaf08def830bb9c975b94ba462bf32f1fcb0ed6ca2bcf84946603"
+      "rows": 13019,
+      "sha256": "560fe03b0e1bd906206c4dab3920fcb93a7c397f12b78f8f5aeb64f5a0544584"
     }
   ],
-  "generated_at_utc": "2026-12-31T15:15:28Z",
+  "generated_at_utc": "2027-01-01T15:47:50Z",
   "input_sha256": {
     "data/symbols/current/nasdaqlisted.jsonl": "b1882d1fb62b0ed86654a657f552cea7103b5f7e790cb8c0befea6ca42293a98",
     "data/symbols/current/otherlisted.jsonl": "e9ab31b97d8cea96e8f3bf5a9b68df76ba63a518ec52bab090661c0d75a1702a",
-    "data/symbols/current/sec_company_tickers.jsonl": "f1fc2469454c5e327748488559512ef51ef8bfa71c88d31a11dff7e546b1564d",
-    "data/symbols/current/sec_company_tickers_exchange.jsonl": "e49baf3638c0796cd761d04ac6ecc8921b34771704e7d9690cdb3bcb38db08df",
-    "data/symbols/events/events.jsonl": "73a5ad71943835cff7f7d513020906f695a11beb08d304a7b3d81fee353d1d14"
+    "data/symbols/current/sec_company_tickers.jsonl": "9ea777b4653fc7382def6be308f0d6b64c4f88ff9bd0de9ed7b92bf9d6279c4b",
+    "data/symbols/current/sec_company_tickers_exchange.jsonl": "1b7e9722151dea3b529f29db211ff05fb74c2ee6399705b00978a03be29bb980",
+    "data/symbols/events/events.jsonl": "58328727738fa25a71a15891a1e6b0c1accf9d13a327e2e5876215f636116aa7"
   },
   "interval_semantics": "half-open: a row is the directory state for its identity key on every date D with valid_from <= D < valid_to; valid_to null means still current. Membership at asof = rows whose interval covers asof.",
   "license_note": "US-government public-domain source data (17 USC 105); derived work, freely redistributable.",
